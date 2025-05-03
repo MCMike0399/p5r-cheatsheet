@@ -414,9 +414,15 @@ const CrosswordList = () => {
 interface HeaderProps {
    activeTab: string;
    setActiveTab: (tab: string) => void;
+   clearSearch: () => void;
 }
 
-const Header = ({ activeTab, setActiveTab }: HeaderProps) => {
+const Header = ({ activeTab, setActiveTab, clearSearch }: HeaderProps) => {
+   const handleTabClick = (tab: string) => {
+      setActiveTab(tab);
+      clearSearch();
+   };
+
    return (
       <header className="bg-red-900 shadow-lg">
          <div className="container mx-auto p-2">
@@ -425,7 +431,7 @@ const Header = ({ activeTab, setActiveTab }: HeaderProps) => {
 
                <div className="flex space-x-2 mt-2">
                   <button
-                     onClick={() => setActiveTab("home")}
+                     onClick={() => handleTabClick("home")}
                      className={`p-2 rounded-t-lg flex items-center ${
                         activeTab === "home" ? "bg-black text-white" : "bg-red-950 text-gray-300"
                      }`}
@@ -435,7 +441,7 @@ const Header = ({ activeTab, setActiveTab }: HeaderProps) => {
                   </button>
 
                   <button
-                     onClick={() => setActiveTab("confidants")}
+                     onClick={() => handleTabClick("confidants")}
                      className={`p-2 rounded-t-lg flex items-center ${
                         activeTab === "confidants" ? "bg-black text-white" : "bg-red-950 text-gray-300"
                      }`}
@@ -445,7 +451,7 @@ const Header = ({ activeTab, setActiveTab }: HeaderProps) => {
                   </button>
 
                   <button
-                     onClick={() => setActiveTab("negotiations")}
+                     onClick={() => handleTabClick("negotiations")}
                      className={`p-2 rounded-t-lg flex items-center ${
                         activeTab === "negotiations" ? "bg-black text-white" : "bg-red-950 text-gray-300"
                      }`}
@@ -455,7 +461,7 @@ const Header = ({ activeTab, setActiveTab }: HeaderProps) => {
                   </button>
 
                   <button
-                     onClick={() => setActiveTab("misc")}
+                     onClick={() => handleTabClick("misc")}
                      className={`p-2 rounded-t-lg flex items-center ${
                         activeTab === "misc" ? "bg-black text-white" : "bg-red-950 text-gray-300"
                      }`}
@@ -1041,9 +1047,13 @@ const AppContent = () => {
       }
    };
 
+   const clearSearch = () => {
+      setSearchText("");
+   };
+
    return (
       <div className="min-h-screen bg-black text-gray-100">
-         <Header activeTab={activeTab} setActiveTab={setActiveTab} />
+         <Header activeTab={activeTab} setActiveTab={setActiveTab} clearSearch={clearSearch} />
 
          <main className="container mx-auto py-2">
             {/* Search bar always visible at top */}
