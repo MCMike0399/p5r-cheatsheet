@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+/* P5R angular clip-paths */
+.clip-angular {
+   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+}
+
+.clip-angular-sm {
+   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+}
+
+/* P5R red left border accent */
+.p5r-border-left {
+   border-left: 3px solid #dc2626;
+}
+
+/* Search highlight marks */
+mark {
+   background-color: rgba(220, 38, 38, 0.3);
+   color: inherit;
+   border-radius: 2px;
+   padding: 0 2px;
+}
+
+/* Safe area support */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+   .pb-safe {
+      padding-bottom: env(safe-area-inset-bottom);
+   }
+}

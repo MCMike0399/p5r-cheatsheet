@@ -1,0 +1,61 @@
+import type { Confidant, Negotiation, RawConfidantRank } from "../types";
+
+import AnnTakamaki from "./confidants/Ann_Takamaki.json";
+import ChihayaMifuine from "./confidants/Chihaya_Mifuine.json";
+import FutabaSakura from "./confidants/Futaba_Sakura.json";
+import GoroAkechi from "./confidants/Goro_Akechi.json";
+import HaruOkumura from "./confidants/Haru_Okumura.json";
+import HifumiTogo from "./confidants/Hifumi_Togo.json";
+import IchikoOhya from "./confidants/Ichiko_Ohya.json";
+import KasumiYoshizawa from "./confidants/Kasumi_Yoshizawa.json";
+import MakotoNijima from "./confidants/Makoto_Nijima.json";
+import MunehisaIwai from "./confidants/Munehisa_Iwai.json";
+import RyujiSakamoto from "./confidants/Ryuji_Sakamoto.json";
+import SadayoKawakami from "./confidants/Sadayo_Kawakami.json";
+import ShinyaOda from "./confidants/Shinya_Oda.json";
+import SojiroSakura from "./confidants/Sojiro_Sakura.json";
+import TaeTakemi from "./confidants/Tae_Takemi.json";
+import TakutoMaruki from "./confidants/Takuto_Maruki.json";
+import ToranosukeYoshida from "./confidants/Toranosuke_Yoshida.json";
+import YusukeKitagawa from "./confidants/Yusuke_Kitagawa.json";
+import YuukiMishima from "./confidants/Yuuki_Mishima.json";
+import NegotiationData from "./negotiation.json";
+
+const confidantFiles = [
+   { name: "Ann Takamaki", shortName: "Ann", arcana: "Lovers", data: AnnTakamaki as RawConfidantRank[] },
+   { name: "Chihaya Mifuine", shortName: "Chihaya", arcana: "Fortune", data: ChihayaMifuine as RawConfidantRank[] },
+   { name: "Futaba Sakura", shortName: "Futaba", arcana: "Hermit", data: FutabaSakura as RawConfidantRank[] },
+   { name: "Goro Akechi", shortName: "Akechi", arcana: "Justice", data: GoroAkechi as RawConfidantRank[] },
+   { name: "Haru Okumura", shortName: "Haru", arcana: "Empress", data: HaruOkumura as RawConfidantRank[] },
+   { name: "Hifumi Togo", shortName: "Hifumi", arcana: "Star", data: HifumiTogo as RawConfidantRank[] },
+   { name: "Ichiko Ohya", shortName: "Ohya", arcana: "Devil", data: IchikoOhya as RawConfidantRank[] },
+   { name: "Kasumi Yoshizawa", shortName: "Kasumi", arcana: "Faith", data: KasumiYoshizawa as RawConfidantRank[] },
+   { name: "Makoto Nijima", shortName: "Makoto", arcana: "Priestess", data: MakotoNijima as RawConfidantRank[] },
+   { name: "Munehisa Iwai", shortName: "Iwai", arcana: "Hanged Man", data: MunehisaIwai as RawConfidantRank[] },
+   { name: "Ryuji Sakamoto", shortName: "Ryuji", arcana: "Chariot", data: RyujiSakamoto as RawConfidantRank[] },
+   { name: "Sadayo Kawakami", shortName: "Kawakami", arcana: "Temperance", data: SadayoKawakami as RawConfidantRank[] },
+   { name: "Shinya Oda", shortName: "Shinya", arcana: "Tower", data: ShinyaOda as RawConfidantRank[] },
+   { name: "Sojiro Sakura", shortName: "Sojiro", arcana: "Hierophant", data: SojiroSakura as RawConfidantRank[] },
+   { name: "Tae Takemi", shortName: "Takemi", arcana: "Death", data: TaeTakemi as RawConfidantRank[] },
+   { name: "Takuto Maruki", shortName: "Maruki", arcana: "Councillor", data: TakutoMaruki as RawConfidantRank[] },
+   { name: "Toranosuke Yoshida", shortName: "Yoshida", arcana: "Sun", data: ToranosukeYoshida as RawConfidantRank[] },
+   { name: "Yusuke Kitagawa", shortName: "Yusuke", arcana: "Emperor", data: YusukeKitagawa as RawConfidantRank[] },
+   { name: "Yuuki Mishima", shortName: "Mishima", arcana: "Moon", data: YuukiMishima as RawConfidantRank[] },
+];
+
+export const loadData = (): { confidants: Confidant[]; negotiations: Negotiation[] } => {
+   const confidants = confidantFiles.map((confidant, index) => ({
+      id: (index + 1).toString(),
+      name: confidant.name,
+      shortName: confidant.shortName,
+      arcana: confidant.arcana,
+      ranks: confidant.data,
+   }));
+
+   const negotiations = NegotiationData.map((negotiation, index) => ({
+      ...negotiation,
+      id: (index + 1).toString(),
+   }));
+
+   return { confidants, negotiations };
+};
