@@ -1,0 +1,87 @@
+export interface TwinOuting {
+   location: string;
+   availableDate: string;
+   requirements: string;
+   rewards: string[];
+}
+
+export const twinOutingsData: TwinOuting[] = [
+   {
+      location: "Big Bang Burger",
+      availableDate: "June 6",
+      requirements: "None",
+      rewards: ["Maragi", "Mabufu"],
+   },
+   {
+      location: "Shibuya Movie Theater",
+      availableDate: "June 7",
+      requirements: "Must visit theater first",
+      rewards: ["Frei", "Psi"],
+   },
+   {
+      location: "Shibuya Gym",
+      availableDate: "June 15",
+      requirements: "Chariot Rank 5",
+      rewards: ["Apt Pupil", "Counter"],
+   },
+   {
+      location: "Kanda Chapel",
+      availableDate: "June 25",
+      requirements: "None",
+      rewards: ["Samarecarm"],
+   },
+   {
+      location: "Shinagawa Aquarium",
+      availableDate: "July 26",
+      requirements: "Read 'Everyday Aquarium' or Justice session",
+      rewards: ["Masukukaja", "Masukunda"],
+   },
+   {
+      location: "Skytree (Asakusa)",
+      availableDate: "July 26",
+      requirements: "Star Rank 6, Lovers Rank 7, or read Shita-machi Reborn",
+      rewards: ["Tarukaja", "Rakukaja", "Sukukaja"],
+   },
+   {
+      location: "Miura Beach",
+      availableDate: "September 2",
+      requirements: "None",
+      rewards: ["Growth 2"],
+   },
+   {
+      location: "Akihabara Maid Cafe",
+      availableDate: "September 19",
+      requirements: "Visit cafe beforehand",
+      rewards: ["Tetraja", "Dekunda", "Dekaja"],
+   },
+   {
+      location: "Destinyland",
+      availableDate: "October 1",
+      requirements: "Story progression or Theme Park Escort book",
+      rewards: ["Tetrakarn"],
+   },
+   {
+      location: "Ueno Art Museum",
+      availableDate: "October 1",
+      requirements: "Emperor Rank 3",
+      rewards: ["Regenerate 3"],
+   },
+   {
+      location: "Leblanc",
+      availableDate: "November 15",
+      requirements: "None",
+      rewards: ["High Counter"],
+   },
+   {
+      location: "Shibuya Underground Mall",
+      availableDate: "December 1",
+      requirements: "None",
+      rewards: ["Heat Riser"],
+   },
+   {
+      location: "Leblanc Attic Room",
+      availableDate: "January 13",
+      requirements: "None",
+      rewards: ["Enduring Soul"],
+   },
+];

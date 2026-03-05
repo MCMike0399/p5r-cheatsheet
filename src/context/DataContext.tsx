@@ -2,6 +2,8 @@ import { useState, useEffect, createContext, useContext, type ReactNode } from "
 import type { Confidant, Negotiation, CrosswordItem, DataContextType } from "../types";
 import { loadData } from "../data/loader";
 import { crosswordData } from "../data/crosswords";
+import { dartsData } from "../data/darts";
+import { twinOutingsData } from "../data/twinOutings";
 
 const DataContext = createContext<DataContextType | null>(null);
 
@@ -75,6 +77,8 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
             confidants,
             negotiations,
             crosswords: crosswordData,
+            darts: dartsData,
+            twinOutings: twinOutingsData,
             filteredConfidants,
             filteredNegotiations,
             filteredCrosswords,

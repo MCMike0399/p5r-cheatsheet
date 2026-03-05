@@ -41,10 +41,24 @@ export interface Negotiation {
    answers: NegotiationAnswer[];
 }
 
+export interface DartsAnswer {
+   character: string;
+   encouragement: string;
+}
+
+export interface TwinOuting {
+   location: string;
+   availableDate: string;
+   requirements: string;
+   rewards: string[];
+}
+
 export interface DataContextType {
    confidants: Confidant[];
    negotiations: Negotiation[];
    crosswords: CrosswordItem[];
+   darts: DartsAnswer[];
+   twinOutings: TwinOuting[];
    filteredConfidants: (searchText: string) => Confidant[];
    filteredNegotiations: (searchText: string) => Negotiation[];
    filteredCrosswords: (searchText: string) => CrosswordItem[];

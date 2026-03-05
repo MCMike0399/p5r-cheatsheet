@@ -8,6 +8,8 @@ import { ConfidantGrid } from "./components/confidants/ConfidantGrid";
 import { ConfidantView } from "./components/confidants/ConfidantView";
 import { NegotiationsListView } from "./components/negotiations/NegotiationsListView";
 import { CrosswordList } from "./components/misc/CrosswordList";
+import { DartsList } from "./components/misc/DartsList";
+import { TwinOutingsList } from "./components/misc/TwinOutingsList";
 
 const SEARCH_MIN = 2;
 
@@ -16,8 +18,17 @@ export const AppContent = () => {
    const [selectedConfidantId, setSelectedConfidantId] = useState<string | null>(null);
    const searchInputRef = useRef<HTMLInputElement>(null);
 
-   const { confidants, negotiations, crosswords, filteredConfidants, filteredNegotiations, filteredCrosswords, isLoading } =
-      useData();
+   const {
+      confidants,
+      negotiations,
+      crosswords,
+      darts,
+      twinOutings,
+      filteredConfidants,
+      filteredNegotiations,
+      filteredCrosswords,
+      isLoading,
+   } = useData();
 
    const { searchText, debouncedText, setSearchText, clearSearch } = useSearch(150);
 
@@ -154,6 +165,18 @@ export const AppContent = () => {
                <div className="p-3">
                   <h2 className="text-xl font-bold mb-3">Crossword Answers</h2>
                   <CrosswordList />
+
+                  <h2 className="text-xl font-bold mb-3 mt-6">Darts Encouragement Answers</h2>
+                  <p className="text-sm text-gray-400 mb-2">
+                     Best responses during Round 4 of the darts minigame at Penguin Sniper (Kichijoji).
+                  </p>
+                  <DartsList items={darts} />
+
+                  <h2 className="text-xl font-bold mb-3 mt-6">Justine & Caroline Outings</h2>
+                  <p className="text-sm text-gray-400 mb-2">
+                     Talk to Justine outside the Velvet Room at night. Available until 12/19 (except the final outing).
+                  </p>
+                  <TwinOutingsList items={twinOutings} />
                </div>
             );
 

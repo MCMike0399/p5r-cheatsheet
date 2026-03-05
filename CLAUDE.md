@@ -22,28 +22,35 @@ No test runner or linter is configured.
 **Runtime:** Bun (used as both runtime and bundler — no Node.js, no Webpack/Vite).
 
 **Entry points:**
-- `src/index.tsx` — Bun HTTP server with SPA fallback and a few `/api/hello` endpoints
+- `src/index.tsx` — Bun HTTP server with SPA fallback and `/api/hello` endpoints
 - `src/frontend.tsx` — React root bootstrap
 - `build.ts` — Custom build script (finds HTML entrypoints in `src/`, runs `Bun.build()` with Tailwind plugin, outputs to `dist/`)
 
-**UI:** Single-file component architecture in `src/App.tsx` (~1100 lines). Contains all components, context providers, and state logic. No React Router — tab-based navigation with state.
+**UI structure:** Modular component architecture. No React Router — tab-based navigation with state managed in `AppContent.tsx`.
 
 **Key component hierarchy:**
 ```
-App → DataProvider → AppContent
-  ├── Header (tab nav: Home, Confidants, Negotiations, Misc)
-  ├── Search bar (global, 4+ char minimum, auto-switches tabs)
-  └── Content (routed by activeTab)
-      ├── ConfidantGrid → ConfidantCard → EnhancedConfidantView
-      ├── ImprovedNegotiationsListView (filterable by personality)
-      └── CrosswordList
+App (src/App.tsx) → DataProvider → AppContent (src/AppContent.tsx)
+  ├── SearchBar (layout/) — global search, 2+ char minimum, debounced
+  ├── BottomTabBar (layout/) — tab nav: Home, Confidants, Negotiations, Misc
+  └── Content (routed by activeTab state)
+      ├── HomeScreen (home/)
+      ├── ConfidantGrid → ConfidantCard → ConfidantView (confidants/)
+      ├── NegotiationsListView (negotiations/)
+      └── CrosswordList (misc/)
 ```
 
-**Data:** Static JSON files loaded via imports, served through React Context (`DataContext`/`useData()`).
-- `src/data/confidants/*.json` — 19 confidant dialogue trees (one file per confidant)
-- `src/data/negotiation.json` — Shadow negotiation Q&A with outcomes per personality type
+**State & data flow:**
+- `src/context/DataContext.tsx` — React Context providing all data + filtered search functions via `useData()` hook
+- `src/hooks/useSearch.ts` — Debounced search hook (150ms default)
+- `src/data/loader.ts` — Synchronous data loader that imports all JSON files and structures them
+- `src/data/crosswords.ts` — Crossword data (hardcoded array)
+- `src/types/index.ts` — All TypeScript interfaces (Confidant, Negotiation, CrosswordItem, etc.)
+- `src/utils/` — Helper functions for confidant display, negotiation formatting, search highlighting
 
-Crossword data is hardcoded in `App.tsx`.
+**Data:** Static JSON files loaded via imports, served through React Context.
+- `src/data/confidants/*.json` — 19 confidant dialogue trees (one file per confidant)
+- `src/data/negotiation.json` — Shadow negotiation Q&A with outcomes per personality type (gloomy, irritable, timid, upbeat)
 
 ## Formatting
 

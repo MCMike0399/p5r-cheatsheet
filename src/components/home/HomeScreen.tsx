@@ -9,7 +9,7 @@ interface HomeScreenProps {
 const quickLinks = [
    { tab: "confidants", label: "Confidants", Icon: Users, countKey: "confidants" as const },
    { tab: "negotiations", label: "Negotiations", Icon: MessageSquare, countKey: "negotiations" as const },
-   { tab: "misc", label: "Crosswords", Icon: BookOpen, countKey: "crosswords" as const },
+   { tab: "misc", label: "Misc", Icon: BookOpen, countKey: "crosswords" as const },
 ];
 
 export const HomeScreen = ({ setActiveTab, focusSearch, dataCounts }: HomeScreenProps) => {

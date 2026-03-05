@@ -1,4 +1,5 @@
 import type { Confidant, Negotiation, RawConfidantRank } from "../types";
+import { getHangoutsForConfidant } from "./hangouts";
 
 import AnnTakamaki from "./confidants/Ann_Takamaki.json";
 import ChihayaMifuine from "./confidants/Chihaya_Mifuine.json";
@@ -49,7 +50,7 @@ export const loadData = (): { confidants: Confidant[]; negotiations: Negotiation
       name: confidant.name,
       shortName: confidant.shortName,
       arcana: confidant.arcana,
-      ranks: confidant.data,
+      ranks: [...confidant.data, ...getHangoutsForConfidant(confidant.name)],
    }));
 
    const negotiations = NegotiationData.map((negotiation, index) => ({
