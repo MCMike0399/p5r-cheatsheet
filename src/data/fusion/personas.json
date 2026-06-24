@@ -1,1 +1,1242 @@
-[]
+[
+  {
+    "name": "Arsène",
+    "arcana": "Fool",
+    "level": 1
+  },
+  {
+    "name": "Obariyon",
+    "arcana": "Fool",
+    "level": 8
+  },
+  {
+    "name": "Orpheus F",
+    "arcana": "Fool",
+    "level": 11,
+    "dlc": true
+  },
+  {
+    "name": "Orpheus F Picaro",
+    "arcana": "Fool",
+    "level": 13,
+    "dlc": true
+  },
+  {
+    "name": "High Pixie",
+    "arcana": "Fool",
+    "level": 16
+  },
+  {
+    "name": "Izanagi",
+    "arcana": "Fool",
+    "level": 20,
+    "dlc": true
+  },
+  {
+    "name": "Izanagi Picaro",
+    "arcana": "Fool",
+    "level": 23,
+    "dlc": true
+  },
+  {
+    "name": "Orpheus",
+    "arcana": "Fool",
+    "level": 26,
+    "dlc": true
+  },
+  {
+    "name": "Orpheus Picaro",
+    "arcana": "Fool",
+    "level": 29,
+    "dlc": true
+  },
+  {
+    "name": "Legion",
+    "arcana": "Fool",
+    "level": 38
+  },
+  {
+    "name": "Ose",
+    "arcana": "Fool",
+    "level": 42
+  },
+  {
+    "name": "Bugs",
+    "arcana": "Fool",
+    "level": 49,
+    "special": true
+  },
+  {
+    "name": "Crystal Skull",
+    "arcana": "Fool",
+    "level": 50,
+    "treasure": true
+  },
+  {
+    "name": "Black Frost",
+    "arcana": "Fool",
+    "level": 67,
+    "special": true
+  },
+  {
+    "name": "Raoul",
+    "arcana": "Fool",
+    "level": 76,
+    "dlc": true
+  },
+  {
+    "name": "Vishnu",
+    "arcana": "Fool",
+    "level": 83,
+    "max": true
+  },
+  {
+    "name": "Satanael",
+    "arcana": "Fool",
+    "level": 95,
+    "special": true,
+    "max": true
+  },
+  {
+    "name": "Jack-o'-Lantern",
+    "arcana": "Magician",
+    "level": 2
+  },
+  {
+    "name": "Cait Sith",
+    "arcana": "Magician",
+    "level": 5
+  },
+  {
+    "name": "Jack Frost",
+    "arcana": "Magician",
+    "level": 11
+  },
+  {
+    "name": "Nekomata",
+    "arcana": "Magician",
+    "level": 17
+  },
+  {
+    "name": "Sandman",
+    "arcana": "Magician",
+    "level": 23
+  },
+  {
+    "name": "Choronzon",
+    "arcana": "Magician",
+    "level": 28
+  },
+  {
+    "name": "Queen Mab",
+    "arcana": "Magician",
+    "level": 43
+  },
+  {
+    "name": "Rangda",
+    "arcana": "Magician",
+    "level": 48
+  },
+  {
+    "name": "Forneus",
+    "arcana": "Magician",
+    "level": 63
+  },
+  {
+    "name": "Surt",
+    "arcana": "Magician",
+    "level": 83
+  },
+  {
+    "name": "Futsunushi",
+    "arcana": "Magician",
+    "level": 86,
+    "max": true
+  },
+  {
+    "name": "Silky",
+    "arcana": "Priestess",
+    "level": 6
+  },
+  {
+    "name": "Apsaras",
+    "arcana": "Priestess",
+    "level": 11
+  },
+  {
+    "name": "Koh-i-Noor",
+    "arcana": "Priestess",
+    "level": 25,
+    "treasure": true
+  },
+  {
+    "name": "Isis",
+    "arcana": "Priestess",
+    "level": 26
+  },
+  {
+    "name": "Kikuri-Hime",
+    "arcana": "Priestess",
+    "level": 40
+  },
+  {
+    "name": "Sarasvati",
+    "arcana": "Priestess",
+    "level": 50
+  },
+  {
+    "name": "Skadi",
+    "arcana": "Priestess",
+    "level": 53
+  },
+  {
+    "name": "Scathach",
+    "arcana": "Priestess",
+    "level": 77
+  },
+  {
+    "name": "Cybele",
+    "arcana": "Priestess",
+    "level": 83,
+    "max": true
+  },
+  {
+    "name": "Queen's Necklace",
+    "arcana": "Empress",
+    "level": 15,
+    "treasure": true
+  },
+  {
+    "name": "Yaksini",
+    "arcana": "Empress",
+    "level": 20
+  },
+  {
+    "name": "Lamia",
+    "arcana": "Empress",
+    "level": 26
+  },
+  {
+    "name": "Hariti",
+    "arcana": "Empress",
+    "level": 40
+  },
+  {
+    "name": "Dakini",
+    "arcana": "Empress",
+    "level": 50
+  },
+  {
+    "name": "Titania",
+    "arcana": "Empress",
+    "level": 56
+  },
+  {
+    "name": "Kali",
+    "arcana": "Empress",
+    "level": 63
+  },
+  {
+    "name": "Alilat",
+    "arcana": "Empress",
+    "level": 81
+  },
+  {
+    "name": "Mother Harlot",
+    "arcana": "Empress",
+    "level": 85,
+    "max": true
+  },
+  {
+    "name": "Regent",
+    "arcana": "Emperor",
+    "level": 10,
+    "treasure": true
+  },
+  {
+    "name": "Eligor",
+    "arcana": "Emperor",
+    "level": 16
+  },
+  {
+    "name": "Setanta",
+    "arcana": "Emperor",
+    "level": 25
+  },
+  {
+    "name": "Thoth",
+    "arcana": "Emperor",
+    "level": 36
+  },
+  {
+    "name": "Barong",
+    "arcana": "Emperor",
+    "level": 52
+  },
+  {
+    "name": "King Frost",
+    "arcana": "Emperor",
+    "level": 61
+  },
+  {
+    "name": "Oberon",
+    "arcana": "Emperor",
+    "level": 66
+  },
+  {
+    "name": "Baal",
+    "arcana": "Emperor",
+    "level": 82
+  },
+  {
+    "name": "Odin",
+    "arcana": "Emperor",
+    "level": 84,
+    "max": true
+  },
+  {
+    "name": "Berith",
+    "arcana": "Hierophant",
+    "level": 9
+  },
+  {
+    "name": "Orobas",
+    "arcana": "Hierophant",
+    "level": 17
+  },
+  {
+    "name": "Anzu",
+    "arcana": "Hierophant",
+    "level": 25
+  },
+  {
+    "name": "Daisoujou",
+    "arcana": "Hierophant",
+    "level": 40
+  },
+  {
+    "name": "Mishaguji",
+    "arcana": "Hierophant",
+    "level": 52
+  },
+  {
+    "name": "Bishamonten",
+    "arcana": "Hierophant",
+    "level": 67
+  },
+  {
+    "name": "Kohryu",
+    "arcana": "Hierophant",
+    "level": 76,
+    "special": true,
+    "max": true
+  },
+  {
+    "name": "Pixie",
+    "arcana": "Lovers",
+    "level": 2
+  },
+  {
+    "name": "Saki Mitama",
+    "arcana": "Lovers",
+    "level": 6
+  },
+  {
+    "name": "Ame-no-Uzume",
+    "arcana": "Lovers",
+    "level": 13
+  },
+  {
+    "name": "Leanan Sidhe",
+    "arcana": "Lovers",
+    "level": 19
+  },
+  {
+    "name": "Kushinada",
+    "arcana": "Lovers",
+    "level": 42
+  },
+  {
+    "name": "Narcissus",
+    "arcana": "Lovers",
+    "level": 48
+  },
+  {
+    "name": "Parvati",
+    "arcana": "Lovers",
+    "level": 56
+  },
+  {
+    "name": "Raphael",
+    "arcana": "Lovers",
+    "level": 78
+  },
+  {
+    "name": "Ishtar",
+    "arcana": "Lovers",
+    "level": 85,
+    "max": true
+  },
+  {
+    "name": "Agathion",
+    "arcana": "Chariot",
+    "level": 3
+  },
+  {
+    "name": "Slime",
+    "arcana": "Chariot",
+    "level": 10
+  },
+  {
+    "name": "Shiki-Ouji",
+    "arcana": "Chariot",
+    "level": 18
+  },
+  {
+    "name": "Kin-Ki",
+    "arcana": "Chariot",
+    "level": 25
+  },
+  {
+    "name": "Ara Mitama",
+    "arcana": "Chariot",
+    "level": 30
+  },
+  {
+    "name": "White Rider",
+    "arcana": "Chariot",
+    "level": 38
+  },
+  {
+    "name": "Athena",
+    "arcana": "Chariot",
+    "level": 46,
+    "dlc": true
+  },
+  {
+    "name": "Athena Picaro",
+    "arcana": "Chariot",
+    "level": 50,
+    "dlc": true
+  },
+  {
+    "name": "Cerberus",
+    "arcana": "Chariot",
+    "level": 55
+  },
+  {
+    "name": "Thor",
+    "arcana": "Chariot",
+    "level": 64
+  },
+  {
+    "name": "Chi You",
+    "arcana": "Chariot",
+    "level": 88,
+    "special": true
+  },
+  {
+    "name": "Angel",
+    "arcana": "Justice",
+    "level": 9
+  },
+  {
+    "name": "Archangel",
+    "arcana": "Justice",
+    "level": 14
+  },
+  {
+    "name": "Principality",
+    "arcana": "Justice",
+    "level": 29
+  },
+  {
+    "name": "Power",
+    "arcana": "Justice",
+    "level": 41
+  },
+  {
+    "name": "Melchizedek",
+    "arcana": "Justice",
+    "level": 58
+  },
+  {
+    "name": "Dominion",
+    "arcana": "Justice",
+    "level": 68
+  },
+  {
+    "name": "Throne",
+    "arcana": "Justice",
+    "level": 72
+  },
+  {
+    "name": "Uriel",
+    "arcana": "Justice",
+    "level": 81
+  },
+  {
+    "name": "Metatron",
+    "arcana": "Justice",
+    "level": 89,
+    "special": true
+  },
+  {
+    "name": "Bicorn",
+    "arcana": "Hermit",
+    "level": 4
+  },
+  {
+    "name": "Koropokkuru",
+    "arcana": "Hermit",
+    "level": 9
+  },
+  {
+    "name": "Ippon-Datara",
+    "arcana": "Hermit",
+    "level": 13
+  },
+  {
+    "name": "Sudama",
+    "arcana": "Hermit",
+    "level": 17
+  },
+  {
+    "name": "Naga",
+    "arcana": "Hermit",
+    "level": 24
+  },
+  {
+    "name": "Kurama Tengu",
+    "arcana": "Hermit",
+    "level": 31
+  },
+  {
+    "name": "Arahabaki",
+    "arcana": "Hermit",
+    "level": 35
+  },
+  {
+    "name": "Kumbhanda",
+    "arcana": "Hermit",
+    "level": 42
+  },
+  {
+    "name": "Koumokuten",
+    "arcana": "Hermit",
+    "level": 49
+  },
+  {
+    "name": "Loa",
+    "arcana": "Hermit",
+    "level": 70
+  },
+  {
+    "name": "Fafnir",
+    "arcana": "Hermit",
+    "level": 86
+  },
+  {
+    "name": "Ongyo-Ki",
+    "arcana": "Hermit",
+    "level": 89,
+    "special": true,
+    "max": true
+  },
+  {
+    "name": "Stone of Scone",
+    "arcana": "Fortune",
+    "level": 20,
+    "treasure": true
+  },
+  {
+    "name": "Clotho",
+    "arcana": "Fortune",
+    "level": 27
+  },
+  {
+    "name": "Ariadne",
+    "arcana": "Fortune",
+    "level": 30,
+    "dlc": true
+  },
+  {
+    "name": "Lachesis",
+    "arcana": "Fortune",
+    "level": 35
+  },
+  {
+    "name": "Atropos",
+    "arcana": "Fortune",
+    "level": 39
+  },
+  {
+    "name": "Ariadne Picaro",
+    "arcana": "Fortune",
+    "level": 42,
+    "dlc": true
+  },
+  {
+    "name": "Fortuna",
+    "arcana": "Fortune",
+    "level": 46
+  },
+  {
+    "name": "Norn",
+    "arcana": "Fortune",
+    "level": 52
+  },
+  {
+    "name": "Asterius",
+    "arcana": "Fortune",
+    "level": 56,
+    "dlc": true
+  },
+  {
+    "name": "Asterius Picaro",
+    "arcana": "Fortune",
+    "level": 62,
+    "dlc": true
+  },
+  {
+    "name": "Lakshmi",
+    "arcana": "Fortune",
+    "level": 69,
+    "max": true
+  },
+  {
+    "name": "Kelpie",
+    "arcana": "Strength",
+    "level": 6
+  },
+  {
+    "name": "Shiisaa",
+    "arcana": "Strength",
+    "level": 15
+  },
+  {
+    "name": "Oni",
+    "arcana": "Strength",
+    "level": 20
+  },
+  {
+    "name": "Rakshasa",
+    "arcana": "Strength",
+    "level": 24
+  },
+  {
+    "name": "Orlov",
+    "arcana": "Strength",
+    "level": 30,
+    "treasure": true
+  },
+  {
+    "name": "Zouchouten",
+    "arcana": "Strength",
+    "level": 31
+  },
+  {
+    "name": "Valkyrie",
+    "arcana": "Strength",
+    "level": 44
+  },
+  {
+    "name": "Hanuman",
+    "arcana": "Strength",
+    "level": 64
+  },
+  {
+    "name": "Chimera",
+    "arcana": "Strength",
+    "level": 74
+  },
+  {
+    "name": "Zaou-Gongen",
+    "arcana": "Strength",
+    "level": 80,
+    "max": true
+  },
+  {
+    "name": "Hua Po",
+    "arcana": "Hanged Man",
+    "level": 9
+  },
+  {
+    "name": "Inugami",
+    "arcana": "Hanged Man",
+    "level": 14
+  },
+  {
+    "name": "Orthrus",
+    "arcana": "Hanged Man",
+    "level": 21
+  },
+  {
+    "name": "Take-Minakata",
+    "arcana": "Hanged Man",
+    "level": 26
+  },
+  {
+    "name": "Emperor's Amulet",
+    "arcana": "Hanged Man",
+    "level": 35,
+    "treasure": true
+  },
+  {
+    "name": "Hecatoncheires",
+    "arcana": "Hanged Man",
+    "level": 42
+  },
+  {
+    "name": "Jatayu",
+    "arcana": "Hanged Man",
+    "level": 51
+  },
+  {
+    "name": "Moloch",
+    "arcana": "Hanged Man",
+    "level": 60
+  },
+  {
+    "name": "Macabre",
+    "arcana": "Hanged Man",
+    "level": 73
+  },
+  {
+    "name": "Attis",
+    "arcana": "Hanged Man",
+    "level": 82,
+    "max": true
+  },
+  {
+    "name": "Mandrake",
+    "arcana": "Death",
+    "level": 3
+  },
+  {
+    "name": "Mokoi",
+    "arcana": "Death",
+    "level": 9
+  },
+  {
+    "name": "Matador",
+    "arcana": "Death",
+    "level": 17
+  },
+  {
+    "name": "Nue",
+    "arcana": "Death",
+    "level": 20
+  },
+  {
+    "name": "Pisaca",
+    "arcana": "Death",
+    "level": 28
+  },
+  {
+    "name": "Hell Biker",
+    "arcana": "Death",
+    "level": 37,
+    "special": true
+  },
+  {
+    "name": "Hope Diamond",
+    "arcana": "Death",
+    "level": 40,
+    "treasure": true
+  },
+  {
+    "name": "Pale Rider",
+    "arcana": "Death",
+    "level": 54
+  },
+  {
+    "name": "Chernobog",
+    "arcana": "Death",
+    "level": 62
+  },
+  {
+    "name": "Thanatos",
+    "arcana": "Death",
+    "level": 65,
+    "dlc": true
+  },
+  {
+    "name": "Thanatos Picaro",
+    "arcana": "Death",
+    "level": 69,
+    "dlc": true
+  },
+  {
+    "name": "Mot",
+    "arcana": "Death",
+    "level": 72
+  },
+  {
+    "name": "Alice",
+    "arcana": "Death",
+    "level": 83,
+    "special": true,
+    "max": true
+  },
+  {
+    "name": "Genbu",
+    "arcana": "Temperance",
+    "level": 7
+  },
+  {
+    "name": "Koppa Tengu",
+    "arcana": "Temperance",
+    "level": 11
+  },
+  {
+    "name": "Makami",
+    "arcana": "Temperance",
+    "level": 15
+  },
+  {
+    "name": "Jikokuten",
+    "arcana": "Temperance",
+    "level": 22
+  },
+  {
+    "name": "Mitra",
+    "arcana": "Temperance",
+    "level": 33
+  },
+  {
+    "name": "Byakko",
+    "arcana": "Temperance",
+    "level": 45
+  },
+  {
+    "name": "Raja Naga",
+    "arcana": "Temperance",
+    "level": 55
+  },
+  {
+    "name": "Gabriel",
+    "arcana": "Temperance",
+    "level": 77
+  },
+  {
+    "name": "Ardha",
+    "arcana": "Temperance",
+    "level": 84,
+    "special": true,
+    "max": true
+  },
+  {
+    "name": "Incubus",
+    "arcana": "Devil",
+    "level": 5
+  },
+  {
+    "name": "Flauros",
+    "arcana": "Devil",
+    "level": 19,
+    "special": true
+  },
+  {
+    "name": "Andras",
+    "arcana": "Devil",
+    "level": 27
+  },
+  {
+    "name": "Lilim",
+    "arcana": "Devil",
+    "level": 32
+  },
+  {
+    "name": "Pazuzu",
+    "arcana": "Devil",
+    "level": 45
+  },
+  {
+    "name": "Baphomet",
+    "arcana": "Devil",
+    "level": 58
+  },
+  {
+    "name": "Nebiros",
+    "arcana": "Devil",
+    "level": 74
+  },
+  {
+    "name": "Belial",
+    "arcana": "Devil",
+    "level": 82
+  },
+  {
+    "name": "Beelzebub",
+    "arcana": "Devil",
+    "level": 87,
+    "max": true
+  },
+  {
+    "name": "Belphegor",
+    "arcana": "Tower",
+    "level": 37
+  },
+  {
+    "name": "Red Rider",
+    "arcana": "Tower",
+    "level": 41
+  },
+  {
+    "name": "Magatsu-Izanagi",
+    "arcana": "Tower",
+    "level": 44,
+    "dlc": true
+  },
+  {
+    "name": "Magatsu-Izanagi Picaro",
+    "arcana": "Tower",
+    "level": 48,
+    "dlc": true
+  },
+  {
+    "name": "Seth",
+    "arcana": "Tower",
+    "level": 51,
+    "special": true
+  },
+  {
+    "name": "Black Rider",
+    "arcana": "Tower",
+    "level": 59
+  },
+  {
+    "name": "Mara",
+    "arcana": "Tower",
+    "level": 73
+  },
+  {
+    "name": "Yoshitsune",
+    "arcana": "Tower",
+    "level": 87,
+    "special": true
+  },
+  {
+    "name": "Mada",
+    "arcana": "Tower",
+    "level": 90,
+    "max": true
+  },
+  {
+    "name": "Kodama",
+    "arcana": "Star",
+    "level": 11
+  },
+  {
+    "name": "Fuu-Ki",
+    "arcana": "Star",
+    "level": 23
+  },
+  {
+    "name": "Neko Shogun",
+    "arcana": "Star",
+    "level": 30,
+    "special": true
+  },
+  {
+    "name": "Kaiwan",
+    "arcana": "Star",
+    "level": 36
+  },
+  {
+    "name": "Garuda",
+    "arcana": "Star",
+    "level": 52
+  },
+  {
+    "name": "Vasuki",
+    "arcana": "Star",
+    "level": 68,
+    "special": true
+  },
+  {
+    "name": "Sraosha",
+    "arcana": "Star",
+    "level": 80,
+    "special": true
+  },
+  {
+    "name": "Hastur",
+    "arcana": "Star",
+    "level": 84
+  },
+  {
+    "name": "Lucifer",
+    "arcana": "Star",
+    "level": 93,
+    "special": true,
+    "max": true
+  },
+  {
+    "name": "Succubus",
+    "arcana": "Moon",
+    "level": 7
+  },
+  {
+    "name": "Onmoraki",
+    "arcana": "Moon",
+    "level": 12
+  },
+  {
+    "name": "Kaguya",
+    "arcana": "Moon",
+    "level": 16,
+    "dlc": true
+  },
+  {
+    "name": "Black Ooze",
+    "arcana": "Moon",
+    "level": 18
+  },
+  {
+    "name": "Sui-Ki",
+    "arcana": "Moon",
+    "level": 24
+  },
+  {
+    "name": "Kaguya Picaro",
+    "arcana": "Moon",
+    "level": 25,
+    "dlc": true
+  },
+  {
+    "name": "Mothman",
+    "arcana": "Moon",
+    "level": 33
+  },
+  {
+    "name": "Girimehkala",
+    "arcana": "Moon",
+    "level": 43
+  },
+  {
+    "name": "Tsukiyomi",
+    "arcana": "Moon",
+    "level": 50,
+    "dlc": true
+  },
+  {
+    "name": "Tsukiyomi Picaro",
+    "arcana": "Moon",
+    "level": 55,
+    "dlc": true
+  },
+  {
+    "name": "Lilith",
+    "arcana": "Moon",
+    "level": 60
+  },
+  {
+    "name": "Byakhee",
+    "arcana": "Moon",
+    "level": 70
+  },
+  {
+    "name": "Sandalphon",
+    "arcana": "Moon",
+    "level": 75,
+    "max": true
+  },
+  {
+    "name": "Suzaku",
+    "arcana": "Sun",
+    "level": 16
+  },
+  {
+    "name": "Thunderbird",
+    "arcana": "Sun",
+    "level": 34
+  },
+  {
+    "name": "Mithras",
+    "arcana": "Sun",
+    "level": 39
+  },
+  {
+    "name": "Yurlungur",
+    "arcana": "Sun",
+    "level": 43
+  },
+  {
+    "name": "Horus",
+    "arcana": "Sun",
+    "level": 47
+  },
+  {
+    "name": "Ganesha",
+    "arcana": "Sun",
+    "level": 53
+  },
+  {
+    "name": "Quetzalcoatl",
+    "arcana": "Sun",
+    "level": 66
+  },
+  {
+    "name": "Asura",
+    "arcana": "Sun",
+    "level": 76,
+    "special": true,
+    "max": true
+  },
+  {
+    "name": "Anubis",
+    "arcana": "Judgement",
+    "level": 34
+  },
+  {
+    "name": "Trumpeter",
+    "arcana": "Judgement",
+    "level": 59,
+    "special": true
+  },
+  {
+    "name": "Yamata-no-Orochi",
+    "arcana": "Judgement",
+    "level": 64
+  },
+  {
+    "name": "Abaddon",
+    "arcana": "Judgement",
+    "level": 75
+  },
+  {
+    "name": "Messiah",
+    "arcana": "Judgement",
+    "level": 81,
+    "dlc": true
+  },
+  {
+    "name": "Shiva",
+    "arcana": "Judgement",
+    "level": 82,
+    "special": true
+  },
+  {
+    "name": "Michael",
+    "arcana": "Judgement",
+    "level": 87,
+    "special": true
+  },
+  {
+    "name": "Messiah Picaro",
+    "arcana": "Judgement",
+    "level": 90,
+    "dlc": true
+  },
+  {
+    "name": "Satan",
+    "arcana": "Judgement",
+    "level": 92,
+    "max": true
+  },
+  {
+    "name": "Kushi Mitama",
+    "arcana": "Councillor",
+    "level": 12
+  },
+  {
+    "name": "Nigi Mitama",
+    "arcana": "Councillor",
+    "level": 22
+  },
+  {
+    "name": "Decarabia",
+    "arcana": "Councillor",
+    "level": 32
+  },
+  {
+    "name": "Ananta",
+    "arcana": "Councillor",
+    "level": 44
+  },
+  {
+    "name": "Yatagarasu",
+    "arcana": "Councillor",
+    "level": 57
+  },
+  {
+    "name": "Seiryu",
+    "arcana": "Councillor",
+    "level": 62
+  },
+  {
+    "name": "Dionysus",
+    "arcana": "Councillor",
+    "level": 71
+  },
+  {
+    "name": "Vohu Manah",
+    "arcana": "Councillor",
+    "level": 80,
+    "max": true
+  },
+  {
+    "name": "Phoenix",
+    "arcana": "Faith",
+    "level": 21
+  },
+  {
+    "name": "Tam Lin",
+    "arcana": "Faith",
+    "level": 27,
+    "special": true
+  },
+  {
+    "name": "Unicorn",
+    "arcana": "Faith",
+    "level": 39
+  },
+  {
+    "name": "Okuninushi",
+    "arcana": "Faith",
+    "level": 54
+  },
+  {
+    "name": "Orichalcum",
+    "arcana": "Faith",
+    "level": 60,
+    "treasure": true
+  },
+  {
+    "name": "Atavaka",
+    "arcana": "Faith",
+    "level": 65
+  },
+  {
+    "name": "Cu Chulainn",
+    "arcana": "Faith",
+    "level": 76
+  },
+  {
+    "name": "Siegfried",
+    "arcana": "Faith",
+    "level": 84
+  },
+  {
+    "name": "Maria",
+    "arcana": "Faith",
+    "level": 93,
+    "max": true
+  },
+  {
+    "name": "Izanagi-no-Okami",
+    "arcana": "World",
+    "level": 80,
+    "special": true,
+    "dlc": true
+  },
+  {
+    "name": "Izanagi-no-Okami Picaro",
+    "arcana": "World",
+    "level": 89,
+    "special": true,
+    "dlc": true
+  }
+]
