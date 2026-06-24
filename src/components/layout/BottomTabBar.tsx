@@ -1,4 +1,4 @@
-import { Home, Users, MessageSquare, BookOpen } from "lucide-react";
+import { Home, Users, MessageSquare, BookOpen, Combine } from "lucide-react";
 
 interface BottomTabBarProps {
    activeTab: string;
@@ -10,6 +10,7 @@ const tabs = [
    { id: "home", label: "Home", Icon: Home },
    { id: "confidants", label: "Confidants", Icon: Users },
    { id: "negotiations", label: "Negotiate", Icon: MessageSquare },
+   { id: "fusion", label: "Fusion", Icon: Combine },
    { id: "misc", label: "Misc", Icon: BookOpen },
 ];
 

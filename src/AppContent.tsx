@@ -10,6 +10,7 @@ import { NegotiationsListView } from "./components/negotiations/NegotiationsList
 import { CrosswordList } from "./components/misc/CrosswordList";
 import { DartsList } from "./components/misc/DartsList";
 import { TwinOutingsList } from "./components/misc/TwinOutingsList";
+import { FusionScreen } from "./components/fusion/FusionScreen";
 
 const SEARCH_MIN = 2;
 
@@ -159,6 +160,9 @@ export const AppContent = () => {
                   <NegotiationsListView negotiations={negotiations} />
                </div>
             );
+
+         case "fusion":
+            return <FusionScreen />;
 
          case "misc":
             return (

@@ -4,6 +4,7 @@ import { loadData } from "../data/loader";
 import { crosswordData } from "../data/crosswords";
 import { dartsData } from "../data/darts";
 import { twinOutingsData } from "../data/twinOutings";
+import { fusionEngine } from "../fusion";
 
 const DataContext = createContext<DataContextType | null>(null);
 
@@ -83,6 +84,7 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
             filteredNegotiations,
             filteredCrosswords,
             isLoading,
+            fusion: fusionEngine,
          }}
       >
          {children}

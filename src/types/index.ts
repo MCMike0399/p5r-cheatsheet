@@ -1,3 +1,7 @@
+import type { FusionEngine } from "./fusion";
+
+export * from "./fusion";
+
 export interface ConfidantResponse {
    response: string;
    values: string[];
@@ -63,4 +67,5 @@ export interface DataContextType {
    filteredNegotiations: (searchText: string) => Negotiation[];
    filteredCrosswords: (searchText: string) => CrosswordItem[];
    isLoading: boolean;
+   fusion: FusionEngine;
 }
