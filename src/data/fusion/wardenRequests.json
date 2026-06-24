@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "rank": 1,
+    "persona": "Jack Frost",
+    "reward": "Group Guillotine",
+    "note": "Must know Mabufu"
+  },
+  {
+    "rank": 2,
+    "persona": "Ame-no-Uzume",
+    "reward": "",
+    "note": "Must know Frei"
+  },
+  {
+    "rank": 3,
+    "persona": "Flauros",
+    "reward": "Lockdown",
+    "note": "Must know Tarukaja"
+  },
+  {
+    "rank": 4,
+    "persona": "Phoenix",
+    "reward": "",
+    "note": "Must know Counter"
+  },
+  {
+    "rank": 5,
+    "persona": "Setanta",
+    "reward": "Special Treatment",
+    "note": "Must know Rakukaja"
+  },
+  {
+    "rank": 6,
+    "persona": "Neko Shogun",
+    "reward": "",
+    "note": "Must know Dekaja"
+  },
+  {
+    "rank": 7,
+    "persona": "Lachesis",
+    "reward": "",
+    "note": "Must know Tetraja"
+  },
+  {
+    "rank": 8,
+    "persona": "Hecatoncheires",
+    "reward": "Guillotine Booster",
+    "note": "Must know Masukunda"
+  },
+  {
+    "rank": 9,
+    "persona": "Bugs",
+    "reward": "",
+    "note": "Must know Samarecarm"
+  },
+  {
+    "rank": 10,
+    "persona": "Seth",
+    "reward": "VIP Treatment",
+    "note": "Must know High Counter"
+  }
+]
