@@ -1,1 +1,216 @@
-[]
+[
+   {
+      "result": "Alice",
+      "ingredients": [
+         "Belial",
+         "Nebiros"
+      ]
+   },
+   {
+      "result": "Ardha",
+      "ingredients": [
+         "Shiva",
+         "Parvati"
+      ]
+   },
+   {
+      "result": "Asura",
+      "ingredients": [
+         "Jikokuten",
+         "Zouchouten",
+         "Koumokuten",
+         "Bishamonten"
+      ]
+   },
+   {
+      "result": "Black Frost",
+      "ingredients": [
+         "Jack-o'-Lantern",
+         "Jack Frost",
+         "King Frost"
+      ]
+   },
+   {
+      "result": "Bugs",
+      "ingredients": [
+         "Pixie",
+         "Pisaca",
+         "Hariti"
+      ]
+   },
+   {
+      "result": "Chi You",
+      "ingredients": [
+         "White Rider",
+         "Hecatoncheires",
+         "Thor",
+         "Cu Chulainn",
+         "Yoshitsune"
+      ]
+   },
+   {
+      "result": "Flauros",
+      "ingredients": [
+         "Berith",
+         "Eligor",
+         "Orobas"
+      ]
+   },
+   {
+      "result": "Hell Biker",
+      "ingredients": [
+         "Archangel",
+         "Matador",
+         "Decarabia"
+      ]
+   },
+   {
+      "result": "Izanagi-no-Okami",
+      "ingredients": [
+         "Yamata-no-Orochi",
+         "Throne",
+         "Inugami",
+         "Raja Naga",
+         "Barong",
+         "Norn"
+      ]
+   },
+   {
+      "result": "Izanagi-no-Okami Picaro",
+      "ingredients": [
+         "Okuninushi",
+         "Orthrus",
+         "Kali",
+         "Mithras",
+         "Cu Chulainn",
+         "Lucifer"
+      ]
+   },
+   {
+      "result": "Kohryu",
+      "ingredients": [
+         "Seiryu",
+         "Byakko",
+         "Suzaku",
+         "Genbu"
+      ]
+   },
+   {
+      "result": "Lucifer",
+      "ingredients": [
+         "Anubis",
+         "Ananta",
+         "Trumpeter",
+         "Michael",
+         "Metatron",
+         "Satan"
+      ]
+   },
+   {
+      "result": "Metatron",
+      "ingredients": [
+         "Principality",
+         "Power",
+         "Dominion",
+         "Melchizedek",
+         "Sandalphon",
+         "Michael"
+      ]
+   },
+   {
+      "result": "Michael",
+      "ingredients": [
+         "Gabriel",
+         "Raphael",
+         "Uriel"
+      ]
+   },
+   {
+      "result": "Neko Shogun",
+      "ingredients": [
+         "Kodama",
+         "Sudama",
+         "Anzu"
+      ]
+   },
+   {
+      "result": "Ongyo-Ki",
+      "ingredients": [
+         "Kin-Ki",
+         "Sui-Ki",
+         "Fuu-Ki"
+      ]
+   },
+   {
+      "result": "Satanael",
+      "ingredients": [
+         "Arsène",
+         "Anzu",
+         "Ishtar",
+         "Satan",
+         "Lucifer",
+         "Michael"
+      ]
+   },
+   {
+      "result": "Seth",
+      "ingredients": [
+         "Isis",
+         "Anubis",
+         "Thoth",
+         "Horus"
+      ]
+   },
+   {
+      "result": "Shiva",
+      "ingredients": [
+         "Barong",
+         "Rangda"
+      ]
+   },
+   {
+      "result": "Sraosha",
+      "ingredients": [
+         "Mitra",
+         "Mithras",
+         "Melchizedek",
+         "Lilith",
+         "Gabriel"
+      ]
+   },
+   {
+      "result": "Tam Lin",
+      "ingredients": [
+         "Cait Sith",
+         "High Pixie",
+         "Leanan Sidhe"
+      ]
+   },
+   {
+      "result": "Trumpeter",
+      "ingredients": [
+         "White Rider",
+         "Red Rider",
+         "Black Rider",
+         "Pale Rider"
+      ]
+   },
+   {
+      "result": "Vasuki",
+      "ingredients": [
+         "Naga",
+         "Ananta",
+         "Raja Naga"
+      ]
+   },
+   {
+      "result": "Yoshitsune",
+      "ingredients": [
+         "Shiki-Ouji",
+         "Arahabaki",
+         "Okuninushi",
+         "Yatagarasu",
+         "Futsunushi"
+      ]
+   }
+]
