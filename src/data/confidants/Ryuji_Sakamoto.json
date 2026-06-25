@@ -1,11 +1,62 @@
 [
   {
+    "rank": "Rank 1",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "I'm exhausted. +0",
+          "Eh, I'm fine. +0",
+          "I could use a nap. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Sure, I'll help. +0",
+          "Nah. +0",
+          "Sounds difficult... +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "...... +0",
+          "How'd that happen? +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Seriously? +0",
+          "But why? +0",
+          "A teacher did that...? +0"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "Of course. +0",
+          "I feel you, but... +0"
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "Sure. +0",
+          "What kind of food? +0",
+          "I'm not feeling it... +0"
+        ]
+      }
+    ]
+  },
+  {
     "rank": "Rank 2",
     "responses": [
       {
         "response": "Response 1",
         "values": [
-          "I’m counting on you.+3",
+          "I'm counting on you.+3",
           "You seem pretty excited.+3",
           "…Help with what? +2"
         ]
@@ -40,9 +91,9 @@
       {
         "response": "Response 1",
         "values": [
-          "Let’s not fight.+2",
+          "Let's not fight.+2",
           "Want to train with us? +0",
-          "It’s nice to meet you. +0"
+          "It's nice to meet you. +0"
         ]
       },
       {
@@ -50,7 +101,7 @@
         "values": [
           "Calm down, Ryuji.+3",
           "Just endure it. +2",
-          "I’ll shut them up. +0"
+          "I'll shut them up. +0"
         ]
       },
       {
@@ -77,8 +128,8 @@
       {
         "response": "Response 2",
         "values": [
-          "But you’re doing great.+3",
-          "It’s not so bad. +2",
+          "But you're doing great.+3",
+          "It's not so bad. +2",
           "I know how you feel.+3"
         ]
       }
@@ -99,21 +150,21 @@
         "values": [
           "You seem conflicted.+2",
           "Do you want to rejoin?+2",
-          "You’re done with them, right? +0"
+          "You're done with them, right? +0"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "So he’s short? +2",
-          "So he’s an asshole?+3"
+          "So he's short? +2",
+          "So he's an asshole?+3"
         ]
       },
       {
         "response": "Followup",
         "values": [
           "Don't worry. I gotcha.+2",
-          "I haven't agreed to anything.",
+          "I haven't agreed to anything. +0",
           "Fine, but you're buying ramen. +0"
         ]
       }
@@ -125,7 +176,7 @@
       {
         "response": "Response 1",
         "values": [
-          "Let’s stay here. +2",
+          "Let's stay here. +2",
           "How about Protein Lovers? +2",
           "We can train at my place.+3"
         ]
@@ -148,7 +199,7 @@
       {
         "response": "Response 4",
         "values": [
-          "I don’t get it. +0",
+          "I don't get it. +0",
           "Can you explain that? +0"
         ]
       },
@@ -156,14 +207,14 @@
         "response": "Response 5",
         "values": [
           "…Huh? +0",
-          "I really don’t understand. +0"
+          "I really don't understand. +0"
         ]
       },
       {
         "response": "Followup",
         "values": [
           "Sounds like you two were close. +0",
-          "Just like you.",
+          "Just like you. +0",
           "So he should've punched back?+2"
         ]
       }
@@ -176,13 +227,13 @@
         "response": "Response 1",
         "values": [
           "Should we change his heart? +0",
-          "Let’s talk to Takeishi.+3"
+          "Let's talk to Takeishi.+3"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "I think it’s cool, Ryuji.+3",
+          "I think it's cool, Ryuji.+3",
           "Wait, what? +2"
         ]
       },
@@ -203,7 +254,7 @@
         "response": "Response 1",
         "values": [
           "What if they start fighting? +0",
-          "I doubt they’ll believe you. +0"
+          "I doubt they'll believe you. +0"
         ]
       },
       {
@@ -224,14 +275,14 @@
         "response": "Response 4",
         "values": [
           "But I was just standing here… +2",
-          "You weren’t cool though.+3"
+          "You weren't cool though.+3"
         ]
       },
       {
         "response": "Followup",
         "values": [
           "You did a great job. +0",
-          "So. Closed case?+2",
+          "So. Case closed?+2",
           "We make a good team too. +0"
         ]
       }
@@ -244,7 +295,7 @@
         "response": "Response 1",
         "values": [
           "Are you satisfied now?+3",
-          "Not Running? +2"
+          "Not running? +2"
         ]
       },
       {
@@ -252,13 +303,13 @@
         "values": [
           "What did you say? +2",
           "Do you have any time for that? +2",
-          "Don’t do it.+3"
+          "Don't do it.+3"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "You’re Right. +3",
+          "You're right. +3",
           "I never realized that. +3"
         ]
       },
@@ -286,15 +337,15 @@
       {
         "response": "Response 1",
         "values": [
-          "I’m looking forward to it. +3",
-          "We can’t lose either. +3"
+          "I'm looking forward to it. +3",
+          "We can't lose either. +3"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "You’re welcome. +0",
-          "It’s all because of you. +0"
+          "You're welcome. +0",
+          "It's all because of you. +0"
         ]
       }
     ]

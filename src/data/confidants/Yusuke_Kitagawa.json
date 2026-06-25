@@ -3,7 +3,45 @@
     "rank": "Rank 1",
     "responses": [
       {
-        "response": "Followup",
+        "response": "Response 1",
+        "values": [
+          "Just hurry it up. +0",
+          "Give me your brush. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "What are you talking about? +0",
+          "No, I'm my own person. +0",
+          "You caught me. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "An admirer? +0",
+          "A supporter? +0",
+          "Thanks. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "That's an amazing power. +0",
+          "This will be useful. +0"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "I'm counting on you. +0",
+          "Let's do it. +0",
+          "It's a deal. +0"
+        ]
+      },
+      {
+        "response": "Response 6",
         "values": [
           "Thanks. +2",
           "I'll try not to. +2",
@@ -18,16 +56,16 @@
       {
         "response": "Response 1",
         "values": [
-          "It’s novel.+2",
-          "It’s enigmatic.+2",
+          "It's novel.+2",
+          "It's enigmatic.+2",
           "…What is it? +0"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "I can’t wait.+3",
-          "I hope you’re right.+3",
+          "I can't wait.+3",
+          "I hope you're right.+3",
           "Will people like it? +0"
         ]
       },
@@ -48,8 +86,8 @@
         "response": "Response 1",
         "values": [
           "That was harsh. +0",
-          "What a dick. +0",
-          "Don’t let it bother you.+2"
+          "What a dick... +0",
+          "Don't let it bother you.+2"
         ]
       },
       {
@@ -63,8 +101,8 @@
       {
         "response": "Response 3",
         "values": [
-          "You’re really giving up? +2",
-          "This isn’t like you.+3",
+          "You're really giving up? +2",
+          "This isn't like you.+3",
           "Stand up, Ysuke. +0"
         ]
       },
@@ -72,7 +110,7 @@
         "response": "Response 4",
         "values": [
           "How exactly? +2",
-          "That’s the spirit. +2"
+          "That's the spirit. +2"
         ]
       },
       {
@@ -128,8 +166,8 @@
       {
         "response": "Response 2",
         "values": [
-          "I’m sure you will.+3",
-          "It doesn’t look like it.+3",
+          "I'm sure you will.+3",
+          "It doesn't look like it.+3",
           "Do you want to give up? +2"
         ]
       },
@@ -158,14 +196,14 @@
         "response": "Response 2",
         "values": [
           "We should get it fixed. +0",
-          "Let’s force it open. +0"
+          "Let's force it open. +0"
         ]
       },
       {
         "response": "Response 3",
         "values": [
           "Are you OK? +0",
-          "You’re not looking so good. +0"
+          "You're not looking so good. +0"
         ]
       },
       {
@@ -173,7 +211,7 @@
         "values": [
           "Maybe he was sympathetic.+3",
           "He somehow knew you had skill. +2",
-          "I couldn’t possibly tell you.+3"
+          "I couldn't possibly tell you.+3"
         ]
       },
       {
@@ -192,7 +230,7 @@
       {
         "response": "Response 1",
         "values": [
-          "That’s a great name. +0",
+          "That's a great name. +0",
           "What do you mean?+2",
           "Handsome…? +0"
         ]
@@ -221,16 +259,16 @@
         "response": "Response 1",
         "values": [
           "Scenery is always nice. +0",
-          "I’d say Morgana. +0",
+          "I'd say Morgana. +0",
           "It has to be Ann.+2"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "What’s wrong with that? +2",
+          "What's wrong with that? +2",
           "The same applies to everyone. +0",
-          "You’ve really grown, Yusuke.+3"
+          "You've really grown, Yusuke.+3"
         ]
       }
     ]
@@ -243,15 +281,15 @@
         "values": [
           "Her love for her son.+3",
           "The pain of separation.+3",
-          "I don’t know. +2"
+          "I don't know. +2"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "You’ve really changed, Yusuke.+3",
-          "That’s a great idea. +2",
-          "It won’t be easy. +0"
+          "You've really changed, Yusuke.+3",
+          "That's a great idea. +2",
+          "It won't be easy. +0"
         ]
       }
     ]
@@ -291,7 +329,7 @@
         "response": "Response 5",
         "values": [
           "Yeah… +0",
-          "You’re stranger, Yusuke. +0",
+          "You're stranger, Yusuke. +0",
           "Are you sure about this? +0"
         ]
       }

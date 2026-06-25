@@ -3,11 +3,61 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "It's for brainpower. +0",
+          "It's for my exams. +0",
+          "It's for studying. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I need that medicine. +0",
+          "I'll tell people. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I'm not leaving. +0",
+          "Can I work for it? +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "What would I be doing? +0",
+          "How much does it pay? +0"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "Don't mind if I do. +0",
+          "Bottoms up. +0"
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "I'm not outta my mind. +0",
+          "It's for my exams. +0"
+        ]
+      },
+      {
+        "response": "Response 7",
+        "values": [
+          "Of course. +0",
+          "Same goes for you. +0"
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
-          "Fine by me. +1",
+          "Fine by me. +2",
           "Please go easy on me.+3",
-          "So many pretty lights... +1"
+          "So many pretty lights… +2"
         ]
       }
     ]
@@ -19,7 +69,7 @@
         "response": "Response 1",
         "values": [
           "I have a bad heart.+2",
-          "We’re on a date. +0",
+          "We're on a date. +0",
           "I know my rights. +0"
         ]
       },
@@ -61,13 +111,13 @@
       {
         "response": "Response 3",
         "values": [
-          "I don’t mind.+2",
+          "I don't mind.+2",
           "Is it true? +0",
           "I need the medicine.+2"
         ]
       },
       {
-        "response": "Followup",
+        "response": "Response 4",
         "values": [
           "Of course not.+2",
           "I don't think I did... +0",
@@ -82,7 +132,7 @@
       {
         "response": "Response 1",
         "values": [
-          "You’ll be OK. +0",
+          "You'll be OK. +0",
           "Dr. Takemi will help.+2"
         ]
       },
@@ -90,7 +140,7 @@
         "response": "Response 2",
         "values": [
           "You seem happy.+3",
-          "You’re so kind. +2",
+          "You're so kind. +2",
           "Why free? +2"
         ]
       },
@@ -118,15 +168,15 @@
         "response": "Response 2",
         "values": [
           "I had no idea. +0",
-          "It’s not too late. +0"
+          "It's not too late. +0"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "That’s good.+3",
+          "That's good.+3",
           "When will it be done? +2",
-          "… “Probably”? +0"
+          "… \"Probably\"? +0"
         ]
       },
       {
@@ -145,7 +195,7 @@
       {
         "response": "Response 1",
         "values": [
-          "Well, someone’s popular. +0",
+          "Well, someone's popular. +0",
           "You seem annoyed. +0",
           "Did something happen? +0"
         ]
@@ -160,9 +210,9 @@
       {
         "response": "Response 3",
         "values": [
-          "You’re a masochist. +0",
+          "You're a masochist. +0",
           "It suits you.+3",
-          "You’re not honest. +2"
+          "You're not honest. +2"
         ]
       },
       {
@@ -182,15 +232,15 @@
         "response": "Response 1",
         "values": [
           "This is harassment. +2",
-          "She’s a great doctor. +2",
+          "She's a great doctor. +2",
           "Please be quiet. +2"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "Don’t lose hope. +0",
-          "Let’s ask for details. +0",
+          "Don't lose hope. +0",
+          "Let's ask for details. +0",
           "…… +0"
         ]
       },
@@ -199,7 +249,7 @@
         "values": [
           "Just rest for today.+2",
           "Anything I can do?+2",
-          "Let’s retaliate. +0"
+          "Let's retaliate. +0"
         ]
       },
       {
@@ -207,7 +257,7 @@
         "values": [
           "It was inevitable. +0",
           "We all do sometimes.+3",
-          "I’m glad you did. +2"
+          "I'm glad you did. +2"
         ]
       }
     ]
@@ -225,9 +275,9 @@
       {
         "response": "Response 2",
         "values": [
-          "Don’t give up. +0",
+          "Don't give up. +0",
           "Anything you can do? +0",
-          "I’m your ally.+2"
+          "I'm your ally.+2"
         ]
       },
       {
@@ -240,15 +290,15 @@
       {
         "response": "Response 4",
         "values": [
-          "What’s his full name? +0",
+          "What's his full name? +0",
           "Tell me about him. +0"
         ]
       },
       {
         "response": "Response 5",
         "values": [
-          "I won’t do anything. +0",
-          "It’s for my research. +0"
+          "I won't do anything. +0",
+          "It's for my research. +0"
         ]
       }
     ]
@@ -267,16 +317,16 @@
         "response": "Response 2",
         "values": [
           "You should hurry. +2",
-          "Let’s get to work, doctor.+3",
-          "It’s not over yet.+3"
+          "Let's get to work, doctor.+3",
+          "It's not over yet.+3"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "It’s for Miwa-chan+3",
-          "It’s for my exams. +2",
-          "It’s for you.+3"
+          "It's for Miwa-chan+3",
+          "It's for my exams. +2",
+          "It's for you.+3"
         ]
       },
       {
@@ -295,7 +345,7 @@
       {
         "response": "Response 1",
         "values": [
-          "Don’t worry about it. +2",
+          "Don't worry about it. +2",
           "It was for my exams. +2",
           "It was rough.+3"
         ]
@@ -303,28 +353,28 @@
       {
         "response": "Response 2",
         "values": [
-          "That’s troubling. +0",
+          "That's troubling. +0",
           "And your patients? +0"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "I wanted to see you. +0(ROMANCE)",
-          "It was for my exams. +0END"
+          "I wanted to see you. +0",
+          "It was for my exams. +0"
         ]
       },
       {
         "response": "Response 4",
         "values": [
-          "I love you. +2(ROMANCE)",
-          "What do you think? +0END"
+          "I love you. +2",
+          "What do you think? +0"
         ]
       },
       {
         "response": "Response 5",
         "values": [
-          "It isn’t a joke. +3(ROMANCE)",
+          "It isn't a joke. +3",
           "That sounds good. +0"
         ]
       },
@@ -334,6 +384,26 @@
           "It's true love. +0",
           "So did you.+2",
           "I've always loved you. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Uh, what? +0",
+          "Is that a joke? +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "It's a coincidence. +0",
+          "I wonder…+2",
+          "So what if it's true? +0"
         ]
       }
     ]
@@ -351,9 +421,9 @@
       {
         "response": "Response 2",
         "values": [
-          "It’s a coincidence. +0",
+          "It's a coincidence. +0",
           "I wonder…+2",
-          "So what if it’s true? +0"
+          "So what if it's true? +0"
         ]
       },
       {

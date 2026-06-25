@@ -3,6 +3,29 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "I'm not. +0",
+          "I might be. +0",
+          "...... +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I'd be glad to. +0",
+          "I'm kinda busy... +0",
+          "It's too much trouble. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I guess. +0",
+          "Sounds interesting. +0"
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
           "Got it.+3",
@@ -28,14 +51,14 @@
         "values": [
           "Who was he? +0",
           "That guy seemed suspicious.+2",
-          "Who’s the “her” he mentioned? +0"
+          "Who's the “her” he mentioned? +0"
         ]
       },
       {
         "response": "Response 3",
         "values": [
           "I want the ladies to love me.+2",
-          "I don’t care about that stuff. +0"
+          "I don't care about that stuff. +0"
         ]
       },
       {
@@ -64,7 +87,7 @@
         "values": [
           "Is it a date? +0",
           "Is it trouble??+2",
-          "You don’t want my help anymore? +0"
+          "You don't want my help anymore? +0"
         ]
       },
       {
@@ -92,7 +115,7 @@
         "response": "Response 2",
         "values": [
           "Run for help +0",
-          "Call Sojiro’s phone+3",
+          "Call Sojiro's phone+3",
           "Kick the man out +0"
         ]
       },
@@ -112,17 +135,17 @@
       {
         "response": "Response 1",
         "values": [
-          "It wasn’t bad. +2",
+          "It wasn't bad. +2",
           "Nothing special. +0",
-          "I think I’m addicted!+3"
+          "I think I'm addicted!+3"
         ]
       },
       {
         "response": "Response 2",
         "values": [
           "She was like Futaba? +2",
-          "She wasn’t normal, huh?+3",
-          "So that’s why you’re a bachelor? +0"
+          "She wasn't normal, huh?+3",
+          "So that's why you're a bachelor? +0"
         ]
       },
       {
@@ -150,15 +173,15 @@
         "response": "Response 1",
         "values": [
           "I admire it. +0",
-          "I’m not impressed. +0",
+          "I'm not impressed. +0",
           "To each his own.+2"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "You’re wrong. +2",
-          "I’m sorry. +0",
+          "You're wrong. +2",
+          "I'm sorry. +0",
           "Shut your mouth.+3"
         ]
       },
@@ -186,8 +209,8 @@
         "response": "Response 1",
         "values": [
           "You might be right.+3",
-          "That’s not true. +0",
-          "They’re still delicious. +0"
+          "That's not true. +0",
+          "They're still delicious. +0"
         ]
       },
       {
@@ -201,7 +224,7 @@
       {
         "response": "Response 3",
         "values": [
-          "Let’s talk to him. +0",
+          "Let's talk to him. +0",
           "You should tell him that. +0",
           "You guys are one awkward duo. +0"
         ]
@@ -224,14 +247,14 @@
         "values": [
           "You want my suggestion? +2",
           "Something with curry.+3",
-          "I can’t decide! +0"
+          "I can't decide! +0"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "I didn’t do anything wrong. +0",
-          "I was just protecting Futaba.+3",
+          "I didn't do anything wrong. +0",
+          "I was just protecting Futaba.+2",
           "Sorry. +0"
         ]
       }
@@ -243,8 +266,8 @@
       {
         "response": "Response 1",
         "values": [
-          "It’s great. +3",
-          "He’s a bit of a nag. +3"
+          "It's great. +3",
+          "He's a bit of a nag. +3"
         ]
       },
       {
@@ -258,8 +281,8 @@
       {
         "response": "Followup",
         "values": [
-          "You did great.+3",
-          "Futaba did great.+3",
+          "You did great.+2",
+          "Futaba did great.+2",
           "You two were already family. +2"
         ]
       }
@@ -273,7 +296,7 @@
         "values": [
           "For what? +0",
           "You guys are religious? +0",
-          "I’m not interested. +0"
+          "I'm not interested. +0"
         ]
       },
       {

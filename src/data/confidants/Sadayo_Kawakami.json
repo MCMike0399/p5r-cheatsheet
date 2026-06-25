@@ -3,6 +3,27 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "I was really lonely. +0",
+          "I don't have any friends. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Thanks. +0",
+          "I promise. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I don't need any help. +0",
+          "Why? +0"
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
           "Yeah, I get it.+3",
@@ -26,7 +47,7 @@
       {
         "response": "Response 2",
         "values": [
-          "I can’t say I wasn’t… +0",
+          "I can't say I wasn't… +0",
           "Absolutely not!+2",
           "What kind of weird things? +0"
         ]
@@ -35,7 +56,7 @@
         "response": "Response 3",
         "values": [
           "You need money? +0",
-          "What’s it for? +0"
+          "What's it for? +0"
         ]
       },
       {
@@ -64,7 +85,7 @@
         "values": [
           "Yeah, they do.+2",
           "Do some real cooking.+2",
-          "Can I have a different maid. +0"
+          "Can I have a different maid? +0"
         ]
       },
       {
@@ -78,17 +99,17 @@
       {
         "response": "Response 3",
         "values": [
-          "Your sister’s bills, right? +0",
-          "I’ll request you more often.+3",
-          "You’re really blunt. +0"
+          "Your sister's bills, right? +0",
+          "I'll request you more often.+3",
+          "You're really blunt. +0"
         ]
       },
       {
         "response": "Response 4",
         "values": [
           "You have it rough. +0",
-          "Are they expensive? +0",
-          "Don’t overdo it. +0"
+          "Are they that expensive? +0",
+          "Don't overdo it. +0"
         ]
       },
       {
@@ -123,7 +144,7 @@
         "response": "Response 3",
         "values": [
           "Yes, you do. +2",
-          "You’re pushing it. +0",
+          "You're pushing it. +0",
           "You need to love yourself.+3"
         ]
       },
@@ -132,7 +153,7 @@
         "values": [
           "I already knew that. +0",
           "Why did you lie to me? +0",
-          "You’re a bad teacher. +0"
+          "You're a bad teacher. +0"
         ]
       }
     ]
@@ -145,13 +166,13 @@
         "values": [
           "It's fun.+2",
           "I want to know more. +0",
-          "Who’s the Master here?+2"
+          "Who's the Master here?+2"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "How Terrible…+2",
+          "How terrible...+2",
           "It was inevitable. +0",
           "So, did you stop?+2"
         ]
@@ -159,9 +180,9 @@
       {
         "response": "Response 3",
         "values": [
-          "It’s not your fault. +0",
+          "It's not your fault. +0",
           "It was bad luck. +0",
-          "It’s no one’s fault. +0"
+          "It's no one's fault. +0"
         ]
       },
       {
@@ -174,9 +195,9 @@
       {
         "response": "Response 5",
         "values": [
-          "It’s too late now. +0",
+          "It's too late now. +0",
           "What about our deal? +0",
-          "I want see you again. +0"
+          "I want to see you again. +0"
         ]
       },
       {
@@ -204,7 +225,7 @@
         "response": "Response 2",
         "values": [
           "Are you all right?+3",
-          "Have you see a doctor? +2",
+          "Have you seen a doctor? +2",
           "You should go home.+3"
         ]
       },
@@ -212,7 +233,7 @@
         "response": "Response 3",
         "values": [
           "Are you OK? +0",
-          "Don’t overdo it. +0"
+          "Don't overdo it. +0"
         ]
       },
       {
@@ -220,7 +241,7 @@
         "values": [
           "I'll be fine. +0",
           "Nah, too lazy. +0",
-          "How are you feeling, though?+2"
+          "How are you feeling, though?+3"
         ]
       }
     ]
@@ -231,9 +252,9 @@
       {
         "response": "Response 1",
         "values": [
-          "Don’t strain yourself. +2",
-          "Don’t lie. +0",
-          "Don’t pay them.+3"
+          "Don't strain yourself. +2",
+          "Don't lie. +0",
+          "Don't pay them.+3"
         ]
       },
       {
@@ -247,8 +268,8 @@
       {
         "response": "Response 3",
         "values": [
-          "That’s the wrong choice. +0",
-          "Isn’t there another way? +0",
+          "That's the wrong choice. +0",
+          "Isn't there another way? +0",
           "Just rest for now. +0"
         ]
       }
@@ -260,7 +281,7 @@
       {
         "response": "Response 1",
         "values": [
-          "That’s the wrong decision. +0",
+          "That's the wrong decision. +0",
           "Please reconsider. +0",
           "Is this really what you want?+3"
         ]
@@ -268,8 +289,8 @@
       {
         "response": "Response 2",
         "values": [
-          "You’re running away. +2",
-          "If that’s what you decided.+3",
+          "You're running away. +2",
+          "If that's what you decided.+3",
           "I need my teacher. +0"
         ]
       },
@@ -277,7 +298,7 @@
         "response": "Response 3",
         "values": [
           "Try to remember +0",
-          "That’s your answer. +0",
+          "That's your answer. +0",
           "Take a look at yourself. +0"
         ]
       },
@@ -292,15 +313,15 @@
         "response": "Response 5",
         "values": [
           "Be confident in your answer. +3",
-          "That’s the right choice. +3",
-          "You’re asking a student? +3"
+          "That's the right choice. +3",
+          "You're asking a student? +3"
         ]
       },
       {
         "response": "Response 6",
         "values": [
           "I want to protect you. +3",
-          "That’s reassuring. +3"
+          "That's reassuring. +3"
         ]
       },
       {
@@ -319,14 +340,14 @@
       {
         "response": "Response 1",
         "values": [
-          "We’re talking here. +0",
+          "We're talking here. +0",
           "You know it, lady. +0"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "You can’t give up. +0",
+          "You can't give up. +0",
           "But you were so determined. +0"
         ]
       },
@@ -347,7 +368,7 @@
         "values": [
           "Nonsense.+3",
           "You may be right. +0",
-          "Aren’t you old already…? +0"
+          "Aren't you old already…? +0"
         ]
       },
       {
@@ -360,22 +381,73 @@
       {
         "response": "Response 3",
         "values": [
-          "Not really. +2END",
-          "I want to keep seeing you. +2(ROMANCE)"
+          "Not really. +2",
+          "I want to keep seeing you. +2"
         ]
       },
       {
         "response": "Response 4",
         "values": [
-          "Got it. +2END",
-          "I mean what I say. +0(ROMANCE)"
+          "Got it. +2",
+          "I mean what I say. +0"
         ]
       },
       {
         "response": "Response 5",
         "values": [
-          "I’m a master; you’re a maid. +0",
-          "I’m a man; you’re a woman. +0(ROMANCE)"
+          "I'm a master; you're a maid. +0",
+          "I'm a man; you're a woman. +0"
+        ]
+      },
+      {
+        "response": "Followup",
+        "values": [
+          "I agree. +0",
+          "You can do it. +2",
+          "You were a pretty good maid. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "I'm glad to hear that. +3",
+          "Sounds like you're busy. +2"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I will. +2",
+          "You're not my mom... +0",
+          "Same goes for you. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "What are you talking about? +0",
+          "Why do you think that? +0",
+          "I'm just a high schooler. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "You got me. +0",
+          "You have no proof. +0",
+          "...So what if I am? +0"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "That sounds promising. +3",
+          "I'll make sure of it. +3"
         ]
       }
     ]
@@ -388,22 +460,22 @@
         "values": [
           "…Really? +0",
           "I see. +0",
-          "That’s too bad… +0"
+          "That's too bad… +0"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "It doesn’t matter. +0",
-          "That’s the best part. +0"
+          "It doesn't matter. +0",
+          "That's the best part. +0"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "We won’t get caught. +0",
-          "Don’t worry about it. +0",
-          "You’re so responsible. +0"
+          "We won't get caught. +0",
+          "Don't worry about it. +0",
+          "You're so responsible. +0"
         ]
       },
       {
@@ -425,7 +497,7 @@
         "response": "Response 6",
         "values": [
           "That sounds promising. +3",
-          "I’ll make sure of it. +3"
+          "I'll make sure of it. +3"
         ]
       },
       {

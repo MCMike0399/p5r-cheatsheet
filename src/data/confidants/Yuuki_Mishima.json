@@ -1,18 +1,52 @@
 [
   {
+    "rank": "Rank 1",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "...What site? +0",
+          "I've heard of it. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Give me some space. +0",
+          "What? +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "That's great, but... +0",
+          "This is a misunderstanding. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Sounds like fun. +0",
+          "It's up to you... +0",
+          "Do what you want. +0"
+        ]
+      }
+    ]
+  },
+  {
     "rank": "Rank 2",
     "responses": [
       {
         "response": "Response 1",
         "values": [
-          "I don’t understand. +0",
+          "I don't understand. +0",
           "…Phan-Site? +0"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "You’ve done good, kid.+3",
+          "You've done good, kid.+3",
           "That sounds pretty tough. +0",
           "Is this really necessary? +0"
         ]
@@ -22,7 +56,7 @@
         "values": [
           "Uh, strategic… what? +0",
           "Sounds cool.+3",
-          "You’re really hyped for this. +2"
+          "You're really hyped for this. +2"
         ]
       },
       {
@@ -41,25 +75,25 @@
       {
         "response": "Response 1",
         "values": [
-          "I’ve never heard that before. +0",
+          "I've never heard that before. +0",
           "Great idea.+3",
-          "I’m already taken. +2"
+          "I'm already taken. +2"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "I’m worried about this… +0",
-          "We’re part of… The Phandom?+2",
-          "Let’s tell them the truth.+2"
+          "I'm worried about this… +0",
+          "We're part of… The Phandom?+2",
+          "Let's tell them the truth.+2"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "It’s not your fault.+2",
-          "Don’t overwork yourself. +0",
-          "I can’t trust anyone anymore… +0"
+          "It's not your fault.+2",
+          "Don't overwork yourself. +0",
+          "I can't trust anyone anymore… +0"
         ]
       },
       {
@@ -86,7 +120,7 @@
       {
         "response": "Response 2",
         "values": [
-          "You’re amazing.+2",
+          "You're amazing.+2",
           "That sounds like a scam. +0",
           "Stop this at once. +0"
         ]
@@ -94,7 +128,7 @@
       {
         "response": "Response 3",
         "values": [
-          "You’re right. +0",
+          "You're right. +0",
           "Of course it would. +0",
           "Maybe we can keep it. +0"
         ]
@@ -123,9 +157,9 @@
       {
         "response": "Response 2",
         "values": [
-          "That’s a good idea.+2",
-          "Are you sure that’s necessary? +0",
-          "Don’t do anything stupid. +0"
+          "That's a good idea.+2",
+          "Are you sure that's necessary? +0",
+          "Don't do anything stupid. +0"
         ]
       },
       {
@@ -145,7 +179,7 @@
         "response": "Response 1",
         "values": [
           "Just tell me already.+2",
-          "I’m not interested. +0",
+          "I'm not interested. +0",
           "You sure are fired up…+2"
         ]
       },
@@ -154,14 +188,14 @@
         "values": [
           "Calm yourself. +0",
           "Rumors are wrong all the time…+2",
-          "It’s none of your business. +0"
+          "It's none of our business. +2"
         ]
       },
       {
         "response": "Response 3",
         "values": [
           "Why? +0",
-          "I didn’t ask for that. +0"
+          "I didn't ask for that. +0"
         ]
       },
       {
@@ -180,7 +214,7 @@
         "response": "Response 1",
         "values": [
           "And what exactly will we win? +2",
-          "You’re so reliable.+3",
+          "You're so reliable.+3",
           "Chill out, dude. +0"
         ]
       },
@@ -196,8 +230,8 @@
         "response": "Response 3",
         "values": [
           "Fun…? +0",
-          "This isn’t like you. +0",
-          "You’re worrying me. +0"
+          "This isn't like you. +0",
+          "You're worrying me. +0"
         ]
       },
       {
@@ -210,14 +244,14 @@
       {
         "response": "Response 5",
         "values": [
-          "Let’s go. +0",
+          "Let's go. +0",
           "This is the only way... +0"
         ]
       },
       {
         "response": "Response 6",
         "values": [
-          "You’re riding our coattails. +0",
+          "You're riding our coattails. +0",
           "Would that really satisfy you? +0"
         ]
       },
@@ -225,8 +259,8 @@
         "response": "Response 7",
         "values": [
           "Do it yourself. +0",
-          "We’re leaving. +0",
-          "There’s no need. +0"
+          "We're leaving. +0",
+          "There's no need. +0"
         ]
       }
     ]
@@ -237,8 +271,8 @@
       {
         "response": "Response 1",
         "values": [
-          "I don’t wanna change his heart. +0",
-          "Let’s cancel the request. +0"
+          "I don't wanna change his heart. +0",
+          "Let's cancel the request. +0"
         ]
       },
       {
@@ -251,7 +285,7 @@
       {
         "response": "Response 3",
         "values": [
-          "I’m sure there is. +2",
+          "I'm sure there is. +2",
           "I hope so. +0",
           "Maybe the Phan-Site?+3"
         ]
@@ -272,7 +306,7 @@
       {
         "response": "Response 1",
         "values": [
-          "I’m not leaving.+3",
+          "I'm not leaving.+3",
           "You should run too. +2",
           "What are you going to do? +0"
         ]
@@ -280,9 +314,9 @@
       {
         "response": "Response 2",
         "values": [
-          "You’re just gonna take that? +2",
+          "You're just gonna take that? +2",
           "Believe in yourself. +2",
-          "They’re the real losers. +2"
+          "They're the real losers. +2"
         ]
       },
       {
@@ -309,9 +343,9 @@
       {
         "response": "Response 1",
         "values": [
-          "You, dead as a doornail. +0",
+          "Yup, dead as a doornail. +0",
           "You showed some real courage.+3",
-          "I’m glad you’re still alive. +2"
+          "I'm glad you're still alive. +2"
         ]
       },
       {
@@ -324,9 +358,9 @@
       {
         "response": "Response 3",
         "values": [
-          "Don’t use our real names. +0",
+          "Don't use our real names. +0",
           "This came out of nowhere. +0",
-          "I can’t wait to watch it. +0"
+          "I can't wait to watch it. +0"
         ]
       },
       {
@@ -334,14 +368,14 @@
         "values": [
           "Meh. +0",
           "What about a parfait instead? +0",
-          "I’m feeling steak, actually. +0"
+          "I'm feeling steak, actually. +0"
         ]
       },
       {
         "response": "Followup",
         "values": [
-          "The sparkle in your eye.+2",
-          "..... +0",
+          "The sparkle in your eyes.+2",
+          "...... +0",
           "Your hair? +0"
         ]
       }
@@ -367,7 +401,7 @@
       {
         "response": "Response 3",
         "values": [
-          "I didn’t do anything. +0",
+          "I didn't do anything. +0",
           "Nobody stole your heart. +0",
           "You changed yourself. +0"
         ]
@@ -375,7 +409,7 @@
       {
         "response": "Response 4",
         "values": [
-          "I’m sure you will. +0",
+          "I'm sure you will. +0",
           "Make it a bestseller. +0",
           "You have to write it first. +0"
         ]
