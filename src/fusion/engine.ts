@@ -26,6 +26,7 @@ import { ARCANA_ORDER } from "../types/fusion";
 import personasJson from "../data/fusion/personas.json";
 import fusionChartJson from "../data/fusion/fusionChart.json";
 import specialRecipesJson from "../data/fusion/specialRecipes.json";
+import treasureRulesJson from "../data/fusion/treasureRules.json";
 import wardenRequestsJson from "../data/fusion/wardenRequests.json";
 
 const personas = personasJson as Persona[];
@@ -52,11 +53,41 @@ for (const recipe of specialRecipes) {
    }
 }
 
+/** Treasure-demon fusion rule set (chinhodado's `rareCombosRoyal` model).
+ *  P-DATA-TREASURE owns `src/data/fusion/treasureRules.json`; the engine only
+ *  consumes it. The richer per-arcana shape is required because the real P5R
+ *  rank shift depends on both the treasure demon and the normal persona's arcana. */
+export interface TreasureRules {
+   /** Ordered list of treasure demon names. The index is the column into
+    *  `modifiers[arcana]`. Must match the order used by chinhodado's
+    *  `rarePersonaeRoyal`. */
+   order: string[];
+   /** Per-arcana rank modifiers. `modifiers[arcana][i]` is the index shift
+    *  applied when fusing `order[i]` with a persona of that arcana. */
+   modifiers: Partial<Record<Arcana, number[]>>;
+}
+
+function parseTreasureRules(raw: unknown): TreasureRules | undefined {
+   // The seeded file is `[]`; once P-DATA-TREASURE lands it becomes an object.
+   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return undefined;
+   const candidate = raw as TreasureRules;
+   if (!Array.isArray(candidate.order) || typeof candidate.modifiers !== "object") {
+      return undefined;
+   }
+   return candidate;
+}
+
+const defaultTreasureRules = parseTreasureRules(treasureRulesJson);
+
 function classify(p: Persona): Obtainability {
    if (p.dlc) return "dlc";
    if (p.treasure) return "treasure";
    if (p.special) return "special";
    return "fuse";
+}
+
+function isTreasure(p: Persona): boolean {
+   return !!p.treasure;
 }
 
 /** A persona that can be produced by a normal (chart-based) fusion. Max/ultimate
@@ -65,12 +96,11 @@ function isNormalResult(p: Persona): boolean {
    return !p.special && !p.treasure && !p.dlc;
 }
 
-/** A persona usable as a fusion INGREDIENT. Treasure demons follow special
- * rank-up/down rules we don't model, and DLC isn't guaranteed owned — so recipes
- * use standard/special/max personas only (matches calculators' default of
- * excluding DLC + treasure ingredients). */
+/** A persona usable as a fusion INGREDIENT. Treasure demons are handled by the
+ * rank-up/down rule; every other persona (standard, special, max, DLC) may be
+ * used in chart fusion. */
 function canBeIngredient(p: Persona): boolean {
-   return !p.treasure && !p.dlc;
+   return !p.treasure;
 }
 
 /** P5R fusion level: floor(average) + 1 (the chinhodado/aqiu384 proven offset). */
@@ -78,8 +108,49 @@ function fusionLevel(a: Persona, b: Persona): number {
    return Math.floor((a.level + b.level) / 2) + 1;
 }
 
-/** Forward-fuse two persona objects. Handles special dyads, same-arcana down-rank, and cross-arcana up-rank. */
-function fusePersonas(a: Persona, b: Persona): Persona | undefined {
+/** Fuse a treasure demon with a normal persona using the per-arcana rank shift.
+ *  Ported from chinhodado's `FusionCalculator.fuseRare`. */
+function fuseRare(
+   treasureRules: TreasureRules | undefined,
+   treasure: Persona,
+   normal: Persona
+): Persona | undefined {
+   if (!treasureRules) return undefined;
+   const treasureIndex = treasureRules.order.indexOf(treasure.name);
+   if (treasureIndex < 0) return undefined;
+
+   const modifiers = treasureRules.modifiers[normal.arcana];
+   if (!modifiers || treasureIndex >= modifiers.length) return undefined;
+
+   const personae = byArcana.get(normal.arcana) ?? [];
+   const mainIndex = personae.findIndex((p) => p.name === normal.name);
+   if (mainIndex < 0) return undefined;
+
+   let modifier = modifiers[treasureIndex];
+   if (modifier === 0) return undefined;
+
+   let newIndex = mainIndex + modifier;
+   let newPersona = personae[newIndex];
+
+   // Skip personas that can never be a fusion result (special/treasure/DLC).
+   // If we fall off either end, the fusion is impossible.
+   while (newPersona && !isNormalResult(newPersona)) {
+      if (modifier > 0) modifier++;
+      else if (modifier < 0) modifier--;
+      newIndex = mainIndex + modifier;
+      newPersona = personae[newIndex];
+   }
+
+   return newPersona;
+}
+
+/** Forward-fuse two persona objects. Handles special dyads, treasure rank rules,
+ * same-arcana down-rank, and cross-arcana up-rank. */
+function fusePersonas(
+   treasureRules: TreasureRules | undefined,
+   a: Persona,
+   b: Persona
+): Persona | undefined {
    // Special 2-persona recipes take precedence over the chart.
    for (const recipe of specialRecipes) {
       if (recipe.ingredients.length !== 2) continue;
@@ -89,8 +160,22 @@ function fusePersonas(a: Persona, b: Persona): Persona | undefined {
       }
    }
 
-   // Beyond explicit special recipes, we don't model treasure-demon rank rules or
-   // require DLC personas — so chart fusion only applies to standard ingredients.
+   const aTreasure = isTreasure(a);
+   const bTreasure = isTreasure(b);
+
+   // Treasure demons are never produced by fusion; keep them leaf nodes.
+   if (aTreasure && bTreasure) return undefined;
+
+   // Treasure + normal: use the per-arcana rank shift rule.
+   if (aTreasure || bTreasure) {
+      const treasure = aTreasure ? a : b;
+      const normal = aTreasure ? b : a;
+      // The non-treasure side must be a valid chart ingredient (i.e. not treasure).
+      if (!canBeIngredient(normal)) return undefined;
+      return fuseRare(treasureRules, treasure, normal);
+   }
+
+   // Standard chart fusion (DLC/special/max personas participate as ingredients).
    if (!canBeIngredient(a) || !canBeIngredient(b)) return undefined;
 
    const level = fusionLevel(a, b);
@@ -148,117 +233,152 @@ function searchPersonas(query: string): Persona[] {
       .sort((a, b) => a.name.localeCompare(b.name));
 }
 
-const recipeCache = new Map<string, Recipe[]>();
-function recipesFor(name: string): Recipe[] {
-   const cached = recipeCache.get(name);
-   if (cached) return cached;
-   const result = computeRecipesFor(name);
-   recipeCache.set(name, result);
-   return result;
-}
+function createRecipeComputer(treasureRules: TreasureRules | undefined) {
+   function computeRecipesFor(name: string): Recipe[] {
+      const target = byName.get(name);
+      if (!target) return [];
 
-function computeRecipesFor(name: string): Recipe[] {
-   const target = byName.get(name);
-   if (!target) return [];
+      const recipes: Recipe[] = [];
+      const seen = new Set<string>();
 
-   const recipes: Recipe[] = [];
-   const seen = new Set<string>();
+      // 1) Exact special-fusion recipes.
+      for (const recipe of specialRecipes) {
+         if (recipe.result !== name) continue;
+         const key = `special:${[...recipe.ingredients].sort().join(",")}`;
+         if (seen.has(key)) continue;
+         seen.add(key);
+         recipes.push({
+            result: name,
+            resultArcana: target.arcana,
+            ingredients: [...recipe.ingredients],
+            kind: "special",
+         });
+      }
 
-   // 1) Exact special-fusion recipes.
-   for (const recipe of specialRecipes) {
-      if (recipe.result !== name) continue;
-      const key = `special:${[...recipe.ingredients].sort().join(",")}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      recipes.push({
-         result: name,
-         resultArcana: target.arcana,
-         ingredients: [...recipe.ingredients],
-         kind: "special",
-      });
-   }
+      // Special/treasure/dlc personas are never produced by normal fusion.
+      if (!isNormalResult(target)) return recipes;
 
-   // Special/treasure/dlc/max personas are never produced by normal fusion.
-   if (!isNormalResult(target)) return recipes;
+      // 2) Dyad (chart-based) recipes, now including DLC ingredients.
+      const targetArcana = target.arcana;
+      const arcanas = ARCANA_ORDER;
 
-   // 2) Dyad (chart-based) recipes.
-   const targetArcana = target.arcana;
-   const arcanas = ARCANA_ORDER;
+      for (let i = 0; i < arcanas.length; i++) {
+         for (let j = i; j < arcanas.length; j++) {
+            const arcanaA = arcanas[i];
+            const arcanaB = arcanas[j];
+            if (fusionChart[arcanaA]?.[arcanaB] !== targetArcana) continue;
 
-   for (let i = 0; i < arcanas.length; i++) {
-      for (let j = i; j < arcanas.length; j++) {
-         const arcanaA = arcanas[i];
-         const arcanaB = arcanas[j];
-         if (fusionChart[arcanaA]?.[arcanaB] !== targetArcana) continue;
+            const listA = byArcana.get(arcanaA) ?? [];
+            const listB = byArcana.get(arcanaB) ?? [];
 
-         const listA = byArcana.get(arcanaA) ?? [];
-         const listB = byArcana.get(arcanaB) ?? [];
+            if (arcanaA === arcanaB) {
+               for (let x = 0; x < listA.length; x++) {
+                  for (let y = x + 1; y < listA.length; y++) {
+                     const pa = listA[x];
+                     const pb = listA[y];
+                     const pairKey = [pa.name, pb.name].sort().join("|");
+                     if (specialPairKeys.has(pairKey)) continue;
 
-         if (arcanaA === arcanaB) {
-            for (let x = 0; x < listA.length; x++) {
-               for (let y = x + 1; y < listA.length; y++) {
-                  const pa = listA[x];
-                  const pb = listA[y];
-                  const pairKey = [pa.name, pb.name].sort().join("|");
-                  if (specialPairKeys.has(pairKey)) continue;
-
-                  if (fusePersonas(pa, pb)?.name === name) {
-                     const key = `dyad:${pairKey}`;
-                     if (seen.has(key)) continue;
-                     seen.add(key);
-                     recipes.push({
-                        result: name,
-                        resultArcana: targetArcana,
-                        ingredients: [pa.name, pb.name].sort(),
-                        kind: "dyad",
-                     });
+                     if (fusePersonas(treasureRules, pa, pb)?.name === name) {
+                        const key = `dyad:${pairKey}`;
+                        if (seen.has(key)) continue;
+                        seen.add(key);
+                        recipes.push({
+                           result: name,
+                           resultArcana: targetArcana,
+                           ingredients: [pa.name, pb.name].sort(),
+                           kind: "dyad",
+                        });
+                     }
                   }
                }
-            }
-         } else {
-            for (const pa of listA) {
-               for (const pb of listB) {
-                  const pairKey = [pa.name, pb.name].sort().join("|");
-                  if (specialPairKeys.has(pairKey)) continue;
+            } else {
+               for (const pa of listA) {
+                  for (const pb of listB) {
+                     const pairKey = [pa.name, pb.name].sort().join("|");
+                     if (specialPairKeys.has(pairKey)) continue;
 
-                  if (fusePersonas(pa, pb)?.name === name) {
-                     const key = `dyad:${pairKey}`;
-                     if (seen.has(key)) continue;
-                     seen.add(key);
-                     recipes.push({
-                        result: name,
-                        resultArcana: targetArcana,
-                        ingredients: [pa.name, pb.name].sort(),
-                        kind: "dyad",
-                     });
+                     if (fusePersonas(treasureRules, pa, pb)?.name === name) {
+                        const key = `dyad:${pairKey}`;
+                        if (seen.has(key)) continue;
+                        seen.add(key);
+                        recipes.push({
+                           result: name,
+                           resultArcana: targetArcana,
+                           ingredients: [pa.name, pb.name].sort(),
+                           kind: "dyad",
+                        });
+                     }
                   }
                }
             }
          }
       }
+
+      // 3) Treasure-demon rank recipes that produce the target.
+      if (treasureRules) {
+         for (const treasureName of treasureRules.order) {
+            const treasure = byName.get(treasureName);
+            if (!treasure || !treasure.treasure) continue;
+            const list = byArcana.get(targetArcana) ?? [];
+            for (const normal of list) {
+               if (normal.name === name) continue; // can't fuse target into itself
+               if (isTreasure(normal)) continue;
+               const result = fuseRare(treasureRules, treasure, normal);
+               if (result?.name === name) {
+                  const pairKey = [treasure.name, normal.name].sort().join("|");
+                  const key = `treasure:${pairKey}`;
+                  if (seen.has(key)) continue;
+                  seen.add(key);
+                  recipes.push({
+                     result: name,
+                     resultArcana: targetArcana,
+                     ingredients: [treasure.name, normal.name].sort(),
+                     kind: "dyad",
+                     note: "treasure",
+                  });
+               }
+            }
+         }
+      }
+
+      return recipes;
    }
 
-   return recipes;
+   return computeRecipesFor;
 }
 
-function fuse(a: string, b: string): Persona | undefined {
-   const pa = byName.get(a);
-   const pb = byName.get(b);
-   if (!pa || !pb) return undefined;
-   return fusePersonas(pa, pb);
+export interface FusionEngineConfig {
+   /** Optional override treasure rules (used by tests with inline fixtures). */
+   treasureRules?: TreasureRules;
 }
 
-function node(name: string): FusionTreeNode | undefined {
-   const persona = byName.get(name);
-   if (!persona) return undefined;
-   return { persona, recipes: recipesFor(name), obtainable: classify(persona) };
-}
+export function createFusionEngine(config?: FusionEngineConfig): FusionEngine {
+   const treasureRules = config?.treasureRules ?? defaultTreasureRules;
+   const computeRecipesFor = createRecipeComputer(treasureRules);
 
-function wardenRequests(): WardenRequest[] {
-   return warden;
-}
+   const recipeCache = new Map<string, Recipe[]>();
+   function recipesFor(name: string): Recipe[] {
+      const cached = recipeCache.get(name);
+      if (cached) return cached;
+      const result = computeRecipesFor(name);
+      recipeCache.set(name, result);
+      return result;
+   }
 
-export function createFusionEngine(): FusionEngine {
+   function fuse(a: string, b: string): Persona | undefined {
+      const pa = byName.get(a);
+      const pb = byName.get(b);
+      if (!pa || !pb) return undefined;
+      return fusePersonas(treasureRules, pa, pb);
+   }
+
+   function node(name: string): FusionTreeNode | undefined {
+      const persona = byName.get(name);
+      if (!persona) return undefined;
+      return { persona, recipes: recipesFor(name), obtainable: classify(persona) };
+   }
+
    return {
       allPersonas,
       arcanaList,
@@ -272,3 +392,7 @@ export function createFusionEngine(): FusionEngine {
 }
 
 export const fusionEngine = createFusionEngine();
+
+function wardenRequests(): WardenRequest[] {
+   return warden;
+}
