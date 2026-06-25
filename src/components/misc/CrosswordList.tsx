@@ -2,6 +2,7 @@ import { useState } from "react";
 import type { CrosswordItem } from "../../types";
 import { crosswordData } from "../../data/crosswords";
 import { HighlightText } from "../../utils/highlight";
+import { Panel } from "../ui/Panel";
 
 interface CrosswordListProps {
    highlightQuery?: string;
@@ -21,41 +22,41 @@ export const CrosswordList = ({ highlightQuery, items }: CrosswordListProps) => 
       : data;
 
    return (
-      <div className="p-3">
+      <div className="p5-rise">
          {!items && (
-            <div className="mb-4 bg-gray-900 p-3 rounded-lg">
+            <div className="mb-3">
                <input
                   type="text"
                   placeholder="Filter crossword answers..."
-                  className="w-full px-3 py-2 bg-gray-800 text-white rounded"
+                  className="w-full px-3 py-2 bg-p5-ink text-p5-white placeholder-p5-muted outline-none border border-p5-panel focus:border-p5-red clip-angular-sm transition-colors"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                />
             </div>
          )}
 
-         <div className="bg-black rounded-lg shadow-lg overflow-hidden">
+         <Panel className="overflow-hidden">
             <table className="w-full border-collapse">
-               <thead className="bg-gray-800">
+               <thead className="bg-p5-ink">
                   <tr>
-                     <th className="p-3 text-left text-gray-200">Clue</th>
-                     <th className="p-3 text-left text-gray-200 w-1/3">Answer</th>
+                     <th className="p-3 text-left text-p5-white p5-heading text-sm uppercase">Clue</th>
+                     <th className="p-3 text-left text-p5-red p5-heading text-sm uppercase w-1/3">Answer</th>
                   </tr>
                </thead>
-               <tbody>
+               <tbody className="divide-y divide-p5-ink">
                   {filteredData.map((item, index) => (
-                     <tr key={index} className="border-b border-gray-800">
-                        <td className="p-3 text-gray-300">
+                     <tr key={index} className="hover:bg-p5-ink/50 transition-colors">
+                        <td className="p-3 text-p5-white">
                            <HighlightText text={item.clue} query={highlightQuery} />
                         </td>
-                        <td className="p-3 font-bold text-red-500">
+                        <td className="p-3 font-bold text-p5-red-bright">
                            <HighlightText text={item.answer} query={highlightQuery} />
                         </td>
                      </tr>
                   ))}
                </tbody>
             </table>
-         </div>
+         </Panel>
       </div>
    );
 };
