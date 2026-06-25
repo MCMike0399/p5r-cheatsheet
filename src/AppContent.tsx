@@ -91,7 +91,7 @@ export const AppContent = () => {
 
          return (
             <div className="p-3">
-               <h2 className="text-xl font-bold mb-3">Search Results</h2>
+               <h2 className="text-xl p5-heading text-p5-white mb-3">Search Results</h2>
 
                {noResults ? (
                   <div className="flex justify-center items-center h-32">
@@ -101,7 +101,7 @@ export const AppContent = () => {
                   <>
                      {confResults.length > 0 && (
                         <div className="mb-6">
-                           <h2 className="text-2xl font-bold text-gray-100 mb-4">Confidants</h2>
+                           <h2 className="text-2xl p5-heading text-p5-white mb-4">Confidants</h2>
                            {confResults.map((confidant) => (
                               <ConfidantView
                                  key={confidant.id}
@@ -114,13 +114,13 @@ export const AppContent = () => {
                      )}
                      {negResults.length > 0 && (
                         <div className="mb-6">
-                           <h2 className="text-2xl font-bold text-gray-100 mb-4">Negotiations</h2>
+                           <h2 className="text-2xl p5-heading text-p5-white mb-4">Negotiations</h2>
                            <NegotiationsListView negotiations={negResults} highlightQuery={debouncedText} />
                         </div>
                      )}
                      {crossResults.length > 0 && (
                         <div className="mb-6">
-                           <h2 className="text-2xl font-bold text-gray-100 mb-4">Crosswords</h2>
+                           <h2 className="text-2xl p5-heading text-p5-white mb-4">Crosswords</h2>
                            <CrosswordList items={crossResults} highlightQuery={debouncedText} />
                         </div>
                      )}
@@ -144,7 +144,7 @@ export const AppContent = () => {
             }
             return (
                <div>
-                  <h2 className="text-xl font-bold p-4">Confidants</h2>
+                  <h2 className="text-xl p5-heading text-p5-white p-4">Confidants</h2>
                   <ConfidantGrid
                      confidants={confidants}
                      onSelectConfidant={setSelectedConfidantId}
@@ -156,7 +156,7 @@ export const AppContent = () => {
          case "negotiations":
             return (
                <div className="p-3">
-                  <h2 className="text-xl font-bold mb-3">Shadow Negotiations</h2>
+                  <h2 className="text-xl p5-heading text-p5-white mb-3">Shadow Negotiations</h2>
                   <NegotiationsListView negotiations={negotiations} />
                </div>
             );
@@ -167,16 +167,16 @@ export const AppContent = () => {
          case "misc":
             return (
                <div className="p-3">
-                  <h2 className="text-xl font-bold mb-3">Crossword Answers</h2>
+                  <h2 className="text-xl p5-heading text-p5-white mb-3">Crossword Answers</h2>
                   <CrosswordList />
 
-                  <h2 className="text-xl font-bold mb-3 mt-6">Darts Encouragement Answers</h2>
+                  <h2 className="text-xl p5-heading text-p5-white mb-3 mt-6">Darts Encouragement Answers</h2>
                   <p className="text-sm text-gray-400 mb-2">
                      Best responses during Round 4 of the darts minigame at Penguin Sniper (Kichijoji).
                   </p>
                   <DartsList items={darts} />
 
-                  <h2 className="text-xl font-bold mb-3 mt-6">Justine & Caroline Outings</h2>
+                  <h2 className="text-xl p5-heading text-p5-white mb-3 mt-6">Justine & Caroline Outings</h2>
                   <p className="text-sm text-gray-400 mb-2">
                      Talk to Justine outside the Velvet Room at night. Available until 12/19 (except the final outing).
                   </p>
@@ -190,11 +190,13 @@ export const AppContent = () => {
    };
 
    return (
-      <div className="min-h-screen bg-black text-gray-100">
+      <div className="min-h-screen bg-p5-black text-p5-white">
          {/* Slim top title bar */}
-         <header className="bg-gray-950 border-b border-gray-800">
+         <header className="bg-p5-black border-b-2 border-p5-red">
             <div className="container mx-auto px-4 py-2">
-               <h1 className="text-lg font-bold text-red-600">P5R Guide</h1>
+               <h1 className="p5-heading text-xl text-p5-red">
+                  P5R <span className="text-p5-white">Guide</span>
+               </h1>
             </div>
          </header>
 

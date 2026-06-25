@@ -136,7 +136,16 @@ function searchPersonas(query: string): Persona[] {
       .sort((a, b) => a.name.localeCompare(b.name));
 }
 
+const recipeCache = new Map<string, Recipe[]>();
 function recipesFor(name: string): Recipe[] {
+   const cached = recipeCache.get(name);
+   if (cached) return cached;
+   const result = computeRecipesFor(name);
+   recipeCache.set(name, result);
+   return result;
+}
+
+function computeRecipesFor(name: string): Recipe[] {
    const target = byName.get(name);
    if (!target) return [];
 

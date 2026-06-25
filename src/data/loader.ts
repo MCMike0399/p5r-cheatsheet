@@ -20,6 +20,7 @@ import TakutoMaruki from "./confidants/Takuto_Maruki.json";
 import ToranosukeYoshida from "./confidants/Toranosuke_Yoshida.json";
 import YusukeKitagawa from "./confidants/Yusuke_Kitagawa.json";
 import YuukiMishima from "./confidants/Yuuki_Mishima.json";
+import Morgana from "./confidants/Morgana.json";
 import NegotiationData from "./negotiation.json";
 
 const confidantFiles = [
@@ -32,6 +33,7 @@ const confidantFiles = [
    { name: "Ichiko Ohya", shortName: "Ohya", arcana: "Devil", data: IchikoOhya as RawConfidantRank[] },
    { name: "Kasumi Yoshizawa", shortName: "Kasumi", arcana: "Faith", data: KasumiYoshizawa as RawConfidantRank[] },
    { name: "Makoto Nijima", shortName: "Makoto", arcana: "Priestess", data: MakotoNijima as RawConfidantRank[] },
+   { name: "Morgana", shortName: "Morgana", arcana: "Magician", data: Morgana as RawConfidantRank[] },
    { name: "Munehisa Iwai", shortName: "Iwai", arcana: "Hanged Man", data: MunehisaIwai as RawConfidantRank[] },
    { name: "Ryuji Sakamoto", shortName: "Ryuji", arcana: "Chariot", data: RyujiSakamoto as RawConfidantRank[] },
    { name: "Sadayo Kawakami", shortName: "Kawakami", arcana: "Temperance", data: SadayoKawakami as RawConfidantRank[] },

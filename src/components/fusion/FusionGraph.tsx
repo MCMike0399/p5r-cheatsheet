@@ -15,6 +15,8 @@ const obtainLabel: Record<Obtainability, string> = {
    base: "Obtain directly",
 };
 
+const RECIPE_CAP = 24;
+
 export const FusionGraph = ({ rootName }: FusionGraphProps) => {
    const { fusion } = useData();
    // Traversal stack: root is pushed when props change; user drills deeper / backtracks.
@@ -36,8 +38,14 @@ export const FusionGraph = ({ rootName }: FusionGraphProps) => {
    const node = fusion.node(currentName);
    if (!node) return <div className="text-p5-muted text-sm">Unknown persona: {currentName}</div>;
 
-   const recipes = fusion.recipesFor(currentName);
-   const isLeaf = recipes.length === 0;
+   const allRecipes = fusion.recipesFor(currentName);
+   const isLeaf = allRecipes.length === 0;
+   // Easiest first (fewest ingredients, then lowest combined level); cap the list so a
+   // persona with 100+ recipes (e.g. Hecatoncheires) stays instant to render.
+   const recipeCost = (r: Recipe) => r.ingredients.reduce((s, n) => s + (fusion.getPersona(n)?.level ?? 0), 0);
+   const recipes = [...allRecipes]
+      .sort((a, b) => a.ingredients.length - b.ingredients.length || recipeCost(a) - recipeCost(b))
+      .slice(0, RECIPE_CAP);
 
    const pushNode = (name: string) => {
       if (name === currentName) return;
@@ -115,6 +123,11 @@ export const FusionGraph = ({ rootName }: FusionGraphProps) => {
                {recipes.map((recipe, i) => (
                   <RecipeCard key={`${recipe.result}-${i}`} recipe={recipe} fusion={fusion} onIngredientClick={pushNode} />
                ))}
+               {allRecipes.length > recipes.length && (
+                  <div className="text-p5-muted text-xs pt-1">
+                     Showing the {recipes.length} easiest of {allRecipes.length} recipes.
+                  </div>
+               )}
             </div>
          )}
       </div>
