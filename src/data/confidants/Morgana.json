@@ -1,0 +1,233 @@
+[
+  {
+    "rank": "Rank 1",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "It doesn't have a home. +0",
+          "It was abandoned. +0",
+          "It followed me here. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Is that form a human...? +0",
+          "Is that form a cat? +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "What are those? +0",
+          "Really? +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Let's do this. +0",
+          "Fine, I guess... +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 2",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "You're way too excited. +0",
+          "That's not catnip... +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 3",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "We're on a roll. +0",
+          "We can't get too cocky. +0",
+          "It's all thanks to you. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "A human. +0",
+          "A monster. +0",
+          "A cat. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "Probably... +0",
+          "We'll know eventually. +0",
+          "You like someone? +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 4",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Motorcycles are cooler. +0",
+          "Maybe you're a Persona? +0",
+          "I get carsick... +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "It was a coincidence. +0",
+          "I just got lucky. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 5",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "They probably want to... +0",
+          "They can't. +0",
+          "They're too scared. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I'm sure you are. +0",
+          "Just be confident. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 6",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Yeah, let's do it. +0",
+          "What should we do...? +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I hope so. +0",
+          "I don't know. +0",
+          "You sure you're human? +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "Who knows? +0",
+          "I'm just lucky. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 7",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Bad dream? +0",
+          "What's wrong? +0",
+          "You were groaning. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Are you OK? +0",
+          "Cats get sunburns? +0",
+          "You're burnt black. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "It wouldn't bother me. +0",
+          "You're already weird. +0",
+          "Is this a confession? +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Yeah. +0",
+          "Do what you want. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 8",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Let's do it, together. +0",
+          "I expect great things. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 9",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "It's OK. +0",
+          "It happens to everyone. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Make us more famous? +0",
+          "Get your own room? +0",
+          "I don't know. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank MAX",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "I'm not tired at all. +0",
+          "Just say it. +0",
+          "What's up? +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Are you sad about that? +0",
+          "That's good. +0",
+          "Stay here forever. +0"
+        ]
+      }
+    ]
+  }
+]
