@@ -18,7 +18,7 @@
       {
         "response": "Response 1",
         "values": [
-          "You like coffee? +3",
+          "You like coffee? +2",
           "Are you opening a café? +3",
           "Are you starting a farm? +3"
         ]
@@ -35,15 +35,15 @@
         "response": "Response 3",
         "values": [
           "This is a complex issue. +3",
-          "You might be wrong. +3",
-          "Maybe you should fire him. +3"
+          "You might be wrong. +2",
+          "Maybe you should fire him. +2"
         ]
       },
       {
         "response": "Followup",
         "values": [
-          "Moonlight Carrot. +3",
-          "Sun Tomato. +3",
+          "Moonlight Carrot. +2",
+          "Sun Tomato. +2",
           "Jewel Melon. +3"
         ]
       }
@@ -71,15 +71,15 @@
       {
         "response": "Response 3",
         "values": [
-          "I have. +3",
+          "I have. +2",
           "Not yet. +3",
-          "Too many times to count. +3"
+          "Too many times to count. +2"
         ]
       },
       {
         "response": "Followup",
         "values": [
-          "Smart response.+3",
+          "Smart response. +2",
           "Sounds like a hassle. +0",
           "Which friend? +0"
         ]
@@ -146,8 +146,8 @@
         "response": "Response 1",
         "values": [
           "Trust who you want to trust. +0",
-          "Somebody’s telling the truth.+3",
-          "Trust no one.+3"
+          "Somebody’s telling the truth. +3",
+          "Trust no one. +2"
         ]
       },
       {
@@ -155,15 +155,15 @@
         "values": [
           "Are you really considering it? +0",
           "You can’t give in. +0",
-          "There has to be another way.+3"
+          "There has to be another way. +2"
         ]
       },
       {
         "response": "Response 3",
         "values": [
-          "That doesn’t matter now. +3",
+          "That doesn’t matter now. +2",
           "You didn’t have a choice. +0",
-          "I don’t think so.+3"
+          "I don’t think so. +3"
         ]
       },
       {
@@ -171,7 +171,7 @@
         "values": [
           "Are you okay? +0",
           "We're all here for you. +0",
-          "Pinch yourself.+3"
+          "Pinch yourself. +2"
         ]
       }
     ]
@@ -182,15 +182,15 @@
       {
         "response": "Response 1",
         "values": [
-          "That’s fascinating +3",
-          "You’re so studious. +3",
+          "That’s fascinating. +3",
+          "You’re so studious. +2",
           "Can you make some for me? +3"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "I had no idea.+3",
+          "I had no idea. +2",
           "That’s a surprise. +0",
           "I could’ve guessed that. +0"
         ]
@@ -220,8 +220,8 @@
       {
         "response": "Followup",
         "values": [
-          "You can talk to me anytime.+3",
-          "Let him say what he wants.+3",
+          "You can talk to me anytime. +2",
+          "Let him say what he wants. +2",
           "Wanna run away together? +0"
         ]
       }
@@ -241,13 +241,13 @@
       {
         "response": "Response 2",
         "values": [
-          "That sounds really tough…+3",
+          "That sounds really tough… +2",
           "You should ask some employees. +0",
-          "What do you want to do?+3"
+          "What do you want to do? +3"
         ]
       },
       {
-        "response": "Response3",
+        "response": "Response 3",
         "values": [
           "What does Takakura-san think? +3",
           "There has to be a way. +3",
@@ -265,7 +265,7 @@
         "response": "Followup",
         "values": [
           "Don't relax yet. +0",
-          "I'll always have your back.+3",
+          "I'll always have your back. +2",
           "So what's this \"magic item\"? +0"
         ]
       }
@@ -287,7 +287,7 @@
         "values": [
           "It’ll help him understand you. +3",
           "He’s going to love it. +3",
-          "He might not like it. +3"
+          "He might not like it. +0"
         ]
       },
       {
@@ -295,15 +295,15 @@
         "values": [
           "I’ll be cheering for you. +3",
           "You’re amazing, Haru. +3",
-          "Are you sure you can do it? +3"
+          "Are you sure you can do that? +2"
         ]
       },
       {
         "response": "Followup",
         "values": [
           "You can understand them? +0",
-          "It's in your nature to nurture.+3",
-          "I want some too.+3"
+          "It's in your nature to nurture. +2",
+          "I want some too. +2"
         ]
       }
     ]
@@ -323,7 +323,7 @@
         "response": "Response 2",
         "values": [
           "I’m sure you’ll do great. +3",
-          "It’ll be fine. +3",
+          "It’ll be fine. +2",
           "Give it all you’ve got, Haru. +3"
         ]
       },
@@ -338,7 +338,7 @@
       {
         "response": "Response 4",
         "values": [
-          "He saw us as good friends. +0",
+          "He saw us as good friends. +0(PLATONIC)",
           "I like you too, Haru. +0(ROMANCE)"
         ]
       },
@@ -346,8 +346,44 @@
         "response": "Followup",
         "values": [
           "What're you up to? +0",
-          "I wanted to hear your voice.+3",
-          "I miss you.+3"
+          "I wanted to hear your voice. +2",
+          "I miss you. +2"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Will things be OK? +0",
+          "That’s good to hear. +2",
+          "You’ve done great, Haru. +3"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I’m sure you’ll succeed. +3",
+          "This won’t be easy. +2",
+          "It all comes down to flavor. +2"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "If you want. +0",
+          "Probably not. +0",
+          "It’s hard work, you know. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "I look forward to that. +0",
+          "I'll bring you a present. +0"
         ]
       }
     ]
@@ -367,8 +403,8 @@
         "response": "Response 2",
         "values": [
           "I’m sure you’ll succeed. +3",
-          "This won’t be easy. +3",
-          "It all comes down to flavor. +3"
+          "This won’t be easy. +2",
+          "It all comes down to flavor. +2"
         ]
       },
       {
@@ -383,7 +419,7 @@
         "response": "Response 4",
         "values": [
           "I’m glad too. +3",
-          "Don’t deny yourself. +3",
+          "Don’t deny yourself. +2",
           "Just my teammate? +3"
         ]
       }

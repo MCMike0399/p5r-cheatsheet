@@ -1,5 +1,42 @@
 [
   {
+    "rank": "Rank 1",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Let's help. +0",
+          "Let's watch. +0",
+          "Let's ignore her. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "She's my friend. +0",
+          "She's family. +0",
+          "Sorry for the trouble. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I can't move. +0",
+          "Are you a remora? +0",
+          "I'm happy. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Is this a deal? +0",
+          "Sounds good. +0",
+          "I'm not an item... +0"
+        ]
+      }
+    ]
+  },
+  {
     "rank": "Rank 2",
     "responses": [
       {
@@ -21,7 +58,7 @@
         "response": "Response 3",
         "values": [
           "Sounds good to me. +0",
-          "Can you tell me again?Repeat Response"
+          "Can you tell me again? +0"
         ]
       },
       {
@@ -262,6 +299,14 @@
         ]
       },
       {
+        "response": "Response 6",
+        "values": [
+          "A true friend. +2",
+          "A partner. +2",
+          "A key item. +2"
+        ]
+      },
+      {
         "response": "Response 5-7",
         "values": [
           "I would like that / If that’s OK with you. +0",
@@ -275,6 +320,41 @@
           "Instant yakisoba. +0",
           "Morgana. +0",
           "Do I really have to say it?+2"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Take your time. +3",
+          "You can do this. +3",
+          "We'll do it together. +3"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "You can't lose to her. +3",
+          "Do you want a job too? +2"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I honor my promises. +0",
+          "Just keep it cheap. +0",
+          "You remember that? +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "I'm counting on you. +0",
+          "That's a lot of pressure. +0"
         ]
       }
     ]

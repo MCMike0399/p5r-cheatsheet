@@ -5,9 +5,9 @@
       {
         "response": "Followup",
         "values": [
-          "Sure. +1",
-          "I guess we can. +1",
-          "Lucky me.+2"
+          "Sure. +2",
+          "I guess we can. +2",
+          "Lucky me. +3"
         ]
       }
     ]
@@ -245,7 +245,7 @@
       {
         "response": "Response 1",
         "values": [
-          "Give it all you go.+2",
+          "Give it all you got. +2",
           "Do you feel confident? +0",
           "You can do it. +0"
         ]
@@ -278,6 +278,41 @@
           "Anything for you. +2",
           "It was all a big coincidence. +2",
           "It was love at first sight. +2"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "That’s rough. +2",
+          "You'll triumph in the end. +3",
+          "Just don't lose. +3"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I believe in you. +0",
+          "I'll be with you. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "So you know. +0",
+          "What do you mean? +0",
+          "We do. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Thank you. +0",
+          "That's reassuring. +0"
         ]
       }
     ]

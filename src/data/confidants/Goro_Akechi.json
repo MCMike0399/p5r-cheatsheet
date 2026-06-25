@@ -1,5 +1,24 @@
 [
   {
+    "rank": "Rank 1",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "They wouldn't run. +0",
+          "They'd fight to the end. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "That's fine by me. +0",
+          "I'd love to. +0"
+        ]
+      }
+    ]
+  },
+  {
     "rank": "Rank 2",
     "responses": [
       {
@@ -92,8 +111,8 @@
         "response": "Followup",
         "values": [
           "That was careless, huh? +0",
-          "Wasn't it fun?+2",
-          "I can always dress you up again."
+          "Wasn't it fun? +2",
+          "I can always dress you up again. +0"
         ]
       }
     ]
@@ -295,7 +314,7 @@
         "response": "Response 5",
         "values": [
           "But we're teammates now. +0",
-          "Wnat to join us? +0"
+          "You want to join us? +0"
         ]
       },
       {
@@ -381,7 +400,15 @@
     ]
   },
   {
-    "rank": "Rank 9 - MAX",
-    "responses": []
+    "rank": "Rank 10",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "You better deliver your promise. +0",
+          "I'll hold on to your glove. +0"
+        ]
+      }
+    ]
   }
 ]

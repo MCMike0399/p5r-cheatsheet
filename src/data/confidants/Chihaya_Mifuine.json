@@ -18,17 +18,17 @@
       {
         "response": "Response 1",
         "values": [
-          "Suggest she gives up.",
-          "Change her boss’s heart.",
+          "Suggest she gives up. +0",
+          "Change her boss’s heart. +0",
           "Encourage her. +0"
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "Hrahhh!",
+          "Hrahhh! +0",
           "Overturn your fate! +0",
-          "Fight the power!"
+          "Fight the power! +0"
         ]
       },
       {
@@ -54,17 +54,17 @@
       {
         "response": "Response 1",
         "values": [
-          "Go for the money.",
+          "Go for the money. +0",
           "Follow his heart. +0",
-          "Chase a promotion."
+          "Chase a promotion. +0"
         ]
       },
       {
         "response": "Response 2",
         "values": [
           "Thieves may steal her away. +0",
-          "Marriage kills individuality.",
-          "She’ll be sad if you break it off."
+          "Marriage kills individuality. +0",
+          "She'll be sad if you break it off. +0"
         ]
       },
       {
@@ -309,6 +309,55 @@
           "I wanted to hear your voice too.+2",
           "Oh, you didn't mean it...? +0",
           "..... +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "You seem to be well. +2",
+          "You've changed. +2"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "You should. +0",
+          "It's never too late. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I support you. +3",
+          "You have strong convictions. +3"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "I wonder if you're right… +0",
+          "So what if I am the Trickster? +0",
+          "You're pretty sharp. +0"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "It's not a problem. +0",
+          "Are you worried about me? +0",
+          "What does it mean? +0"
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "Thank you. +0",
+          "That's reassuring. +0"
         ]
       }
     ]

@@ -3,11 +3,41 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "A gun enthusiast. +0",
+          "A gun customization guru. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I'm not sure I follow. +0",
+          "This sounds suspicious. +0",
+          "Just let me buy them already. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "That's a terrible deal. +0",
+          "What's your goal here? +0",
+          "I'd rather not break the law. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "I'll do what I can. +0",
+          "If it's not too dangerous. +0"
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
-          "Leave it to me. +1",
+          "Leave it to me. +2",
           "As long as it's safe... +1",
-          "So what's my first job?+3"
+          "So what's my first job? +3"
         ]
       }
     ]
@@ -25,12 +55,26 @@
       {
         "response": "Response 2",
         "values": [
+          "That's probably the signal. +0",
+          "Iwai seems... really sick. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "Yeah, I really need to call him. +0",
+          "I guess I should call him... +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
           "Nothing in particular. +0",
           "I was daydreaming, sorry. +0"
         ]
       },
       {
-        "response": "Response 3",
+        "response": "Response 5",
         "values": [
           "Who was that guy? +0",
           "What should I do now?+2",

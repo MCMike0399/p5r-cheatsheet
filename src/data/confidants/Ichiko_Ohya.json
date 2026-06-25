@@ -3,6 +3,36 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "That too. +0",
+          "No, not that. +0",
+          "I have Phantom Thieves news. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Nothing really. +0",
+          "I'll let you know later. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I support them. +0",
+          "The bad guys are bad. +0",
+          "Nothing fishy here. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Sounds great. +0",
+          "Write something good. +0"
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
           "Thanks +0",
@@ -345,6 +375,41 @@
           "I wanted to hear your voice.+2",
           "Please don't dump me.+2",
           "IloveyouIloveyouIloveyou. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "You two are on good terms? +0",
+          "What're you up to? +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "You're really earnest. +2",
+          "Is that entertainment? +3",
+          "You don't need my info? +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I'm glad to hear that. +3",
+          "I'll read the next issue. +3"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "So you knew all along? +0",
+          "It's just a coincidence. +0",
+          "Lala's the real phantom thief. +0"
         ]
       }
     ]

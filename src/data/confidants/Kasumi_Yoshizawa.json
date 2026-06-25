@@ -1,5 +1,118 @@
 [
   {
+    "rank": "Rank 1",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "You're hurting her. +0",
+          "I go to Shujin too. +0",
+          "Could I ask you for directions? +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Are you okay? +0",
+          "Was that guy hassling you? +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "Because I wanted to. +0",
+          "I couldn't look the other way. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "We've disbanded. +0",
+          "They ditched me. +0"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "Sure. +0",
+          "This is soup, though. +0"
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "Don't worry, it was nothing. +0",
+          "You're welcome. +0"
+        ]
+      },
+      {
+        "response": "Response 7",
+        "values": [
+          "The other day? +0",
+          "About what? +0"
+        ]
+      },
+      {
+        "response": "Response 8",
+        "values": [
+          "Were you disappointed? +0",
+          "Were you surprised? +0",
+          "For real? +0"
+        ]
+      },
+      {
+        "response": "Response 9",
+        "values": [
+          "I've done none of that. +0",
+          "Well, that's a first for me. +0",
+          "I drive without a license, too. +0"
+        ]
+      },
+      {
+        "response": "Response 10",
+        "values": [
+          "I'm [first name] [surname]. +0",
+          "I'm [surname], a second-year. +0"
+        ]
+      },
+      {
+        "response": "Response 11",
+        "values": [
+          "So, you're Kasumi Yoshizawa? +0",
+          "You dropped this. +0"
+        ]
+      },
+      {
+        "response": "Response 12",
+        "values": [
+          "That was impressive. +0",
+          "Are you an athlete? +0"
+        ]
+      },
+      {
+        "response": "Response 13",
+        "values": [
+          "Can you teach me that stuff? +0",
+          "I want to learn your moves. +0"
+        ]
+      },
+      {
+        "response": "Response 14",
+        "values": [
+          "Sure you want my help? +0",
+          "You want my advice? +0"
+        ]
+      },
+      {
+        "response": "Response 15",
+        "values": [
+          "Hope I'm helpful to you. +0",
+          "We have a deal. +0"
+        ]
+      }
+    ]
+  },
+  {
     "rank": "Rank 2",
     "responses": [
       {
@@ -147,7 +260,7 @@
       {
         "response": "Response 3",
         "values": [
-          "Do they suit your dad, though? =0",
+          "Do they suit your dad, though? +0",
           "I'm not so sure... +0"
         ]
       },
@@ -268,6 +381,32 @@
           "Swimming.+3",
           "Running. +2",
           "Gymnastics.+3"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 5.5",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "Don't hide from the truth. +0",
+          "...... +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Are you serious? +0",
+          "Don't do this... +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "You need to stop. +0",
+          "Our fight's over. +0"
         ]
       }
     ]
@@ -568,6 +707,57 @@
           "Get used to it.+3",
           "Should I hang up...? +0",
           "That's just how it is. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "You look radiant today. +0",
+          "Now I'm getting nervous. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "It's all Sumire. +0",
+          "Just watch. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "You must be happy. +0",
+          "I'm so relieved. +0",
+          "It's only natural, Sumire. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "You did all the work. +3",
+          "We're not done yet. +3",
+          "It's been my pleasure. +3"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "Bring it on. +0",
+          "Give me a break. +0",
+          "I'll get my passport. +0"
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "I'm counting on you. +3",
+          "Don't get ahead of yourself. +3",
+          "We're our world's champions. +3"
         ]
       }
     ]

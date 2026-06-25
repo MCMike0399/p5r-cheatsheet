@@ -3,11 +3,79 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "What do you plan on doing? +0",
+          "Way to go, advisor! +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "That's not true. +0",
+          "You're totally right. +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "The movie theater. +0",
+          "Karaoke. +0",
+          "The arcade. +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Let's go now. +0",
+          "It'll be a field trip. +0"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "Want to try it? +0",
+          "You can do it. +0",
+          "It'll be an experience. +0"
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "Well, what did you think? +0",
+          "You were really into it... +0",
+          "You're a real gamer. +0"
+        ]
+      },
+      {
+        "response": "Response 7",
+        "values": [
+          "You're so sharp. +0",
+          "That might just work. +0"
+        ]
+      },
+      {
+        "response": "Response 8",
+        "values": [
+          "You really stood out. +0",
+          "You still have much to learn. +0",
+          "That was a new side of you. +0"
+        ]
+      },
+      {
+        "response": "Response 9",
+        "values": [
+          "Ideas? +0",
+          "I don't mind. +0",
+          "I look forward to it. +0"
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
-          "Let's go again sometime. +2",
-          "It's a new you. +1",
-          "The red-light district next+3"
+          "Let's go again sometime. +3",
+          "It's a new you. +3",
+          "The red-light district next? +3"
         ]
       }
     ]
@@ -206,7 +274,7 @@
         ]
       },
       {
-        "response": "Response3",
+        "response": "Response 3",
         "values": [
           "Who was their leader? +0",
           "What gang was it? +0"
@@ -215,9 +283,9 @@
       {
         "response": "Response 4",
         "values": [
-          "That’s a horrible story.+3",
-          "Was it tough without him?? +2",
-          "He was a noble man.+3"
+          "That’s a horrible story. +3",
+          "Was it tough without him? +2",
+          "He was a noble man. +3"
         ]
       },
       {
@@ -245,9 +313,9 @@
       {
         "response": "Followup",
         "values": [
-          "Of course..+2",
+          "Of course. +2",
           "I guess so. +0",
-          "It's the role I always hoped for.+2"
+          "It's the role I always hoped for. +2"
         ]
       }
     ]
@@ -295,7 +363,7 @@
         "response": "Response 3",
         "values": [
           "It looked like it hurt. +0",
-          "That was the right move.+2",
+          "That was the right move. +3",
           "You really smacked her. +0"
         ]
       },
@@ -324,9 +392,61 @@
       {
         "response": "Followup",
         "values": [
-          "I'd do anything for you.+2",
-          "Were you scared? +0",
-          "No big deal.+2"
+          "No problem at all. / I'd do anything for you. +2",
+          "Man, that got tense. / Were you scared? +0",
+          "You could always slap me too. / No big deal. +0"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": "Rank 10 (Friendship)",
+    "responses": [
+      {
+        "response": "Response 1",
+        "values": [
+          "That’s incredible. +2",
+          "Your slap worked wonders. +0",
+          "I’m so relieved. +0"
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "Are you stressing over exams? +2",
+          "Back to studying? +0",
+          "For your sister? +0"
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "Police commissioner? +0",
+          "That sounds difficult. +2",
+          "Why did you choose that? +0"
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "What an admirable goal. +3",
+          "That’s an amazing dream. +2",
+          "Your father would be proud. +3"
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "Maybe a bit. +2",
+          "We went through so much... +3"
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "Haha, yeah. +0",
+          "It’s not funny at all. +0",
+          "Just be careful, OK? +2"
         ]
       }
     ]
