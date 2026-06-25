@@ -45,6 +45,18 @@ for (const arcana of ARCANA_ORDER) {
    byArcana.set(arcana, list);
 }
 
+/** Per-arcana lists for TREASURE (rare) fusion indexing. Treasure demons are not
+ * part of an arcana's rank order (chinhodado's model + the treasureRules algorithm),
+ * so they are excluded here; the rank shifts are calibrated to this treasure-free
+ * ordering. (Normal/special/max/DLC personas keep their rank positions.) */
+const byArcanaForRare = new Map<Arcana, Persona[]>();
+for (const [arcana, list] of byArcana) {
+   byArcanaForRare.set(
+      arcana,
+      list.filter((p) => !p.treasure)
+   );
+}
+
 /** Two-ingredient special recipes, keyed by sorted ingredient names for dedup. */
 const specialPairKeys = new Set<string>();
 for (const recipe of specialRecipes) {
@@ -68,13 +80,16 @@ export interface TreasureRules {
 }
 
 function parseTreasureRules(raw: unknown): TreasureRules | undefined {
-   // The seeded file is `[]`; once P-DATA-TREASURE lands it becomes an object.
-   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return undefined;
-   const candidate = raw as TreasureRules;
-   if (!Array.isArray(candidate.order) || typeof candidate.modifiers !== "object") {
-      return undefined;
+   // P-DATA-TREASURE ships the canonical array `[{ treasure, shifts: { <arcana>: int } }]`.
+   // Convert it to the internal { order, modifiers } shape fuseRare expects.
+   if (!Array.isArray(raw) || raw.length === 0) return undefined;
+   const arr = raw as { treasure: string; shifts: Partial<Record<Arcana, number>> }[];
+   const order = arr.map((r) => r.treasure);
+   const modifiers: Partial<Record<Arcana, number[]>> = {};
+   for (const arcana of ARCANA_ORDER) {
+      modifiers[arcana] = arr.map((r) => r.shifts[arcana] ?? 0);
    }
-   return candidate;
+   return { order, modifiers };
 }
 
 const defaultTreasureRules = parseTreasureRules(treasureRulesJson);
@@ -122,7 +137,7 @@ function fuseRare(
    const modifiers = treasureRules.modifiers[normal.arcana];
    if (!modifiers || treasureIndex >= modifiers.length) return undefined;
 
-   const personae = byArcana.get(normal.arcana) ?? [];
+   const personae = byArcanaForRare.get(normal.arcana) ?? [];
    const mainIndex = personae.findIndex((p) => p.name === normal.name);
    if (mainIndex < 0) return undefined;
 
