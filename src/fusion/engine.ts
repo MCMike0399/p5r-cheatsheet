@@ -56,13 +56,21 @@ function classify(p: Persona): Obtainability {
    if (p.dlc) return "dlc";
    if (p.treasure) return "treasure";
    if (p.special) return "special";
-   if (p.max) return "base";
    return "fuse";
 }
 
-/** A persona that can be produced by a normal (chart-based) fusion. */
+/** A persona that can be produced by a normal (chart-based) fusion. Max/ultimate
+ * arcana personas ARE valid normal results; only special/treasure/dlc are excluded. */
 function isNormalResult(p: Persona): boolean {
-   return !p.special && !p.treasure && !p.dlc && !p.max;
+   return !p.special && !p.treasure && !p.dlc;
+}
+
+/** A persona usable as a fusion INGREDIENT. Treasure demons follow special
+ * rank-up/down rules we don't model, and DLC isn't guaranteed owned — so recipes
+ * use standard/special/max personas only (matches calculators' default of
+ * excluding DLC + treasure ingredients). */
+function canBeIngredient(p: Persona): boolean {
+   return !p.treasure && !p.dlc;
 }
 
 /** P5R fusion level: floor(average) + 1 (the chinhodado/aqiu384 proven offset). */
@@ -80,6 +88,10 @@ function fusePersonas(a: Persona, b: Persona): Persona | undefined {
          return byName.get(recipe.result);
       }
    }
+
+   // Beyond explicit special recipes, we don't model treasure-demon rank rules or
+   // require DLC personas — so chart fusion only applies to standard ingredients.
+   if (!canBeIngredient(a) || !canBeIngredient(b)) return undefined;
 
    const level = fusionLevel(a, b);
 
