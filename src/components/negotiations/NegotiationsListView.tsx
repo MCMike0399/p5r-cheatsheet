@@ -23,11 +23,13 @@ export const NegotiationsListView = ({ negotiations, highlightQuery }: Negotiati
            );
 
    return (
-      <div>
+      <div className="p5-rise space-y-4">
          <NegotiationFilters activeFilter={activeFilter} setActiveFilter={setActiveFilter} />
 
          {filteredNegotiations.length === 0 ? (
-            <div className="text-center py-4 text-gray-400">No negotiations match the selected filter</div>
+            <div className="text-center py-8 p5-heading text-p5-muted">
+               No negotiations match the selected filter
+            </div>
          ) : (
             filteredNegotiations.map((negotiation) => (
                <NegotiationView key={negotiation.id} negotiation={negotiation} highlightQuery={highlightQuery} />
