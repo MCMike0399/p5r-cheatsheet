@@ -28,11 +28,18 @@ export const ConfidantRank = ({ rank, highlightQuery }: ConfidantRankProps) => {
 
    return (
       <div className="mb-4">
-         <div className={`flex justify-between items-center mb-2 p-2 rounded ${isHangout ? "bg-blue-950/50 border border-blue-900/50" : "bg-gray-900"}`}>
-            <h3 className={`font-semibold ${isHangout ? "text-blue-400" : "text-red-500"}`}>
+         <div
+            className={`flex justify-between items-center mb-2 p-3 clip-angular-sm border-l-4 ${
+               isHangout ? "bg-p5-ink border-blue-600" : "bg-p5-ink border-p5-red"
+            }`}
+         >
+            <h3 className={`p5-heading text-base ${isHangout ? "text-blue-400" : "text-p5-red-bright"}`}>
                <HighlightText text={rank.rank} query={highlightQuery} />
             </h3>
-            <button onClick={toggleAllResponses} className="text-sm px-3 py-1 bg-red-600 text-white rounded hover:bg-red-700">
+            <button
+               onClick={toggleAllResponses}
+               className="text-sm px-3 py-1 bg-p5-red text-white clip-angular-sm hover:bg-p5-red-bright transition-colors"
+            >
                {rank.responses.every((_, index) => openResponses[index]) ? "Collapse All" : "Expand All"}
             </button>
          </div>

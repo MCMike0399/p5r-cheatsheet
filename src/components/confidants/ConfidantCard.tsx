@@ -11,13 +11,15 @@ export const ConfidantCard = ({ confidant, onClick, isSelected }: ConfidantCardP
    return (
       <div
          onClick={() => onClick(confidant.id)}
-         className={`p-2 rounded-lg cursor-pointer transform transition-all duration-200 ${
-            isSelected ? "scale-105 ring-2 ring-red-600 shadow-lg" : "hover:scale-105"
+         className={`relative bg-p5-panel clip-angular-sm border-l-4 cursor-pointer transform transition-all duration-200 p-3 select-none ${
+            isSelected
+               ? "border-p5-red-bright scale-105 shadow-[0_0_16px_rgba(230,0,43,0.35)]"
+               : "border-p5-red hover:scale-105 hover:border-p5-red-bright"
          }`}
       >
          <div className="flex flex-col items-center">
             <div
-               className={`w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold text-white ${getBgColor(
+               className={`w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold text-white border-2 border-p5-white/10 shadow-md ${getBgColor(
                   confidant.id
                )}`}
             >
@@ -28,8 +30,8 @@ export const ConfidantCard = ({ confidant, onClick, isSelected }: ConfidantCardP
                )}
             </div>
             <div className="mt-2 text-center">
-               <p className="text-sm font-medium">{confidant.shortName || confidant.name}</p>
-               {confidant.arcana && <p className="text-xs text-gray-400">{confidant.arcana}</p>}
+               <p className="text-sm p5-heading text-p5-white">{confidant.shortName || confidant.name}</p>
+               {confidant.arcana && <p className="text-xs text-p5-muted">{confidant.arcana}</p>}
             </div>
          </div>
       </div>

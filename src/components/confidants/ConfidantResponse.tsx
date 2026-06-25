@@ -19,7 +19,7 @@ export const ConfidantResponse = ({ response, isOpen, toggleResponse, highlightQ
          let color: string;
          if (parseInt(points) === 3) color = "text-green-500";
          else if (parseInt(points) === 2) color = "text-yellow-400";
-         else color = "text-gray-400";
+         else color = "text-p5-muted";
 
          return (
             <>
@@ -34,19 +34,19 @@ export const ConfidantResponse = ({ response, isOpen, toggleResponse, highlightQ
    return (
       <div className="mb-2">
          <div
-            className="flex justify-between items-center p-2 bg-gray-800 rounded cursor-pointer hover:bg-gray-700"
+            className="flex justify-between items-center p-3 bg-p5-ink clip-angular-sm cursor-pointer hover:bg-p5-panel transition-colors"
             onClick={toggleResponse}
          >
-            <span className="font-medium text-gray-200">
+            <span className="font-medium text-p5-white">
                <HighlightText text={response.response} query={highlightQuery} />
             </span>
-            {isOpen ? <ChevronUp className="w-5 h-5 text-gray-400" /> : <ChevronDown className="w-5 h-5 text-gray-400" />}
+            {isOpen ? <ChevronUp className="w-5 h-5 text-p5-muted" /> : <ChevronDown className="w-5 h-5 text-p5-muted" />}
          </div>
 
          {isOpen && (
-            <div className="mt-1 ml-4 pl-2 border-l-2 border-red-600">
+            <div className="mt-1 ml-4 pl-2 border-l-2 border-p5-red">
                {response.values.map((value, index) => (
-                  <div key={index} className="py-1 text-gray-300">
+                  <div key={index} className="py-1 text-p5-white">
                      {highlightValue(value)}
                   </div>
                ))}
