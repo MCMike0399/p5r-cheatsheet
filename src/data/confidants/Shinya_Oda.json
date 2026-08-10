@@ -7,6 +7,10 @@
         "values": [
           "Through a secret exchange. +0",
           "Through a bulletin board. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -15,6 +19,11 @@
           "It's a deal. +0",
           "Leave it to me. +0",
           "Depends on the trump card. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -23,6 +32,11 @@
           "Sure. +1",
           "Do we have to? +1",
           "Call me when it's game time.+3"
+        ],
+        "wo": [
+          1,
+          1,
+          2
         ]
       }
     ]
@@ -36,6 +50,11 @@
           "Sorry… +2",
           "Don't compare me to you.+3",
           "Praise would be encouraging. +0"
+        ],
+        "wo": [
+          1,
+          2,
+          0
         ]
       },
       {
@@ -44,6 +63,11 @@
           "Let's go. +0",
           "What a rude employee.+2",
           "Something bothering you? +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       },
       {
@@ -51,6 +75,10 @@
         "values": [
           "Are they strong? +0",
           "Do you admire them?+2"
+        ],
+        "wo": [
+          0,
+          1
         ]
       },
       {
@@ -59,6 +87,11 @@
           "So do I.+3",
           "They're more than strong. +0",
           "I'll let them know.+3"
+        ],
+        "wo": [
+          2,
+          0,
+          2
         ]
       },
       {
@@ -67,6 +100,11 @@
           "I'll work hard.+2",
           "If I feel like it. +0",
           "So then I can beat you?+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -96,6 +134,11 @@
           "Are they bullying you? +0",
           "Sounds like fun? +0",
           "You shouldn't waste food. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -104,6 +147,11 @@
           "That's the spirit.+2",
           "Want to learn martial arts? +0",
           "You really love your mom. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -112,6 +160,11 @@
           "Sure.+2",
           "If our schedules line up. +0",
           "Any food requests? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -125,6 +178,11 @@
           "Calm down. +0",
           "You're being a sore loser. +0",
           "Yeah, you tell him!+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       },
       {
@@ -133,6 +191,11 @@
           "Don't get so worked up. +0",
           "Get your revenge.+2",
           "Pros are amazing, huh? +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -146,6 +209,11 @@
           "It was pretty weird.+3",
           "It happens. +0",
           "He must've rigged it.+3"
+        ],
+        "wo": [
+          2,
+          0,
+          2
         ]
       },
       {
@@ -154,6 +222,11 @@
           "You think you have a chance? +0",
           "I'm sure you can do it.+2",
           "Don't get so worked up. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       },
       {
@@ -161,6 +234,10 @@
         "values": [
           "Are you going to give up? +2",
           "You need a new strategy.+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       },
       {
@@ -169,6 +246,11 @@
           "I'll be cheering you on.+2",
           "You're a sharp kid. +0",
           "Think you can take him?+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -182,6 +264,11 @@
           "I can pay for myself. +0",
           "If you insist. +0",
           "Do you have enough? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -189,6 +276,10 @@
         "values": [
           "You should return the money. +0",
           "You're acting like one. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -196,6 +287,10 @@
         "values": [
           "That's good. +2",
           "I believe in you.+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       },
       {
@@ -204,6 +299,11 @@
           "A little bit. +0",
           "Not at all.+3",
           "I'm worried about you. +0"
+        ],
+        "wo": [
+          0,
+          2,
+          0
         ]
       },
       {
@@ -212,6 +312,11 @@
           "Of course I won't.+2",
           "That's up to you. +0",
           "I'm your big brother, right? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -225,6 +330,11 @@
           "I haven't done anything. +0",
           "Calm down. +0",
           "Bad influence? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -232,6 +342,10 @@
         "values": [
           "Take it easy on him. +0",
           "Think about his feelings. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -240,6 +354,11 @@
           "Bring it on, lady. +0",
           "I haven't done anything. +0",
           "That wouldn't be good. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -247,6 +366,10 @@
         "values": [
           "What's your mom's name? +0",
           "Tell me about your mom. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -260,6 +383,11 @@
           "She's out to control. +0",
           "No, she's not.+2",
           "Is that what you think?+2"
+        ],
+        "wo": [
+          null,
+          1,
+          1
         ]
       },
       {
@@ -268,6 +396,11 @@
           "It'll all work out. +2",
           "I can't guarantee it. +0",
           "Believe in them.+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -275,6 +408,10 @@
         "values": [
           "Is it too much for you? +0",
           "Way to step up. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -282,6 +419,10 @@
         "values": [
           "Let's save her. +3",
           "That's admirable. +3"
+        ],
+        "wo": [
+          2,
+          2
         ]
       }
     ]
@@ -295,6 +436,11 @@
           "I'm glad to hear that.+3",
           "That's hard to believe. +0",
           "Thank the Phantom Thieves. +2"
+        ],
+        "wo": [
+          2,
+          0,
+          1
         ]
       },
       {
@@ -303,6 +449,11 @@
           "A little bit, yeah. +2",
           "No, that makes sense.+3",
           "It means you've matured.+3"
+        ],
+        "wo": [
+          1,
+          2,
+          3
         ]
       },
       {
@@ -311,6 +462,11 @@
           "He wants to win at all costs.+2",
           "He's too lazy to practice. +0",
           "I wouldn't know... +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -319,6 +475,11 @@
           "Your wish came true. +2",
           "You really think it was them? +2",
           "You did a great job too. +2"
+        ],
+        "wo": [
+          1,
+          1,
+          1
         ]
       }
     ]
@@ -331,14 +492,23 @@
         "values": [
           "Thanks to my hard work. +2",
           "Thanks to my teacher.+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       },
       {
         "response": "Response 2",
         "values": [
           "You got your revenge. +0",
-          "You made things right.+3",
+          "You made things right.+2",
           "You made new friends.+3"
+        ],
+        "wo": [
+          0,
+          1,
+          2
         ]
       },
       {
@@ -346,6 +516,10 @@
         "values": [
           "I'll let you in. +0",
           "Ask them yourself. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]

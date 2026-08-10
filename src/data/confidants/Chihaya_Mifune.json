@@ -6,8 +6,13 @@
         "response": "Followup",
         "values": [
           "I'll be there.+3",
-          "Such a hassle. +1",
-          "You're pretty extreme... +1"
+          "Such a hassle. +0",
+          "You're pretty extreme... +2"
+        ],
+        "wo": [
+          2,
+          0,
+          1
         ]
       }
     ]
@@ -21,6 +26,11 @@
           "Suggest she gives up. +0",
           "Change her boss’s heart. +0",
           "Encourage her. +0"
+        ],
+        "wo": [
+          null,
+          null,
+          0
         ]
       },
       {
@@ -29,6 +39,11 @@
           "Hrahhh! +0",
           "Overturn your fate! +0",
           "Fight the power! +0"
+        ],
+        "wo": [
+          null,
+          0,
+          null
         ]
       },
       {
@@ -36,6 +51,10 @@
         "values": [
           "You’re so stubborn +0",
           "Open your mind to change.+2"
+        ],
+        "wo": [
+          0,
+          1
         ]
       },
       {
@@ -44,6 +63,11 @@
           "Of course I am.+2",
           "And if I am? +0",
           "Are you stalking me? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -57,6 +81,11 @@
           "Go for the money. +0",
           "Follow his heart. +0",
           "Chase a promotion. +0"
+        ],
+        "wo": [
+          null,
+          0,
+          null
         ]
       },
       {
@@ -65,6 +94,11 @@
           "Thieves may steal her away. +0",
           "Marriage kills individuality. +0",
           "She'll be sad if you break it off. +0"
+        ],
+        "wo": [
+          0,
+          null,
+          null
         ]
       },
       {
@@ -72,6 +106,10 @@
         "values": [
           "I’m not, sorry. +0",
           "Who knows…? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -84,6 +122,10 @@
         "values": [
           "You’re only realizing that now? +0",
           "Do you want to test it again? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -92,6 +134,11 @@
           "Strengthen your will. +2",
           "I don’t know. +0",
           "Trust in yourself.+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -99,6 +146,10 @@
         "values": [
           "Tell me more. +0",
           "That sounds so peaceful. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -106,6 +157,10 @@
         "values": [
           "…The chairman? +0",
           "I’m not sure I follow. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -113,6 +168,10 @@
         "values": [
           "I think it’ll work. +0",
           "It all depends on you. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -121,6 +180,11 @@
           "I'm glad to hear that. +0",
           "I didn't do much.+2",
           "Tell me more about your home. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -134,6 +198,11 @@
           "You’re such a hard worker. +3",
           "What about divine power? +0",
           "You must have lots of free time. +2"
+        ],
+        "wo": [
+          2,
+          null,
+          1
         ]
       },
       {
@@ -141,6 +210,10 @@
         "values": [
           "But what? +0",
           "Did you spend it all? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -149,6 +222,11 @@
           "Who was he? +0",
           "Maiden? +0",
           "Are you in trouble? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       }
     ]
@@ -162,6 +240,11 @@
           "I like fortune-telling. +0",
           "She’s really cool. +0",
           "I’m doing research for school. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -169,6 +252,10 @@
         "values": [
           "…Maiden of Relief? +0",
           "This has to be a joke. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -176,6 +263,10 @@
         "values": [
           "This guy’s sketchy. +0",
           "Leave her alone. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -184,6 +275,11 @@
           "What’s a Maiden of Relief? +0",
           "Who thinks you’re a monster? +0",
           "You’re just Chihaya to me.+3"
+        ],
+        "wo": [
+          0,
+          0,
+          null
         ]
       },
       {
@@ -192,6 +288,11 @@
           "No need to strain yourself. +0",
           "Be honest with yourself.+2",
           "We'll work on it together. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -205,6 +306,11 @@
           "You’re not wrong about that. +0",
           "You shouldn’t have tricked them. +2",
           "I don’t think so.+3"
+        ],
+        "wo": [
+          0,
+          1,
+          3
         ]
       },
       {
@@ -213,6 +319,11 @@
           "Are you gonna be okay?+2",
           "Be careful.+2",
           "So the Maiden's taking action. +0"
+        ],
+        "wo": [
+          1,
+          1,
+          0
         ]
       }
     ]
@@ -225,6 +336,10 @@
         "values": [
           "How so? +0",
           "What have you found? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -232,6 +347,10 @@
         "values": [
           "Tell me his name. +0",
           "What’s Fukurai’s first name? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -239,6 +358,10 @@
         "values": [
           "I can’t tell you. +0",
           "Don’t worry about it. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -251,6 +374,10 @@
         "values": [
           "I had no idea. +2",
           "I know.+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       },
       {
@@ -259,6 +386,11 @@
           "I’m glad to hear that. +3",
           "That’s some good luck. +3",
           "It’s because you’re strong. +3"
+        ],
+        "wo": [
+          3,
+          3,
+          3
         ]
       },
       {
@@ -266,6 +398,10 @@
         "values": [
           "Why do you ask? +0",
           "Hell yeah I am.+3"
+        ],
+        "wo": [
+          0,
+          null
         ]
       },
       {
@@ -274,6 +410,11 @@
           "You give me too much credit. +0",
           "It was all your own will.+2",
           "I knew it would happen. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -286,6 +427,10 @@
         "values": [
           "You really don’t understand. +0",
           "Listen to what Chihaya’s saying. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -294,6 +439,11 @@
           "Do you regret what you did? +0",
           "Well, fate can be changed.+3",
           "That’s all in the past now. +2"
+        ],
+        "wo": [
+          0,
+          3,
+          1
         ]
       },
       {
@@ -309,6 +459,11 @@
           "I wanted to hear your voice too.+2",
           "Oh, you didn't mean it...? +0",
           "..... +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -321,6 +476,10 @@
         "values": [
           "You seem to be well. +2",
           "You've changed. +2"
+        ],
+        "wo": [
+          1,
+          1
         ]
       },
       {
@@ -328,6 +487,10 @@
         "values": [
           "You should. +0",
           "It's never too late. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -335,6 +498,10 @@
         "values": [
           "I support you. +3",
           "You have strong convictions. +3"
+        ],
+        "wo": [
+          2,
+          3
         ]
       },
       {
@@ -343,6 +510,11 @@
           "I wonder if you're right… +0",
           "So what if I am the Trickster? +0",
           "You're pretty sharp. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -351,6 +523,11 @@
           "It's not a problem. +0",
           "Are you worried about me? +0",
           "What does it mean? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -358,6 +535,10 @@
         "values": [
           "Thank you. +0",
           "That's reassuring. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -370,6 +551,10 @@
         "values": [
           "You’ve never been here? +0",
           "It wasn’t that far away. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -377,6 +562,10 @@
         "values": [
           "I support you. +3",
           "You have strong convictions. +3"
+        ],
+        "wo": [
+          2,
+          3
         ]
       },
       {
@@ -385,6 +574,11 @@
           "I wonder if you’re right… +0",
           "So what if I am the Trickster? +0",
           "You’re pretty sharp. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -393,6 +587,11 @@
           "It’s not a problem. +0",
           "Are you worried about me? +0",
           "What does it mean? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -400,6 +599,10 @@
         "values": [
           "Thank you.+0",
           "That’s really reassuring. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -407,6 +610,10 @@
         "values": [
           "I don’t care about that. +2",
           "It’s actually pretty cute.+3"
+        ],
+        "wo": [
+          1,
+          3
         ]
       },
       {
@@ -414,6 +621,10 @@
         "values": [
           "I was hoping you’d say that. +0",
           "I don’t want to go home. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]

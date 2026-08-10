@@ -9,9 +9,11 @@ interface ConfidantCardProps {
 
 export const ConfidantCard = ({ confidant, onClick, isSelected }: ConfidantCardProps) => {
    return (
-      <div
+      <button
+         type="button"
          onClick={() => onClick(confidant.id)}
-         className={`relative bg-p5-panel clip-angular-sm border-l-4 cursor-pointer transform transition-all duration-200 p-3 select-none ${
+         aria-pressed={isSelected}
+         className={`relative w-full text-left bg-p5-panel clip-angular-sm border-l-4 cursor-pointer transform transition-all duration-200 p-3 select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-p5-red ${
             isSelected
                ? "border-p5-red-bright scale-105 shadow-[0_0_16px_rgba(230,0,43,0.35)]"
                : "border-p5-red hover:scale-105 hover:border-p5-red-bright"
@@ -34,6 +36,6 @@ export const ConfidantCard = ({ confidant, onClick, isSelected }: ConfidantCardP
                {confidant.arcana && <p className="text-xs text-p5-muted">{confidant.arcana}</p>}
             </div>
          </div>
-      </div>
+      </button>
    );
 };

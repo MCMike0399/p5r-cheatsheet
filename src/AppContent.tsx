@@ -3,6 +3,8 @@ import { useData } from "./context/DataContext";
 import { useSearch } from "./hooks/useSearch";
 import { SearchBar } from "./components/layout/SearchBar";
 import { BottomTabBar } from "./components/layout/BottomTabBar";
+import { SideNav } from "./components/layout/SideNav";
+import { TABS } from "./components/layout/tabs";
 import { HomeScreen } from "./components/home/HomeScreen";
 import { ConfidantGrid } from "./components/confidants/ConfidantGrid";
 import { ConfidantView } from "./components/confidants/ConfidantView";
@@ -11,6 +13,7 @@ import { CrosswordList } from "./components/misc/CrosswordList";
 import { DartsList } from "./components/misc/DartsList";
 import { TwinOutingsList } from "./components/misc/TwinOutingsList";
 import { FusionScreen } from "./components/fusion/FusionScreen";
+import { SectionHeading } from "./components/ui/SectionHeading";
 
 const SEARCH_MIN = 2;
 
@@ -54,21 +57,52 @@ export const AppContent = () => {
       else if (hasCross && !hasConf && !hasNeg) setActiveTab("misc");
    }, [debouncedText]);
 
-   // Escape key handler
+   const focusSearch = useCallback(() => {
+      searchInputRef.current?.focus();
+      searchInputRef.current?.select();
+   }, []);
+
+   // Global keyboard shortcuts. Desktop users get ⌘K / "/" to search and 1-5 to
+   // jump between tabs; typing in a field must never be hijacked.
    useEffect(() => {
+      const isTyping = (target: EventTarget | null): boolean => {
+         const el = target as HTMLElement | null;
+         if (!el) return false;
+         return el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable;
+      };
+
       const handleGlobalKeyDown = (e: KeyboardEvent) => {
          if (e.key === "Escape") {
             if (searchText.length > 0) clearSearch();
             else if (selectedConfidantId) setSelectedConfidantId(null);
+            return;
+         }
+
+         if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+            e.preventDefault();
+            focusSearch();
+            return;
+         }
+
+         if (isTyping(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
+
+         if (e.key === "/") {
+            e.preventDefault();
+            focusSearch();
+            return;
+         }
+
+         const index = Number.parseInt(e.key, 10);
+         if (Number.isInteger(index) && index >= 1 && index <= TABS.length) {
+            e.preventDefault();
+            setActiveTab(TABS[index - 1].id);
+            clearSearch();
          }
       };
+
       document.addEventListener("keydown", handleGlobalKeyDown);
       return () => document.removeEventListener("keydown", handleGlobalKeyDown);
-   }, [searchText, selectedConfidantId, clearSearch]);
-
-   const focusSearch = useCallback(() => {
-      searchInputRef.current?.focus();
-   }, []);
+   }, [searchText, selectedConfidantId, clearSearch, focusSearch]);
 
    const dataCounts = {
       confidants: confidants.length,
@@ -91,17 +125,18 @@ export const AppContent = () => {
 
          return (
             <div className="p-3">
-               <h2 className="text-xl p5-heading text-p5-white mb-3">Search Results</h2>
+               <SectionHeading>Search Results</SectionHeading>
 
                {noResults ? (
-                  <div className="flex justify-center items-center h-32">
-                     <div className="text-xl text-gray-400">No results found</div>
+                  <div className="flex flex-col items-center justify-center h-32 gap-1">
+                     <div className="text-xl text-p5-muted">No results found</div>
+                     <div className="text-sm text-p5-muted/70">Try a shorter phrase, a shadow name, or an answer.</div>
                   </div>
                ) : (
                   <>
                      {confResults.length > 0 && (
                         <div className="mb-6">
-                           <h2 className="text-2xl p5-heading text-p5-white mb-4">Confidants</h2>
+                           <SectionHeading count={confResults.length}>Confidants</SectionHeading>
                            {confResults.map((confidant) => (
                               <ConfidantView
                                  key={confidant.id}
@@ -114,13 +149,13 @@ export const AppContent = () => {
                      )}
                      {negResults.length > 0 && (
                         <div className="mb-6">
-                           <h2 className="text-2xl p5-heading text-p5-white mb-4">Negotiations</h2>
+                           <SectionHeading count={negResults.length}>Negotiations</SectionHeading>
                            <NegotiationsListView negotiations={negResults} highlightQuery={debouncedText} />
                         </div>
                      )}
                      {crossResults.length > 0 && (
                         <div className="mb-6">
-                           <h2 className="text-2xl p5-heading text-p5-white mb-4">Crosswords</h2>
+                           <SectionHeading count={crossResults.length}>Crosswords</SectionHeading>
                            <CrosswordList items={crossResults} highlightQuery={debouncedText} />
                         </div>
                      )}
@@ -139,12 +174,16 @@ export const AppContent = () => {
             if (selectedConfidantId) {
                const selected = confidants.find((c) => c.id === selectedConfidantId);
                if (selected) {
-                  return <ConfidantView confidant={selected} onBack={() => setSelectedConfidantId(null)} />;
+                  return (
+                     <div className="p-3">
+                        <ConfidantView confidant={selected} onBack={() => setSelectedConfidantId(null)} />
+                     </div>
+                  );
                }
             }
             return (
-               <div>
-                  <h2 className="text-xl p5-heading text-p5-white p-4">Confidants</h2>
+               <div className="p-3">
+                  <SectionHeading count={confidants.length}>Confidants</SectionHeading>
                   <ConfidantGrid
                      confidants={confidants}
                      onSelectConfidant={setSelectedConfidantId}
@@ -156,7 +195,7 @@ export const AppContent = () => {
          case "negotiations":
             return (
                <div className="p-3">
-                  <h2 className="text-xl p5-heading text-p5-white mb-3">Shadow Negotiations</h2>
+                  <SectionHeading count={negotiations.length}>Shadow Negotiations</SectionHeading>
                   <NegotiationsListView negotiations={negotiations} />
                </div>
             );
@@ -166,21 +205,33 @@ export const AppContent = () => {
 
          case "misc":
             return (
-               <div className="p-3">
-                  <h2 className="text-xl p5-heading text-p5-white mb-3">Crossword Answers</h2>
-                  <CrosswordList />
+               <div className="p-3 grid gap-6 xl:grid-cols-2 xl:items-start">
+                  <section>
+                     <SectionHeading count={crosswords.length}>Crossword Answers</SectionHeading>
+                     <p className="text-sm text-p5-muted mb-2">
+                        Answers are always in this order regardless of the date you solve them.
+                     </p>
+                     <CrosswordList />
+                  </section>
 
-                  <h2 className="text-xl p5-heading text-p5-white mb-3 mt-6">Darts Encouragement Answers</h2>
-                  <p className="text-sm text-gray-400 mb-2">
-                     Best responses during Round 4 of the darts minigame at Penguin Sniper (Kichijoji).
-                  </p>
-                  <DartsList items={darts} />
+                  <div className="space-y-6">
+                     <section>
+                        <SectionHeading count={darts.length}>Darts Encouragement</SectionHeading>
+                        <p className="text-sm text-p5-muted mb-2">
+                           Best responses during Round 4 of the darts minigame at Penguin Sniper (Kichijoji). Akechi
+                           never asks — he only plays 701.
+                        </p>
+                        <DartsList items={darts} />
+                     </section>
 
-                  <h2 className="text-xl p5-heading text-p5-white mb-3 mt-6">Justine & Caroline Outings</h2>
-                  <p className="text-sm text-gray-400 mb-2">
-                     Talk to Justine outside the Velvet Room at night. Available until 12/19 (except the final outing).
-                  </p>
-                  <TwinOutingsList items={twinOutings} />
+                     <section>
+                        <SectionHeading count={twinOutings.length}>Justine &amp; Caroline Outings</SectionHeading>
+                        <p className="text-sm text-p5-muted mb-2">
+                           Talk to Justine outside the Velvet Room. Events queue in order and most expire on 12/19.
+                        </p>
+                        <TwinOutingsList items={twinOutings} />
+                     </section>
+                  </div>
                </div>
             );
 
@@ -190,26 +241,30 @@ export const AppContent = () => {
    };
 
    return (
-      <div className="min-h-screen bg-p5-black text-p5-white">
-         {/* Slim top title bar */}
-         <header className="bg-p5-black border-b-2 border-p5-red">
-            <div className="container mx-auto px-4 py-2">
-               <h1 className="p5-heading text-xl text-p5-red">
-                  P5R <span className="text-p5-white">Guide</span>
-               </h1>
-            </div>
-         </header>
+      <div className="min-h-screen bg-p5-black text-p5-white lg:flex lg:items-start">
+         <SideNav activeTab={activeTab} setActiveTab={setActiveTab} clearSearch={clearSearch} />
 
-         <main className="container mx-auto pb-16">
-            <SearchBar
-               ref={searchInputRef}
-               searchText={searchText}
-               onSearchChange={setSearchText}
-               onClear={clearSearch}
-               resultCounts={resultCounts}
-            />
-            <div className="mt-2">{renderContent()}</div>
-         </main>
+         <div className="flex-1 min-w-0">
+            {/* Mobile title bar — on desktop the sidebar carries the branding. */}
+            <header className="lg:hidden bg-p5-black border-b-2 border-p5-red pt-[env(safe-area-inset-top)]">
+               <div className="px-4 py-2">
+                  <h1 className="p5-heading text-xl text-p5-red">
+                     P5R <span className="text-p5-white">Guide</span>
+                  </h1>
+               </div>
+            </header>
+
+            <main className="pb-20 lg:pb-8 mx-auto w-full max-w-screen-2xl">
+               <SearchBar
+                  ref={searchInputRef}
+                  searchText={searchText}
+                  onSearchChange={setSearchText}
+                  onClear={clearSearch}
+                  resultCounts={resultCounts}
+               />
+               <div className="mt-2">{renderContent()}</div>
+            </main>
+         </div>
 
          <BottomTabBar activeTab={activeTab} setActiveTab={setActiveTab} clearSearch={clearSearch} />
       </div>

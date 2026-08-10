@@ -22,9 +22,15 @@ No test runner or linter is configured.
 **Runtime:** Bun (used as both runtime and bundler — no Node.js, no Webpack/Vite).
 
 **Entry points:**
-- `src/index.tsx` — Bun HTTP server with SPA fallback and `/api/hello` endpoints
+- `src/index.tsx` — Bun HTTP server with SPA fallback, `/api/hello` endpoints, and dev-only routes serving `public/`
 - `src/frontend.tsx` — React root bootstrap
-- `build.ts` — Custom build script (finds HTML entrypoints in `src/`, runs `Bun.build()` with Tailwind plugin, outputs to `dist/`)
+- `build.ts` — Custom build script (finds HTML entrypoints in `src/`, runs `Bun.build()` with Tailwind plugin, outputs to `dist/`), then copies `public/` verbatim and injects the PWA tags into the emitted `index.html`
+
+**PWA:** `public/` holds `manifest.webmanifest`, `sw.js` and the icon set. These are
+kept out of `src/index.html` on purpose — Bun content-hashes anything it can resolve
+from the HTML, and these need stable URLs. All paths are relative because the site is
+served from a GitHub Pages subpath. `build.ts` stamps a build id into `sw.js` so each
+deploy gets a fresh cache.
 
 **UI structure:** Modular component architecture. No React Router — tab-based navigation with state managed in `AppContent.tsx`.
 
@@ -37,8 +43,12 @@ App (src/App.tsx) → DataProvider → AppContent (src/AppContent.tsx)
       ├── HomeScreen (home/)
       ├── ConfidantGrid → ConfidantCard → ConfidantView (confidants/)
       ├── NegotiationsListView (negotiations/)
-      └── CrosswordList (misc/)
+      ├── FusionScreen → PersonaSearch / FusionGraph (fusion/)
+      └── CrosswordList / DartsList / TwinOutingsList (misc/)
 ```
+
+`BottomTabBar` is mobile-only; from `lg` up `SideNav` takes over. Both read the
+shared tab list in `components/layout/tabs.ts` — add a tab there, not in each nav.
 
 **State & data flow:**
 - `src/context/DataContext.tsx` — React Context providing all data + filtered search functions via `useData()` hook
@@ -48,9 +58,23 @@ App (src/App.tsx) → DataProvider → AppContent (src/AppContent.tsx)
 - `src/types/index.ts` — All TypeScript interfaces (Confidant, Negotiation, CrosswordItem, etc.)
 - `src/utils/` — Helper functions for confidant display, negotiation formatting, search highlighting
 
-**Data:** Static JSON files loaded via imports, served through React Context.
-- `src/data/confidants/*.json` — 19 confidant dialogue trees (one file per confidant)
-- `src/data/negotiation.json` — Shadow negotiation Q&A with outcomes per personality type (gloomy, irritable, timid, upbeat)
+**Data:** Static JSON/TS files loaded via imports, served through React Context.
+- `src/data/confidants/*.json` — 20 confidant dialogue trees (one file per confidant)
+- `src/data/hangouts.ts` — extra hangout ranks merged in by the loader, **keyed by display name**; renaming a confidant means updating this key too or its hangouts silently vanish
+- `src/data/negotiation.json` — Shadow negotiation Q&A per personality type (gloomy, irritable, timid, upbeat)
+- `src/data/fusion/*.json` — persona compendium, arcana chart, special/treasure recipes, warden requests
+- `src/data/{crosswords,darts,twinOutings}.ts` — minigame reference data
+
+**Two data conventions that are easy to break:**
+
+1. Confidant `values[]` store points **with** a matching-arcana Persona equipped. The
+   index-aligned optional `wo[]` array stores the points **without** one (`null` where
+   unknown). Parse choices with `utils/choice.ts` — values may carry a trailing branch
+   tag (`+0(ROMANCE)`, `+3END`), so a regex anchored on `\+(\d+)$` silently fails.
+2. Negotiation answers may carry `unconfirmed: Personality[]`, marking outcomes never
+   verified for Royal. Render those visibly distinct; do not present them as facts.
+
+Provenance and corrections: `docs/audits/`.
 
 ## Formatting
 

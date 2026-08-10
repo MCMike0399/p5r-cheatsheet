@@ -7,6 +7,10 @@
         "values": [
           "A gun enthusiast. +0",
           "A gun customization guru. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -15,6 +19,11 @@
           "I'm not sure I follow. +0",
           "This sounds suspicious. +0",
           "Just let me buy them already. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -23,6 +32,11 @@
           "That's a terrible deal. +0",
           "What's your goal here? +0",
           "I'd rather not break the law. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -30,6 +44,10 @@
         "values": [
           "I'll do what I can. +0",
           "If it's not too dangerous. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -38,6 +56,11 @@
           "Leave it to me. +2",
           "As long as it's safe... +1",
           "So what's my first job? +3"
+        ],
+        "wo": [
+          1,
+          1,
+          2
         ]
       }
     ]
@@ -50,6 +73,10 @@
         "values": [
           "Maybe I should call him. +0",
           "… Iwai seems sick. +0"
+        ],
+        "wo": [
+          null,
+          0
         ]
       },
       {
@@ -57,6 +84,10 @@
         "values": [
           "That's probably the signal. +0",
           "Iwai seems... really sick. +0"
+        ],
+        "wo": [
+          null,
+          0
         ]
       },
       {
@@ -64,6 +95,10 @@
         "values": [
           "Yeah, I really need to call him. +0",
           "I guess I should call him... +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -71,6 +106,10 @@
         "values": [
           "Nothing in particular. +0",
           "I was daydreaming, sorry. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -79,6 +118,11 @@
           "Who was that guy? +0",
           "What should I do now?+2",
           "How’s your cold?+2"
+        ],
+        "wo": [
+          0,
+          1,
+          1
         ]
       }
     ]
@@ -91,6 +135,10 @@
         "values": [
           "I know how it feels. +0",
           "Is it seriously that hard? +0"
+        ],
+        "wo": [
+          null,
+          0
         ]
       },
       {
@@ -99,6 +147,11 @@
           "I always knew you were a thug.+3",
           "Oh. I, uh… have to go. +0",
           "Y-Yakuza!? +2"
+        ],
+        "wo": [
+          2,
+          0,
+          1
         ]
       },
       {
@@ -107,6 +160,11 @@
           "Not really. +0",
           "No, I like that stuff. +0",
           "We made a deal, didn’t we?+3"
+        ],
+        "wo": [
+          0,
+          0,
+          2
         ]
       },
       {
@@ -114,6 +172,10 @@
         "values": [
           "Is that one of your customers? +0",
           "Why are you being so mean? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -127,6 +189,11 @@
           "Iwai. +0",
           "I can’t tell you. +0",
           "It’s none of your business. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -135,6 +202,11 @@
           "What was that about? +0",
           "So that was Tsuda? +0",
           "What did he mean, “sell” him? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -142,6 +214,10 @@
         "values": [
           "Hong Kong mafia. +0",
           "A 100 million yen deal. +0"
+        ],
+        "wo": [
+          null,
+          0
         ]
       },
       {
@@ -150,6 +226,11 @@
           "Give it your all. +0",
           "You two should play nice. +2",
           "Where’s my reward.+3"
+        ],
+        "wo": [
+          0,
+          1,
+          2
         ]
       },
       {
@@ -158,6 +239,11 @@
           "I agree.+2",
           "Is that a threat? +0",
           "What's the issue? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -170,6 +256,10 @@
         "values": [
           "Why not? +0",
           "You shouldn’t lie to your son. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -178,6 +268,11 @@
           "You’re so kind, Iwai. +0",
           "You’re pathetic.+3",
           "You should call the cops. +0"
+        ],
+        "wo": [
+          0,
+          2,
+          0
         ]
       },
       {
@@ -186,6 +281,11 @@
           "That’s right. +2",
           "Don’t make assumptions. +0",
           "I’ll stick around for the guns.+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -194,6 +294,11 @@
           "You're right.+2",
           "Is it really all for Kaoru? +0",
           "Well, you got this. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -206,6 +311,10 @@
         "values": [
           "Why would he say that? +0",
           "No, nothing even close. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -213,6 +322,10 @@
         "values": [
           "He definitely does. +0",
           "You should ask him. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -221,6 +334,11 @@
           "Our futures. +2",
           "Girls.+3",
           "That’s a secret.+3"
+        ],
+        "wo": [
+          1,
+          2,
+          2
         ]
       },
       {
@@ -229,6 +347,11 @@
           "Right. +2",
           "You should tell him, Iwai. +0",
           "You should buy us something.+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -237,6 +360,11 @@
           "He's my age, so it comes easier.+2",
           "All I did was listen to him.+2",
           "It's part of the job. +0"
+        ],
+        "wo": [
+          1,
+          1,
+          0
         ]
       }
     ]
@@ -250,6 +378,11 @@
           "Not at all. +0",
           "Absolutely.+3",
           "I guess he likes guns? +2"
+        ],
+        "wo": [
+          0,
+          2,
+          1
         ]
       },
       {
@@ -258,6 +391,11 @@
           "That’s horrible. +0",
           "He’s clever.+3",
           "What a crafty bastard. +2"
+        ],
+        "wo": [
+          0,
+          2,
+          1
         ]
       },
       {
@@ -265,6 +403,10 @@
         "values": [
           "Is Tsuda seriously dangerous? +0",
           "Are you going alone? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -273,6 +415,11 @@
           "Bring it on.+2",
           "I'm worried... +0",
           "So what's our first move? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -286,6 +433,11 @@
           "It most definitely was. +2",
           "I did it all for Iwai.+3",
           "Actually, it’s been fun. +0"
+        ],
+        "wo": [
+          1,
+          2,
+          0
         ]
       },
       {
@@ -294,6 +446,11 @@
           "I will.+2",
           "I want to help you.+2",
           "I can’t. +0"
+        ],
+        "wo": [
+          1,
+          1,
+          0
         ]
       },
       {
@@ -301,6 +458,10 @@
         "values": [
           "What’s his full name? +0",
           "Tell me his name. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -314,6 +475,11 @@
           "It’s not impossible. +0",
           "I dunno.+2",
           "He’s matured. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       },
       {
@@ -322,6 +488,11 @@
           "I’m back, baby. +2",
           "I guess I could consider it.+3",
           "If you pay me well.+3"
+        ],
+        "wo": [
+          1,
+          2,
+          2
         ]
       },
       {
@@ -330,6 +501,11 @@
           "Understood.+2",
           "You worry too much. +0",
           "Now let's catch him off-guard. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -343,6 +519,11 @@
           "That’s great news. +2",
           "I feel bad for him. +0",
           "Are you sure he’s alive?+3"
+        ],
+        "wo": [
+          1,
+          0,
+          null
         ]
       },
       {
@@ -350,6 +531,10 @@
         "values": [
           "Who’s Masa? +0",
           "Will Karou be OK? +0"
+        ],
+        "wo": [
+          0,
+          null
         ]
       },
       {
@@ -357,6 +542,10 @@
         "values": [
           "We should hurry. +0",
           "Let’s close up shop. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -364,6 +553,10 @@
         "values": [
           "What’s your goal here, Masa? +0",
           "Cut the bullshit. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -371,6 +564,10 @@
         "values": [
           "Tell him the truth. +3",
           "You need to trust your son. +3"
+        ],
+        "wo": [
+          2,
+          2
         ]
       },
       {
@@ -379,6 +576,11 @@
           "Karou is really strong-willed.+3",
           "He gets that maturity from you. +2",
           "He’s a cool kid, huh?+3"
+        ],
+        "wo": [
+          null,
+          1,
+          2
         ]
       },
       {
@@ -387,6 +589,11 @@
           "Like father, like son.+2",
           "Gecko bonds go beyond blood.+2",
           "Why not newts? +0"
+        ],
+        "wo": [
+          1,
+          1,
+          0
         ]
       }
     ]
@@ -400,6 +607,11 @@
           "It’s up to you now, Iwai.+3",
           "Kaoru won’t lose.+3",
           "Iwai’s kind of slow. +0"
+        ],
+        "wo": [
+          3,
+          2,
+          0
         ]
       },
       {
@@ -407,6 +619,10 @@
         "values": [
           "I couldn’t leave him. +0",
           "It was for the special menu. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -415,6 +631,11 @@
           "It’s a coincidence. +0",
           "Should we close up? +0",
           "What if you’re right?+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       }
     ]

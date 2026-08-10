@@ -7,6 +7,10 @@
         "values": [
           "...What site? +0",
           "I've heard of it. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -14,6 +18,10 @@
         "values": [
           "Give me some space. +0",
           "What? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -21,6 +29,10 @@
         "values": [
           "That's great, but... +0",
           "This is a misunderstanding. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -29,6 +41,11 @@
           "Sounds like fun. +0",
           "It's up to you... +0",
           "Do what you want. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       }
     ]
@@ -41,6 +58,10 @@
         "values": [
           "I don't understand. +0",
           "…Phan-Site? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -49,6 +70,11 @@
           "You've done good, kid.+3",
           "That sounds pretty tough. +0",
           "Is this really necessary? +0"
+        ],
+        "wo": [
+          3,
+          0,
+          0
         ]
       },
       {
@@ -57,6 +83,11 @@
           "Uh, strategic… what? +0",
           "Sounds cool.+3",
           "You're really hyped for this. +2"
+        ],
+        "wo": [
+          0,
+          2,
+          1
         ]
       },
       {
@@ -65,6 +96,11 @@
           "Nice hustle, image manager.+2",
           "Calm down. +0",
           "All-nighters can mess you up. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -78,6 +114,11 @@
           "I've never heard that before. +0",
           "Great idea.+3",
           "I'm already taken. +2"
+        ],
+        "wo": [
+          0,
+          2,
+          1
         ]
       },
       {
@@ -86,6 +127,11 @@
           "I'm worried about this… +0",
           "We're part of… The Phandom?+2",
           "Let's tell them the truth.+2"
+        ],
+        "wo": [
+          0,
+          1,
+          1
         ]
       },
       {
@@ -94,6 +140,11 @@
           "It's not your fault.+2",
           "Don't overwork yourself. +0",
           "I can't trust anyone anymore… +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -102,6 +153,11 @@
           "Of course. +2",
           "Really? +2",
           "You'll get it right next time. +2"
+        ],
+        "wo": [
+          1,
+          1,
+          1
         ]
       }
     ]
@@ -115,6 +171,11 @@
           "Steak sounds good.+3",
           "Some nice organic veggies. +0",
           "I love desserts. +2"
+        ],
+        "wo": [
+          2,
+          0,
+          1
         ]
       },
       {
@@ -123,6 +184,11 @@
           "You're amazing.+2",
           "That sounds like a scam. +0",
           "Stop this at once. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -131,6 +197,11 @@
           "You're right. +0",
           "Of course it would. +0",
           "Maybe we can keep it. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -139,6 +210,11 @@
           "Yup.+2",
           "That's one way to view it. +0",
           "You'll get better ideas.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -152,6 +228,11 @@
           "Why was it so expensive? +2",
           "It looks almost real. +0",
           "Is it for me?+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -160,6 +241,11 @@
           "That's a good idea.+2",
           "Are you sure that's necessary? +0",
           "Don't do anything stupid. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -168,6 +254,11 @@
           "All right.+2",
           "I expect great things. +0",
           "... Did something happen. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -181,6 +272,11 @@
           "Just tell me already.+2",
           "I'm not interested. +0",
           "You sure are fired up…+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       },
       {
@@ -189,6 +285,11 @@
           "Calm yourself. +0",
           "Rumors are wrong all the time…+2",
           "It's none of our business. +2"
+        ],
+        "wo": [
+          0,
+          1,
+          1
         ]
       },
       {
@@ -196,6 +297,10 @@
         "values": [
           "Why? +0",
           "I didn't ask for that. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -203,6 +308,10 @@
         "values": [
           "Is that right…? +0",
           "Absolutely. Nice job.+2"
+        ],
+        "wo": [
+          0,
+          1
         ]
       }
     ]
@@ -216,6 +325,11 @@
           "And what exactly will we win? +2",
           "You're so reliable.+3",
           "Chill out, dude. +0"
+        ],
+        "wo": [
+          1,
+          3,
+          0
         ]
       },
       {
@@ -224,6 +338,11 @@
           "Sounds pretty twisted.+2",
           "By changing their hearts? +0",
           "You really need to chill.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       },
       {
@@ -232,6 +351,11 @@
           "Fun…? +0",
           "This isn't like you. +0",
           "You're worrying me. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -239,6 +363,10 @@
         "values": [
           "We very well might. +0",
           "Are you feeling guilty? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -246,6 +374,10 @@
         "values": [
           "Let's go. +0",
           "This is the only way... +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -253,6 +385,10 @@
         "values": [
           "You're riding our coattails. +0",
           "Would that really satisfy you? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -261,6 +397,11 @@
           "Do it yourself. +0",
           "We're leaving. +0",
           "There's no need. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       }
     ]
@@ -273,6 +414,10 @@
         "values": [
           "I don't wanna change his heart. +0",
           "Let's cancel the request. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -280,6 +425,10 @@
         "values": [
           "Stop worrying about fame. +0",
           "You still care about fame? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -288,6 +437,11 @@
           "I'm sure there is. +2",
           "I hope so. +0",
           "Maybe the Phan-Site?+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -296,6 +450,11 @@
           "Kind of worrying...+2",
           "Be careful. +0",
           "It's your time to shine.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -309,6 +468,11 @@
           "I'm not leaving.+3",
           "You should run too. +2",
           "What are you going to do? +0"
+        ],
+        "wo": [
+          2,
+          1,
+          0
         ]
       },
       {
@@ -317,6 +481,11 @@
           "You're just gonna take that? +2",
           "Believe in yourself. +2",
           "They're the real losers. +2"
+        ],
+        "wo": [
+          1,
+          1,
+          1
         ]
       },
       {
@@ -325,6 +494,11 @@
           "Totally. +2",
           "You were super cool.+3",
           "Wait, that was all an act?+3"
+        ],
+        "wo": [
+          1,
+          3,
+          2
         ]
       },
       {
@@ -333,6 +507,11 @@
           "You'll be fine.+2",
           "Calm down. +0",
           "You've got this, man.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -346,6 +525,11 @@
           "Yup, dead as a doornail. +0",
           "You showed some real courage.+3",
           "I'm glad you're still alive. +2"
+        ],
+        "wo": [
+          0,
+          2,
+          1
         ]
       },
       {
@@ -353,6 +537,10 @@
         "values": [
           "Something like that. +0",
           "Exactly. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -361,6 +549,11 @@
           "Don't use our real names. +0",
           "This came out of nowhere. +0",
           "I can't wait to watch it. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -369,6 +562,11 @@
           "Meh. +0",
           "What about a parfait instead? +0",
           "I'm feeling steak, actually. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -377,6 +575,11 @@
           "The sparkle in your eyes.+2",
           "...... +0",
           "Your hair? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -389,6 +592,10 @@
         "values": [
           "Did you find your answer? +0",
           "Were you scared stiff? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -396,6 +603,10 @@
         "values": [
           "That was courageous.+3",
           "But you were afraid. +2"
+        ],
+        "wo": [
+          3,
+          1
         ]
       },
       {
@@ -404,6 +615,11 @@
           "I didn't do anything. +0",
           "Nobody stole your heart. +0",
           "You changed yourself. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -412,6 +628,11 @@
           "I'm sure you will. +0",
           "Make it a bestseller. +0",
           "You have to write it first. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       }
     ]

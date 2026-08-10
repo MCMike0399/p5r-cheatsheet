@@ -1,7 +1,7 @@
 import type { CrosswordItem } from "../types";
 
 export const crosswordData: CrosswordItem[] = [
-   { clue: "How school years are divided", answer: "Semester" },
+   { clue: "How school years are divided", answer: "Semesters" },
    { clue: "Hanami: cherry (?) viewing", answer: "Blossom" },
    { clue: "Time for a trip: (?) week", answer: "Golden" },
    { clue: "What are the May Blues?", answer: "Malaise" },
@@ -24,7 +24,7 @@ export const crosswordData: CrosswordItem[] = [
    { clue: "Techy term for e-infiltration", answer: "Hacking" },
    { clue: "Localised destructive storm", answer: "Typhoon" },
    { clue: "Tsukimi: Lunar viewing (?)", answer: "Festival" },
-   { clue: "Establishing order of worth", answer: "Ranking" },
+   { clue: "Establishing order or worth", answer: "Ranking" },
    { clue: "Absorbs the most light", answer: "Black" },
    { clue: "Co-opted Celtic holiday", answer: "Halloween" },
    { clue: "Lined up at school festivals", answer: "Stalls" },
@@ -35,4 +35,8 @@ export const crosswordData: CrosswordItem[] = [
    { clue: "What lights do for store signage", answer: "Illuminate" },
    { clue: "Politicians thrive on this rating", answer: "Approval" },
    { clue: "Joyful holiday w/ an intruder", answer: "Christmas" },
+   { clue: "A type of wish: New Year's (?)", answer: "Resolution" },
+   { clue: "Ancient god of theater", answer: "Dionysus" },
+   { clue: "Ancient god of fate", answer: "Lachesis" },
+   { clue: "Ancient legendary dragon", answer: "Orochi" },
 ];

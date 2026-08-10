@@ -8,6 +8,11 @@
           "Sounds good. +2",
           "That was our deal.+3",
           "Thanks. I'm counting on you. +2"
+        ],
+        "wo": [
+          1,
+          2,
+          1
         ]
       }
     ]
@@ -21,6 +26,11 @@
           "You like coffee? +2",
           "Are you opening a café? +3",
           "Are you starting a farm? +3"
+        ],
+        "wo": [
+          1,
+          2,
+          2
         ]
       },
       {
@@ -29,6 +39,11 @@
           "What do you mean? +0",
           "So you won’t accept his offer? +0",
           "He sounds suspicious.+3"
+        ],
+        "wo": [
+          0,
+          0,
+          2
         ]
       },
       {
@@ -37,6 +52,11 @@
           "This is a complex issue. +3",
           "You might be wrong. +2",
           "Maybe you should fire him. +2"
+        ],
+        "wo": [
+          2,
+          1,
+          1
         ]
       },
       {
@@ -45,6 +65,11 @@
           "Moonlight Carrot. +2",
           "Sun Tomato. +2",
           "Jewel Melon. +3"
+        ],
+        "wo": [
+          1,
+          1,
+          2
         ]
       }
     ]
@@ -58,6 +83,11 @@
           "A phantom thief wouldn’t worry. +2",
           "They won’t find out.+3",
           "It’ll be OK, I promise.+3"
+        ],
+        "wo": [
+          1,
+          2,
+          2
         ]
       },
       {
@@ -66,6 +96,11 @@
           "“I don’t want to go with you.”+3",
           "“I’m afraid of flying.” +0",
           "“We should break up.” +0"
+        ],
+        "wo": [
+          2,
+          0,
+          0
         ]
       },
       {
@@ -74,14 +109,24 @@
           "I have. +2",
           "Not yet. +3",
           "Too many times to count. +2"
+        ],
+        "wo": [
+          1,
+          3,
+          1
         ]
       },
       {
         "response": "Followup",
         "values": [
-          "Smart response. +2",
+          "Smart response. +3",
           "Sounds like a hassle. +0",
           "Which friend? +0"
+        ],
+        "wo": [
+          2,
+          0,
+          0
         ]
       }
     ]
@@ -92,17 +137,27 @@
       {
         "response": "Response 1",
         "values": [
-          "That’s pricey.+3",
+          "That’s pricey.+2",
           "What a rip-off. +0",
           "It must be amazing.+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
         "response": "Response 2",
         "values": [
           "I can’t let you do that. +3",
-          "Let me cover the bill. +3",
+          "Let me cover the bill. +2",
           "Kthx. +3"
+        ],
+        "wo": [
+          2,
+          1,
+          2
         ]
       },
       {
@@ -111,6 +166,11 @@
           "You mean… poop!? +3",
           "I can taste the elephant. +3",
           "Excuse me while I vomit. +3"
+        ],
+        "wo": [
+          2,
+          2,
+          2
         ]
       },
       {
@@ -118,7 +178,12 @@
         "values": [
           "Hands off my cat. +0",
           "I’d rather not think about it. +0",
-          "Let’s ask him.+3"
+          "Let’s ask him.+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       },
       {
@@ -126,7 +191,12 @@
         "values": [
           "He seemed nice enough. +0",
           "He was a little sketchy. +0",
-          "I’m not really sure.+3"
+          "I’m not really sure.+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       },
       {
@@ -134,7 +204,12 @@
         "values": [
           "I don't mind. +0",
           "It was rather intriguing. +0",
-          "Let's get coffee again sometime.+3"
+          "Let's get coffee again sometime.+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       }
     ]
@@ -148,6 +223,11 @@
           "Trust who you want to trust. +0",
           "Somebody’s telling the truth. +3",
           "Trust no one. +2"
+        ],
+        "wo": [
+          0,
+          2,
+          1
         ]
       },
       {
@@ -156,6 +236,11 @@
           "Are you really considering it? +0",
           "You can’t give in. +0",
           "There has to be another way. +2"
+        ],
+        "wo": [
+          0,
+          null,
+          1
         ]
       },
       {
@@ -164,6 +249,11 @@
           "That doesn’t matter now. +2",
           "You didn’t have a choice. +0",
           "I don’t think so. +3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -172,6 +262,11 @@
           "Are you okay? +0",
           "We're all here for you. +0",
           "Pinch yourself. +2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       }
     ]
@@ -185,6 +280,11 @@
           "That’s fascinating. +3",
           "You’re so studious. +2",
           "Can you make some for me? +3"
+        ],
+        "wo": [
+          2,
+          1,
+          2
         ]
       },
       {
@@ -193,6 +293,11 @@
           "I had no idea. +2",
           "That’s a surprise. +0",
           "I could’ve guessed that. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -201,6 +306,11 @@
           "You might be right. +0",
           "That would be bad.+3",
           "Black like coffee?+3"
+        ],
+        "wo": [
+          0,
+          2,
+          2
         ]
       },
       {
@@ -208,6 +318,10 @@
         "values": [
           "You don’t need to apologize. +0",
           "That guy is horrible. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -215,6 +329,10 @@
         "values": [
           "You’re not powerless. +0",
           "Be strong, Haru.+3"
+        ],
+        "wo": [
+          0,
+          2
         ]
       },
       {
@@ -223,6 +341,11 @@
           "You can talk to me anytime. +2",
           "Let him say what he wants. +2",
           "Wanna run away together? +0"
+        ],
+        "wo": [
+          1,
+          1,
+          0
         ]
       }
     ]
@@ -236,6 +359,11 @@
           "You look exhausted. +0",
           "Don’t overwork yourself. +0",
           "Let’s go see the nurse. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -244,6 +372,11 @@
           "That sounds really tough… +2",
           "You should ask some employees. +0",
           "What do you want to do? +3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -252,6 +385,11 @@
           "What does Takakura-san think? +3",
           "There has to be a way. +3",
           "You should tell him that. +3"
+        ],
+        "wo": [
+          2,
+          2,
+          2
         ]
       },
       {
@@ -259,6 +397,10 @@
         "values": [
           "That’s the spirit. +3",
           "You can do it, Haru. +3"
+        ],
+        "wo": [
+          2,
+          2
         ]
       },
       {
@@ -267,6 +409,11 @@
           "Don't relax yet. +0",
           "I'll always have your back. +2",
           "So what's this \"magic item\"? +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -280,6 +427,11 @@
           "The soil?+3",
           "The planters? +0",
           "That beetle over there? +0"
+        ],
+        "wo": [
+          2,
+          0,
+          0
         ]
       },
       {
@@ -288,6 +440,11 @@
           "It’ll help him understand you. +3",
           "He’s going to love it. +3",
           "He might not like it. +0"
+        ],
+        "wo": [
+          2,
+          2,
+          0
         ]
       },
       {
@@ -296,6 +453,11 @@
           "I’ll be cheering for you. +3",
           "You’re amazing, Haru. +3",
           "Are you sure you can do that? +2"
+        ],
+        "wo": [
+          2,
+          2,
+          1
         ]
       },
       {
@@ -304,6 +466,11 @@
           "You can understand them? +0",
           "It's in your nature to nurture. +2",
           "I want some too. +2"
+        ],
+        "wo": [
+          0,
+          1,
+          1
         ]
       }
     ]
@@ -317,6 +484,11 @@
           "Don’t forget to breathe. +0",
           "Believe in yourself. +0",
           "I’m here for you, Haru. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -325,6 +497,11 @@
           "I’m sure you’ll do great. +3",
           "It’ll be fine. +2",
           "Give it all you’ve got, Haru. +3"
+        ],
+        "wo": [
+          2,
+          1,
+          2
         ]
       },
       {
@@ -333,6 +510,11 @@
           "You’re very welcome.+3",
           "You did amazing.+3",
           "Do I get a reward? +0"
+        ],
+        "wo": [
+          2,
+          2,
+          0
         ]
       },
       {
@@ -348,6 +530,11 @@
           "What're you up to? +0",
           "I wanted to hear your voice. +2",
           "I miss you. +2"
+        ],
+        "wo": [
+          0,
+          1,
+          1
         ]
       }
     ]
@@ -361,6 +548,11 @@
           "Will things be OK? +0",
           "That’s good to hear. +2",
           "You’ve done great, Haru. +3"
+        ],
+        "wo": [
+          0,
+          1,
+          2
         ]
       },
       {
@@ -369,6 +561,11 @@
           "I’m sure you’ll succeed. +3",
           "This won’t be easy. +2",
           "It all comes down to flavor. +2"
+        ],
+        "wo": [
+          2,
+          1,
+          1
         ]
       },
       {
@@ -377,6 +574,11 @@
           "If you want. +0",
           "Probably not. +0",
           "It’s hard work, you know. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -384,6 +586,10 @@
         "values": [
           "I look forward to that. +0",
           "I'll bring you a present. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -395,8 +601,13 @@
         "response": "Response 1",
         "values": [
           "Will things be OK? +0",
-          "That’s good to hear.+3",
+          "That’s good to hear.+2",
           "You’ve done great, Haru.+3"
+        ],
+        "wo": [
+          0,
+          1,
+          2
         ]
       },
       {
@@ -405,6 +616,11 @@
           "I’m sure you’ll succeed. +3",
           "This won’t be easy. +2",
           "It all comes down to flavor. +2"
+        ],
+        "wo": [
+          2,
+          1,
+          1
         ]
       },
       {
@@ -413,6 +629,11 @@
           "If you want. +0",
           "Probably not. +0",
           "It’s hard work, you know. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -421,6 +642,11 @@
           "I’m glad too. +3",
           "Don’t deny yourself. +2",
           "Just my teammate? +3"
+        ],
+        "wo": [
+          2,
+          1,
+          2
         ]
       }
     ]

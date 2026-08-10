@@ -8,6 +8,11 @@
           "I'm not. +0",
           "I might be. +0",
           "...... +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -16,6 +21,11 @@
           "I'd be glad to. +0",
           "I'm kinda busy... +0",
           "It's too much trouble. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -23,6 +33,10 @@
         "values": [
           "I guess. +0",
           "Sounds interesting. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -31,6 +45,11 @@
           "Got it.+3",
           "That was our deal. +2",
           "It's the least I can do. +2"
+        ],
+        "wo": [
+          3,
+          1,
+          1
         ]
       }
     ]
@@ -44,6 +63,11 @@
           "Making coffee.+2",
           "Hitting on girls. +0",
           "No idea. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -52,6 +76,11 @@
           "Who was he? +0",
           "That guy seemed suspicious.+2",
           "Who's the “her” he mentioned? +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       },
       {
@@ -59,6 +88,10 @@
         "values": [
           "I want the ladies to love me.+2",
           "I don't care about that stuff. +0"
+        ],
+        "wo": [
+          1,
+          0
         ]
       },
       {
@@ -67,6 +100,11 @@
           "Got it.+2",
           "Give me a break. +0",
           "Why'd you call my cell? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -80,6 +118,11 @@
           "Medium-fine.+2",
           "Coarse. +0",
           "Anything goes. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -88,6 +131,11 @@
           "Is it a date? +0",
           "Is it trouble??+2",
           "You don't want my help anymore? +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       },
       {
@@ -96,6 +144,11 @@
           "I'm ready to work.+2",
           "Go easy on me. +0",
           "Thank you in advance.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -109,6 +162,11 @@
           "Tell me more.+3",
           "That sounds tough… +0",
           "It all tastes the same to me. +0"
+        ],
+        "wo": [
+          2,
+          0,
+          0
         ]
       },
       {
@@ -117,6 +175,11 @@
           "Run for help +0",
           "Call Sojiro's phone+3",
           "Kick the man out +0"
+        ],
+        "wo": [
+          0,
+          2,
+          0
         ]
       },
       {
@@ -125,6 +188,11 @@
           "Understood.+2",
           "I'm kind of nervous... +0",
           "I'll kick him out. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -138,6 +206,11 @@
           "It wasn't bad. +2",
           "Nothing special. +0",
           "I think I'm addicted!+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -146,6 +219,11 @@
           "She was like Futaba? +2",
           "She wasn't normal, huh?+3",
           "So that's why you're a bachelor? +0"
+        ],
+        "wo": [
+          null,
+          2,
+          0
         ]
       },
       {
@@ -154,6 +232,11 @@
           "It really paid off in the end.+2",
           "Almost brings a tear to my eye. +0",
           "So much history… +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -162,6 +245,11 @@
           "Sounds good to me. +0",
           "She needs a balanced diet.+2",
           "There's always instant noodles. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -175,6 +263,11 @@
           "I admire it. +0",
           "I'm not impressed. +0",
           "To each his own.+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       },
       {
@@ -183,6 +276,11 @@
           "You're wrong. +2",
           "I'm sorry. +0",
           "Shut your mouth.+3"
+        ],
+        "wo": [
+          1,
+          0,
+          2
         ]
       },
       {
@@ -190,6 +288,10 @@
         "values": [
           "Saving Futaba was no mistake.+2",
           "Just cut your ties with him. +0"
+        ],
+        "wo": [
+          1,
+          0
         ]
       },
       {
@@ -198,6 +300,11 @@
           "Is she okay? +0",
           "Try to relax. +0",
           "If I can help somehow...+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       }
     ]
@@ -211,6 +318,11 @@
           "You might be right.+3",
           "That's not true. +0",
           "They're still delicious. +0"
+        ],
+        "wo": [
+          2,
+          0,
+          0
         ]
       },
       {
@@ -219,6 +331,11 @@
           "Are you alright? +0",
           "Have you calmed down? +0",
           "Do you want to talk? +0"
+        ],
+        "wo": [
+          null,
+          0,
+          0
         ]
       },
       {
@@ -227,6 +344,11 @@
           "Let's talk to him. +0",
           "You should tell him that. +0",
           "You guys are one awkward duo. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -235,6 +357,11 @@
           "I'm truly glad. +0",
           "You're welcome. +0",
           "Feel like a real dad now?+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       }
     ]
@@ -248,6 +375,11 @@
           "You want my suggestion? +2",
           "Something with curry.+3",
           "I can't decide! +0"
+        ],
+        "wo": [
+          2,
+          3,
+          0
         ]
       },
       {
@@ -256,6 +388,11 @@
           "I didn't do anything wrong. +0",
           "I was just protecting Futaba.+2",
           "Sorry. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          null
         ]
       }
     ]
@@ -268,6 +405,10 @@
         "values": [
           "It's great. +3",
           "He's a bit of a nag. +2"
+        ],
+        "wo": [
+          3,
+          2
         ]
       },
       {
@@ -276,6 +417,11 @@
           "Are you crying? +0",
           "You have a great daughter.+3",
           "Congrats.+3"
+        ],
+        "wo": [
+          0,
+          3,
+          3
         ]
       },
       {
@@ -283,7 +429,12 @@
         "values": [
           "You did great.+2",
           "Futaba did great.+2",
-          "You two were already family. +2"
+          "You two were already family. +3"
+        ],
+        "wo": [
+          2,
+          2,
+          2
         ]
       }
     ]
@@ -302,8 +453,12 @@
       {
         "response": "Response 2",
         "values": [
-          "Good for you. +3",
+          "Good for you. +2",
           "Thank you. +3"
+        ],
+        "wo": [
+          2,
+          3
         ]
       }
     ]

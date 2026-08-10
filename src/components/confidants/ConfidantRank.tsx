@@ -6,9 +6,10 @@ import { HighlightText } from "../../utils/highlight";
 interface ConfidantRankProps {
    rank: ConfidantRankType;
    highlightQuery?: string;
+   arcanaMatch: boolean;
 }
 
-export const ConfidantRank = ({ rank, highlightQuery }: ConfidantRankProps) => {
+export const ConfidantRank = ({ rank, highlightQuery, arcanaMatch }: ConfidantRankProps) => {
    const [openResponses, setOpenResponses] = useState<Record<number, boolean>>({});
 
    const toggleResponse = (index: number) => {
@@ -51,6 +52,7 @@ export const ConfidantRank = ({ rank, highlightQuery }: ConfidantRankProps) => {
                   isOpen={!!openResponses[index]}
                   toggleResponse={() => toggleResponse(index)}
                   highlightQuery={highlightQuery}
+                  arcanaMatch={arcanaMatch}
                />
             ))}
          </div>

@@ -167,7 +167,7 @@ const hangouts: Record<string, ConfidantRank[]> = {
          ],
       },
    ],
-   "Makoto Nijima": [
+   "Makoto Niijima": [
       {
          rank: "Hangout: Study Session",
          responses: [
@@ -463,7 +463,7 @@ const hangouts: Record<string, ConfidantRank[]> = {
          ],
       },
    ],
-   "Chihaya Mifuine": [
+   "Chihaya Mifune": [
       {
          rank: "Hangout: Jinbocho",
          responses: [

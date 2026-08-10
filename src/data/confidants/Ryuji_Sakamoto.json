@@ -8,6 +8,11 @@
           "I'm exhausted. +0",
           "Eh, I'm fine. +0",
           "I could use a nap. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -16,6 +21,11 @@
           "Sure, I'll help. +0",
           "Nah. +0",
           "Sounds difficult... +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -23,6 +33,10 @@
         "values": [
           "...... +0",
           "How'd that happen? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -31,6 +45,11 @@
           "Seriously? +0",
           "But why? +0",
           "A teacher did that...? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -38,6 +57,10 @@
         "values": [
           "Of course. +0",
           "I feel you, but... +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -46,6 +69,11 @@
           "Sure. +0",
           "What kind of food? +0",
           "I'm not feeling it... +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       }
     ]
@@ -59,6 +87,11 @@
           "I'm counting on you.+3",
           "You seem pretty excited.+3",
           "…Help with what? +2"
+        ],
+        "wo": [
+          3,
+          2,
+          1
         ]
       },
       {
@@ -66,6 +99,10 @@
         "values": [
           "What about them? +0",
           "And then you punched him? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -73,6 +110,10 @@
         "values": [
           "Do you want to go back?+2",
           "Do you regret it?+2"
+        ],
+        "wo": [
+          1,
+          1
         ]
       },
       {
@@ -81,6 +122,11 @@
           "You're already fast enough. +2",
           "Are your legs okay? +2",
           "It's never too late, man. +2"
+        ],
+        "wo": [
+          1,
+          1,
+          1
         ]
       }
     ]
@@ -94,6 +140,11 @@
           "Let's not fight.+2",
           "Want to train with us? +0",
           "It's nice to meet you. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -102,6 +153,11 @@
           "Calm down, Ryuji.+3",
           "Just endure it. +2",
           "I'll shut them up. +0"
+        ],
+        "wo": [
+          2,
+          1,
+          0
         ]
       },
       {
@@ -110,6 +166,11 @@
           "I can't exactly blame you.+2",
           "Violence is not the answer. +0",
           "Yeah, that'd be best. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -123,6 +184,11 @@
           "Nakaoka? +0",
           "Are you worried about him?+2",
           "Just leave him be. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       },
       {
@@ -131,6 +197,11 @@
           "But you're doing great.+3",
           "It's not so bad. +2",
           "I know how you feel.+3"
+        ],
+        "wo": [
+          3,
+          1,
+          2
         ]
       }
     ]
@@ -143,6 +214,10 @@
         "values": [
           "A towel? +2",
           "Protein powder?+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       },
       {
@@ -151,6 +226,11 @@
           "You seem conflicted.+2",
           "Do you want to rejoin?+2",
           "You're done with them, right? +0"
+        ],
+        "wo": [
+          1,
+          1,
+          0
         ]
       },
       {
@@ -158,6 +238,10 @@
         "values": [
           "So he's short? +2",
           "So he's an asshole?+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       },
       {
@@ -166,6 +250,11 @@
           "Don't worry. I gotcha.+2",
           "I haven't agreed to anything. +0",
           "Fine, but you're buying ramen. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -179,6 +268,11 @@
           "Let's stay here. +2",
           "How about Protein Lovers? +2",
           "We can train at my place.+3"
+        ],
+        "wo": [
+          1,
+          1,
+          2
         ]
       },
       {
@@ -186,6 +280,10 @@
         "values": [
           "You guys should trust Nakaoka. +3",
           "This is no time for arguing. +3"
+        ],
+        "wo": [
+          3,
+          2
         ]
       },
       {
@@ -194,6 +292,11 @@
           "Absolutely.+3",
           "More or less.+3",
           "Not in the slightest. +0"
+        ],
+        "wo": [
+          3,
+          2,
+          0
         ]
       },
       {
@@ -201,6 +304,10 @@
         "values": [
           "I don't get it. +0",
           "Can you explain that? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -208,6 +315,10 @@
         "values": [
           "…Huh? +0",
           "I really don't understand. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -216,6 +327,11 @@
           "Sounds like you two were close. +0",
           "Just like you. +0",
           "So he should've punched back?+2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       }
     ]
@@ -228,6 +344,10 @@
         "values": [
           "Should we change his heart? +0",
           "Let's talk to Takeishi.+3"
+        ],
+        "wo": [
+          0,
+          2
         ]
       },
       {
@@ -235,6 +355,10 @@
         "values": [
           "I think it's cool, Ryuji.+3",
           "Wait, what? +2"
+        ],
+        "wo": [
+          3,
+          1
         ]
       },
       {
@@ -243,6 +367,11 @@
           "Never know until you try+2",
           "It's out of our hands. +0",
           "We'll use force if we have to. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -255,6 +384,10 @@
         "values": [
           "What if they start fighting? +0",
           "I doubt they'll believe you. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -262,6 +395,10 @@
         "values": [
           "Things turned out for the best.+3",
           "You deserved it. +3"
+        ],
+        "wo": [
+          3,
+          2
         ]
       },
       {
@@ -269,6 +406,10 @@
         "values": [
           "All I did was watch.+3",
           "Are you gonna pay me back? +2"
+        ],
+        "wo": [
+          2,
+          1
         ]
       },
       {
@@ -276,6 +417,10 @@
         "values": [
           "But I was just standing here… +2",
           "You weren't cool though.+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       },
       {
@@ -284,6 +429,11 @@
           "You did a great job. +0",
           "So. Case closed?+2",
           "We make a good team too. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -296,6 +446,10 @@
         "values": [
           "Are you satisfied now?+3",
           "Not running? +2"
+        ],
+        "wo": [
+          2,
+          1
         ]
       },
       {
@@ -304,6 +458,11 @@
           "What did you say? +2",
           "Do you have any time for that? +2",
           "Don't do it.+3"
+        ],
+        "wo": [
+          1,
+          1,
+          2
         ]
       },
       {
@@ -311,6 +470,10 @@
         "values": [
           "You're right. +3",
           "I never realized that. +3"
+        ],
+        "wo": [
+          2,
+          3
         ]
       },
       {
@@ -319,6 +482,11 @@
           "I agree.+2",
           "Be more specific. +0",
           "And where is this place? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -327,6 +495,11 @@
           "Congratulations.+2",
           "Got him under control, how? +0",
           "Better watch out for them.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -339,6 +512,10 @@
         "values": [
           "I'm looking forward to it. +3",
           "We can't lose either. +3"
+        ],
+        "wo": [
+          3,
+          3
         ]
       },
       {
@@ -346,6 +523,10 @@
         "values": [
           "You're welcome. +0",
           "It's all because of you. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]

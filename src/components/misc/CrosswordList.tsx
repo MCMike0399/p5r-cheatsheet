@@ -13,13 +13,15 @@ export const CrosswordList = ({ highlightQuery, items }: CrosswordListProps) => 
    const [searchQuery, setSearchQuery] = useState("");
 
    const data = items || crosswordData;
-   const filteredData = searchQuery
-      ? data.filter(
-           (item) =>
-              item.clue.toLowerCase().includes(searchQuery.toLowerCase()) ||
-              item.answer.toLowerCase().includes(searchQuery.toLowerCase())
-        )
-      : data;
+   const query = searchQuery.toLowerCase();
+   // Keep the puzzle's real position — answers always come in this fixed order,
+   // so the number is how you find your place in-game.
+   const rows = data
+      .map((item, index) => ({ item, number: items ? crosswordData.indexOf(item) + 1 : index + 1 }))
+      .filter(
+         ({ item }) =>
+            !query || item.clue.toLowerCase().includes(query) || item.answer.toLowerCase().includes(query)
+      );
 
    return (
       <div className="p5-rise">
@@ -39,13 +41,15 @@ export const CrosswordList = ({ highlightQuery, items }: CrosswordListProps) => 
             <table className="w-full border-collapse">
                <thead className="bg-p5-ink">
                   <tr>
+                     <th className="p-3 text-right text-p5-muted p5-heading text-sm uppercase w-12">#</th>
                      <th className="p-3 text-left text-p5-white p5-heading text-sm uppercase">Clue</th>
                      <th className="p-3 text-left text-p5-red p5-heading text-sm uppercase w-1/3">Answer</th>
                   </tr>
                </thead>
                <tbody className="divide-y divide-p5-ink">
-                  {filteredData.map((item, index) => (
-                     <tr key={index} className="hover:bg-p5-ink/50 transition-colors">
+                  {rows.map(({ item, number }) => (
+                     <tr key={`${number}-${item.answer}`} className="hover:bg-p5-ink/50 transition-colors">
+                        <td className="p-3 text-right text-p5-muted tabular-nums text-sm">{number > 0 ? number : "—"}</td>
                         <td className="p-3 text-p5-white">
                            <HighlightText text={item.clue} query={highlightQuery} />
                         </td>

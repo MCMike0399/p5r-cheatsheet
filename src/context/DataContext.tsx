@@ -51,6 +51,7 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
 
       return negotiations.filter((negotiation) => {
          if (negotiation.question.toLowerCase().includes(searchTextLower)) return true;
+         if (negotiation.shadows?.some((shadow) => shadow.toLowerCase().includes(searchTextLower))) return true;
          return negotiation.answers.some(
             (answer) =>
                answer.answer.toLowerCase().includes(searchTextLower) ||

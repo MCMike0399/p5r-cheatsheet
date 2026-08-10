@@ -1,6 +1,12 @@
 [
   {
     "question": "A bad rep spreads like wildfire. If I were you, I'd quit all this nonsense. What's the point?",
+    "shadows": [
+      "Anubis",
+      "Bicorn",
+      "Fuu-ki",
+      "Hanuman"
+    ],
     "answers": [
       {
         "answer": "You're right.",
@@ -14,19 +20,32 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I don't know any other way.",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "BAD💢",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "timid",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "After all, isn't it not pitiable when one denies one's own feelings?",
+    "shadows": [
+      "Isis",
+      "Queen Mab",
+      "Sarasvati"
+    ],
     "answers": [
       {
         "answer": "It is a difficult topic.",
@@ -47,12 +66,22 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "After confronting me like this... Are you that kind of human too?",
+    "shadows": [
+      "Alilat",
+      "Jatayu",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "That's not my style.",
@@ -79,32 +108,54 @@
   },
   {
     "question": "Ah, it's a shame. If I'd taken this seriously from the start, I wouldn't be in this sorry state.",
+    "shadows": [
+      "Barong",
+      "Kurama Tengu",
+      "Nebiros",
+      "Oberon",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "Then get serious now.",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Making excuses?",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I wasn't trying either.",
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "Ain't people your age suppose'ta be out on dates and stuff instead?",
+    "shadows": [
+      "Agathion",
+      "Cait Sith",
+      "Obariyon",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "Right after this, kid.",
@@ -131,6 +182,10 @@
   },
   {
     "question": "And if that's the case, why don't you just stop this futile endeavor? It's meaningless...",
+    "shadows": [
+      "Dionysus",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "You have a point there...",
@@ -157,6 +212,17 @@
   },
   {
     "question": "Are all the kids these days doin' stuff like this?",
+    "shadows": [
+      "Atavaka",
+      "Bicorn",
+      "Chernobog",
+      "Fafnir",
+      "Forneus",
+      "Fuu-ki",
+      "Hanuman",
+      "Ippon-Datara",
+      "Mara"
+    ],
     "answers": [
       {
         "answer": "Yeah, we sure are.",
@@ -183,6 +249,11 @@
   },
   {
     "question": "Are you bored?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "Yes, I'm bored.",
@@ -203,19 +274,29 @@
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "Are you fighting to help or protect the world or something?",
+    "shadows": [
+      "Kodama",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "That's right.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I won't tell you.",
@@ -235,20 +316,35 @@
   },
   {
     "question": "As far as you're concerned, what kind of person was I to you?",
+    "shadows": [
+      "Andras",
+      "Baal",
+      "Barong",
+      "Mithras",
+      "Narcissus",
+      "Nebiros",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "My rival.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Nobody, really.",
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "BAD💢",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "It doesn't matter.",
@@ -261,13 +357,19 @@
   },
   {
     "question": "...But be-hee-fore all that, let's enjoy a little chat, ho!",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "All right, I suppose.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "There's no need for that.",
@@ -287,6 +389,11 @@
   },
   {
     "question": "But before you do, do something funny. What can you do?",
+    "shadows": [
+      "Hua Po",
+      "Lilim",
+      "Pixie"
+    ],
     "answers": [
       {
         "answer": "Impressions.",
@@ -313,13 +420,21 @@
   },
   {
     "question": "But is it fair to my kind if only I find such happiness, leaving them all behind?",
+    "shadows": [
+      "Queen Mab",
+      "Sarasvati",
+      "Titania"
+    ],
     "answers": [
       {
         "answer": "I think so.",
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "They can all come.",
@@ -333,12 +448,22 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "But I've been around the block, so I know--there's something else you want from me, isn't there?",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "Nope.",
@@ -365,13 +490,19 @@
   },
   {
     "question": "But I've got a catch phrase that I'm famous for.",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "Hee-ho!",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Hee-haw!",
@@ -391,6 +522,14 @@
   },
   {
     "question": "But this way of life in this world is all I've ever known.",
+    "shadows": [
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Queen Mab",
+      "Silky",
+      "Titania"
+    ],
     "answers": [
       {
         "answer": "It's not meaningless.",
@@ -404,7 +543,10 @@
         "gloomy": "OK💦",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "You had a good run.",
@@ -417,6 +559,17 @@
   },
   {
     "question": "But what if I ripped your body apart? ...What color blood would come pouring out?",
+    "shadows": [
+      "Andras",
+      "Anzu",
+      "Cu Chulainn",
+      "Dionysus",
+      "Koppa Tengu",
+      "Kurama Tengu",
+      "Mithras",
+      "Mokoi",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "Red.",
@@ -437,12 +590,18 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       }
     ]
   },
   {
     "question": "Can you sacrifice yourself in order to demonstrate your adoration of our Father?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "I can.",
@@ -463,12 +622,22 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Can you sacrifice yourself in order to demonstrate your veneration of our Father?",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Melchizedek",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "I can certainly try.",
@@ -495,6 +664,14 @@
   },
   {
     "question": "Care to explain yourself? I certainly hope you have a good reason for this boorish treatment.",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Silky",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "That would take a while.",
@@ -508,7 +685,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Just shut up...",
@@ -521,6 +701,16 @@
   },
   {
     "question": "C'mon, what's with the mask? Kinda cringy, don'tcha think?",
+    "shadows": [
+      "Black Ooze",
+      "Choronzon",
+      "Girimehkala",
+      "Kaiwan",
+      "Kumbhanda",
+      "Orobas",
+      "Rakshasa",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "Sure is.",
@@ -547,6 +737,9 @@
   },
   {
     "question": "Confess your sins.",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "I apologize.",
@@ -567,12 +760,20 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Could this be what humans call a proposal...?",
+    "shadows": [
+      "Lamia",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "I'm surprised you knew.",
@@ -599,6 +800,16 @@
   },
   {
     "question": "Couldn't ya at least make me a cup of tea or somethin'? Hell, that'd be real polite.",
+    "shadows": [
+      "Abaddon",
+      "Anubis",
+      "Atavaka",
+      "Belphegor",
+      "Bicorn",
+      "Eligor",
+      "Oni",
+      "Oni"
+    ],
     "answers": [
       {
         "answer": "So sorry.",
@@ -625,13 +836,22 @@
   },
   {
     "question": "Did I just see your hand shaking? Isn't your guilt tormenting you?",
+    "shadows": [
+      "Koppa Tengu",
+      "Mithras",
+      "Naga",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "It's just a chill.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Yeah, I can't take it...",
@@ -651,20 +871,34 @@
   },
   {
     "question": "Did I... lose?",
+    "shadows": [
+      "Black Ooze",
+      "Girimehkala",
+      "Kumbhanda",
+      "Macabre",
+      "Orobas",
+      "Rakshasa"
+    ],
     "answers": [
       {
         "answer": "Yup...",
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Not sure yet.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Nah, you totally won.",
@@ -677,6 +911,11 @@
   },
   {
     "question": "Didn't you feel like that when you were a kid, too?",
+    "shadows": [
+      "Kodama",
+      "Onmoraki",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "It's not so bad-olescent.",
@@ -703,20 +942,30 @@
   },
   {
     "question": "Do you have a dish you're good at?",
+    "shadows": [
+      "Kushinada",
+      "Lamia"
+    ],
     "answers": [
       {
         "answer": "Fried rice.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Mystery meat.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "What are you saying?",
@@ -729,13 +978,21 @@
   },
   {
     "question": "Do you have a lot of friends? Ever feel like the things they do are annoying?",
+    "shadows": [
+      "Kikuri-Hime",
+      "Succubus"
+    ],
     "answers": [
       {
         "answer": "Sometimes.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "No.",
@@ -749,12 +1006,22 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Do you know what I speak of?",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Melchizedek",
+      "Power"
+    ],
     "answers": [
       {
         "answer": "Sin...?",
@@ -781,20 +1048,32 @@
   },
   {
     "question": "Do you seek friendly competition with a beloved neighbor? Or have you come to destroy a hated foe?",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "You're a beloved neighbor.",
         "gloomy": "-",
         "irritable": "GOOD / OK?",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "You're a loathsome foe.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "You sound preachy.",
@@ -807,6 +1086,9 @@
   },
   {
     "question": "Do you...think of me as a charlatan?",
+    "shadows": [
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "I don't think that.",
@@ -833,6 +1115,11 @@
   },
   {
     "question": "Do you think they really mean it all the time?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "Yes.",
@@ -859,6 +1146,12 @@
   },
   {
     "question": "Doesn't what you're doing bother your conscience?",
+    "shadows": [
+      "Kurama Tengu",
+      "Mithras",
+      "Narcissus",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "Now that you mention it...",
@@ -885,6 +1178,17 @@
   },
   {
     "question": "Don't take this the wrong way, but man... Bein' a carefree kid sure must be nice.",
+    "shadows": [
+      "Abaddon",
+      "Anubis",
+      "Bicorn",
+      "Chernobog",
+      "Forneus",
+      "Fuu-ki",
+      "Hanuman",
+      "Ippon-Datara",
+      "Oni"
+    ],
     "answers": [
       {
         "answer": "I want to be a kid forever.",
@@ -905,12 +1209,24 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "Don't you think expecting your would-be victim to be receptive to your words is unreasonable?",
+    "shadows": [
+      "Apsaras",
+      "Kurama Tengu",
+      "Norn",
+      "Parvati",
+      "Queen Mab",
+      "Titania",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "I do.",
@@ -937,13 +1253,20 @@
   },
   {
     "question": "Don't you think it's sad that slang and sayings can grow old and get outdated?",
+    "shadows": [
+      "Kali",
+      "Rangda"
+    ],
     "answers": [
       {
         "answer": "That is sad.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I don't think so.",
@@ -963,6 +1286,10 @@
   },
   {
     "question": "For you to force me to prostrate myself, as one who only seeks your well-being... Is there anything more irrational?",
+    "shadows": [
+      "Melchizedek",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "My apologies.",
@@ -989,6 +1316,11 @@
   },
   {
     "question": "Guess what I want you to read me before you tuck me into bed!",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "An animal book",
@@ -1015,6 +1347,15 @@
   },
   {
     "question": "Had I known things would turn out like this, I'd wish I had found the courage to ask that girl out...",
+    "shadows": [
+      "Andras",
+      "Barong",
+      "Dionysus",
+      "Kurama Tengu",
+      "Mithras",
+      "Mokoi",
+      "Narcissus"
+    ],
     "answers": [
       {
         "answer": "It's not too late.",
@@ -1041,13 +1382,19 @@
   },
   {
     "question": "Have you made an appointment, ho?",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "I have.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "That's not it.",
@@ -1067,6 +1414,10 @@
   },
   {
     "question": "...Heed my words. I am not the one you should detest.",
+    "shadows": [
+      "Melchizedek",
+      "Power"
+    ],
     "answers": [
       {
         "answer": "You're right.",
@@ -1093,6 +1444,17 @@
   },
   {
     "question": "Hell, I got all sortsa girls lined up if you're into that.",
+    "shadows": [
+      "Black Ooze",
+      "Decarabia",
+      "Ganesha",
+      "Girimehkala",
+      "Kumbhanda",
+      "Orobas",
+      "Rakshasa",
+      "Sui-ki",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "Really?",
@@ -1106,7 +1468,10 @@
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I'm not interested.",
@@ -1119,13 +1484,19 @@
   },
   {
     "question": "Hey. Aren't you hungry? Can we take a break and go eat somewhere?",
+    "shadows": [
+      "Kikuri-Hime"
+    ],
     "answers": [
       {
         "answer": "What're we getting?",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Yeah.",
@@ -1139,12 +1510,22 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Hey, how about this? If you don't shoot me, then I'll kiss you. Not a bad deal, right?",
+    "shadows": [
+      "Angel",
+      "Hua Po",
+      "Kikuri-Hime",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "Not a bad idea.",
@@ -1165,26 +1546,39 @@
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Hey, if I don't die here, what do you think I'll be like in the future?",
+    "shadows": [
+      "Kikuri-Hime"
+    ],
     "answers": [
       {
         "answer": "A fashionable older woman.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "I can't measure that.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "OK💦",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Living in darkness.",
@@ -1197,6 +1591,13 @@
   },
   {
     "question": "Hey, if ya got any medicine, lend me some. One of them painkillers...",
+    "shadows": [
+      "Berith",
+      "Bicorn",
+      "Fuu-ki",
+      "Koropokguru",
+      "Oni"
+    ],
     "answers": [
       {
         "answer": "Are you okay?",
@@ -1223,6 +1624,9 @@
   },
   {
     "question": "Hey, if you got any medicine, lend me some. They're supposed ta work miracles, right...?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "Are you OK?",
@@ -1236,7 +1640,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "That won't change anything?",
@@ -1249,6 +1656,9 @@
   },
   {
     "question": "Hey, is my hair flat? Does it look weird?",
+    "shadows": [
+      "Kikuri-Hime"
+    ],
     "answers": [
       {
         "answer": "It looks cute.",
@@ -1275,6 +1685,9 @@
   },
   {
     "question": "Hey, let's play a game! Guess what I wanna eat!",
+    "shadows": [
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "Hamburgers.",
@@ -1301,6 +1714,12 @@
   },
   {
     "question": "Hey, mister, will you give me a yummy snack to eat?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Onmoraki",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "Later.",
@@ -1327,6 +1746,13 @@
   },
   {
     "question": "Hey. So whaddya feel when you think about the future?",
+    "shadows": [
+      "Baphomet",
+      "Bicorn",
+      "Fafnir",
+      "Hanuman",
+      "Oni"
+    ],
     "answers": [
       {
         "answer": "An average level of happiness.",
@@ -1353,20 +1779,30 @@
   },
   {
     "question": "Hey, sonny if somethin's been botherin' you. I'm willin' ta give you a listen.",
+    "shadows": [
+      "Eligor",
+      "Ippon-Datara"
+    ],
     "answers": [
       {
         "answer": "My relationships...",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I smell sweaty.",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I have no worries.",
@@ -1379,6 +1815,9 @@
   },
   {
     "question": "...Hey, there's no need for all this, right? Let's drop the drama and just go get something to eat. The thought has crossed your mind, hasn't it? Come on, where would you take me?",
+    "shadows": [
+      "Lamia"
+    ],
     "answers": [
       {
         "answer": "An expensive French restaurant.",
@@ -1405,6 +1844,15 @@
   },
   {
     "question": "Hey. Why aren't ya at school?",
+    "shadows": [
+      "Anubis",
+      "Belphegor",
+      "Bicorn",
+      "Chernobog",
+      "Hanuman",
+      "Ippon-Datara",
+      "Moloch"
+    ],
     "answers": [
       {
         "answer": "It's after school.",
@@ -1418,19 +1866,29 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I actually finished school.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Honestly, aren't I, like, a way better girl than those idols?",
+    "shadows": [
+      "Hua Po",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "You're more unique.",
@@ -1457,6 +1915,11 @@
   },
   {
     "question": "How about we live together? What kind of place do you want to live in?",
+    "shadows": [
+      "Lamia",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "I can't live with you.",
@@ -1483,6 +1946,12 @@
   },
   {
     "question": "How 'bout we have an interview? You're the winner, after all. I'll listen to whatever you gotta say.",
+    "shadows": [
+      "Black Ooze",
+      "Girimehkala",
+      "Mot",
+      "Rakshasa"
+    ],
     "answers": [
       {
         "answer": "I feel great.",
@@ -1496,7 +1965,11 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid",
+          "upbeat"
+        ]
       },
       {
         "answer": "Fighting is pointless.",
@@ -1509,6 +1982,13 @@
   },
   {
     "question": "How 'bout you, sonny? What kinda trip do you wanna take?",
+    "shadows": [
+      "Anubis",
+      "Bicorn",
+      "Chernobog",
+      "Forneus",
+      "Moloch"
+    ],
     "answers": [
       {
         "answer": "A luxury cruise.",
@@ -1522,33 +2002,55 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "A trip to hell.",
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "How 'bout you? You wanna get married someday?",
+    "shadows": [
+      "Black Ooze",
+      "Kaiwan",
+      "Kumbhanda",
+      "Orobas",
+      "Rakshasa",
+      "Sandman",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "I do.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I don't.",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "BAD💢",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "That's impossible.",
@@ -1561,6 +2063,10 @@
   },
   {
     "question": "How can you do such terrible things to a cute hee-ho like me!?",
+    "shadows": [
+      "Jack Frost",
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "I'm sorry.",
@@ -1574,7 +2080,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "...Cute?",
@@ -1587,6 +2096,9 @@
   },
   {
     "question": "How did I lose to you? I mean... I win when it comes to looks, ho.",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "You're right.",
@@ -1613,39 +2125,59 @@
   },
   {
     "question": "How did you find out about me, ho?",
+    "shadows": [
+      "Jack Frost"
+    ],
     "answers": [
       {
         "answer": "Some flyers.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "A speciatly site.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Word of mouth.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Humans always want either an autograph or a self-hee, ho. Which is it, ho?",
+    "shadows": [
+      "Jack Frost",
+      "Jack-o-Lantern",
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "I want an autograph.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I want a photo.",
@@ -1659,19 +2191,32 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Humans talk over drinks, right? How 'bout it? Hell, let me buy ya a round, sonny.",
+    "shadows": [
+      "Berith",
+      "Bicorn",
+      "Hanuman",
+      "Ippon-Datara",
+      "Oni"
+    ],
     "answers": [
       {
         "answer": "Quit messing around.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "BAD💢",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "You're really paying?",
@@ -1691,6 +2236,13 @@
   },
   {
     "question": "I also have loved ones who would miss me. You do catch my meaning, yes?",
+    "shadows": [
+      "Isis",
+      "Norn",
+      "Parvati",
+      "Queen Mab",
+      "Sarasvati"
+    ],
     "answers": [
       {
         "answer": "I do now.",
@@ -1717,6 +2269,10 @@
   },
   {
     "question": "I can't sadden my fans, ho. ...You catch my drift, don't you?",
+    "shadows": [
+      "Jack Frost",
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "I'm rooting for you.",
@@ -1743,6 +2299,15 @@
   },
   {
     "question": "I coulda been a star...",
+    "shadows": [
+      "Choronzon",
+      "Ganesha",
+      "Loa",
+      "Mot",
+      "Ose",
+      "Rakshasa",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "A star?",
@@ -1769,6 +2334,12 @@
   },
   {
     "question": "I don't hate you. No, I don't feel that way at all...",
+    "shadows": [
+      "Andras",
+      "Naga",
+      "Narcissus",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "Is that so?",
@@ -1789,12 +2360,21 @@
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "I fear neither death, nor you.",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Naga",
+      "Power"
+    ],
     "answers": [
       {
         "answer": "In your situation?",
@@ -1821,6 +2401,16 @@
   },
   {
     "question": "...I gotta ask. How do you work out?",
+    "shadows": [
+      "Anubis",
+      "Baphomet",
+      "Bicorn",
+      "Hanuman",
+      "Koropokguru",
+      "Moloch",
+      "Oni",
+      "Shiki-Ouji"
+    ],
     "answers": [
       {
         "answer": "I don't really train.",
@@ -1834,19 +2424,32 @@
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       },
       {
         "answer": "At a gym from hell.",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "I guess women are really more social these days, finding so many fun things to do outside the home.",
+    "shadows": [
+      "Alilat",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "That's so true.",
@@ -1873,6 +2476,17 @@
   },
   {
     "question": "I insist you surrender yourself to the authorities.",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Queen Mab",
+      "Sarasvati",
+      "Silky",
+      "Valkyrie",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "This is a misunderstanding.",
@@ -1899,32 +2513,56 @@
   },
   {
     "question": "I know when I'm gettin' all sweaty. I'm glistenin', ain't I?",
+    "shadows": [
+      "Kaiwan",
+      "Kumbhanda",
+      "Macabre",
+      "Mot",
+      "Orobas",
+      "Ose",
+      "Rakshasa"
+    ],
     "answers": [
       {
         "answer": "Like a disco ball.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Not at all.",
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Why does that matter?",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "I lost. Here I lay, at your feet, at your mercy. Just what do you want from me?",
+    "shadows": [
+      "Lamia",
+      "Lilith",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "Give me something.",
@@ -1945,45 +2583,68 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "I mean, how does it feel to wave your gun at an enemy who's completely lost the will to fight?",
+    "shadows": [
+      "Dionysus",
+      "Koppa Tengu",
+      "Narcissus"
+    ],
     "answers": [
       {
         "answer": "It's not bad.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "...I could get used to it.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "It pains my heart...",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "I need to recover, ho. Don't you feel that way too?",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "Yeah, sometimes.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "Battle is what soothes me.",
@@ -2003,32 +2664,54 @@
   },
   {
     "question": "I occasionally wish to pamper myself as a reward for working hard. How would you do that?",
+    "shadows": [
+      "Apsaras",
+      "Isis",
+      "Leanan Sidhe",
+      "Sarasvati",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "Relax at home.",
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "gloomy",
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "Go impulse shopping.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Don't be so selfish.",
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "I suppose it makes no difference if you kill me or if I die just a little bit later, dearie.",
+    "shadows": [
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "That's right",
@@ -2055,13 +2738,22 @@
   },
   {
     "question": "I suppose that's why I feel so confused, child. After all, why am I being treated like this?",
+    "shadows": [
+      "Dakini",
+      "Kali",
+      "Rangda"
+    ],
     "answers": [
       {
         "answer": "Because you resisted.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid",
+          "upbeat"
+        ]
       },
       {
         "answer": "It can't be helped.",
@@ -2081,6 +2773,13 @@
   },
   {
     "question": "I suppose this \"real world\" where you come from must be fairly boring.",
+    "shadows": [
+      "Norn",
+      "Parvati",
+      "Queen Mab",
+      "Titania",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "You're right.",
@@ -2101,12 +2800,19 @@
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "I think dying alone isn't so bad, dearie, but isn't living alone in the first place the real tragedy?",
+    "shadows": [
+      "Dakini",
+      "Kali"
+    ],
     "answers": [
       {
         "answer": "I don't think so.",
@@ -2133,6 +2839,11 @@
   },
   {
     "question": "I think the way you're treating me is \"overfamiliar.\" I think...",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "We are friends.",
@@ -2146,7 +2857,10 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "It's because you're cute.",
@@ -2159,6 +2873,13 @@
   },
   {
     "question": "I wanted to go on vacation, too, before all this happened...",
+    "shadows": [
+      "Ame-no-Uzume",
+      "Lamia",
+      "Lilith",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "That's too bad.",
@@ -2185,6 +2906,9 @@
   },
   {
     "question": "I was going to catch a great buy, live a life of celebrity... Where'd it all go wrong?",
+    "shadows": [
+      "Kushinada"
+    ],
     "answers": [
       {
         "answer": "You did nothing wrong.",
@@ -2211,13 +2935,23 @@
   },
   {
     "question": "I wish I could see what kind of parents raised you to run loose and wreak havoc like this.",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "I'll introduce you to them later.",
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I won't show you.",
@@ -2237,6 +2971,13 @@
   },
   {
     "question": "I wish they would leave us old people alone. After all, it's not like we have much time left.",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "I agree.",
@@ -2250,7 +2991,10 @@
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "There's an aging boom...",
@@ -2263,6 +3007,9 @@
   },
   {
     "question": "I wonder how things might have been between us if cicumstances were different somehow.",
+    "shadows": [
+      "Lamia"
+    ],
     "answers": [
       {
         "answer": "We wouldn't have been enemies.",
@@ -2289,6 +3036,9 @@
   },
   {
     "question": "I wonder how things might have been between us if circumstances had been different somehow?",
+    "shadows": [
+      "Kushinada"
+    ],
     "answers": [
       {
         "answer": "We would have dated.",
@@ -2315,6 +3065,10 @@
   },
   {
     "question": "I wonder if it's about time I quit this job.",
+    "shadows": [
+      "Kushinada",
+      "Lamia"
+    ],
     "answers": [
       {
         "answer": "Hang in there.",
@@ -2341,13 +3095,25 @@
   },
   {
     "question": "I wonder if us speaking together like this now means that we are somehow connected...",
+    "shadows": [
+      "Isis",
+      "Norn",
+      "Parvati",
+      "Queen Mab",
+      "Sarasvati",
+      "Scathach",
+      "Titania"
+    ],
     "answers": [
       {
         "answer": "It could be.",
         "gloomy": "GOOD / OK",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "No way.",
@@ -2367,6 +3133,14 @@
   },
   {
     "question": "I would have never accepted this task if I knew it would involve this sort of suffering.",
+    "shadows": [
+      "Andras",
+      "Barong",
+      "Koppa Tengu",
+      "Kurama Tengu",
+      "Naga",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "That's a pity...",
@@ -2387,12 +3161,23 @@
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "If so, then won't you overlook this? Let's make a deal...",
+    "shadows": [
+      "Andras",
+      "Kurama Tengu",
+      "Naga",
+      "Narcissus",
+      "Nebiros",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "All right.",
@@ -2419,13 +3204,24 @@
   },
   {
     "question": "If that's the plan, well, you better make sure I'm satisfied.",
+    "shadows": [
+      "Ame-no-Uzume",
+      "Kushinada",
+      "Lamia",
+      "Lilith",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "Don't toy with me.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "You're not making sense.",
@@ -2445,6 +3241,9 @@
   },
   {
     "question": "If that's true, then I don't think there's any real point in killing me...",
+    "shadows": [
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "Of course, there's a point.",
@@ -2458,7 +3257,10 @@
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Then who's the real enemy?",
@@ -2471,6 +3273,18 @@
   },
   {
     "question": "If yer gonna kill me, do me a solid and make it quick.",
+    "shadows": [
+      "Anubis",
+      "Baphomet",
+      "Berith",
+      "Bicorn",
+      "Hanuman",
+      "Koropokguru",
+      "Moloch",
+      "Shiisaa",
+      "Shiki-Ouji",
+      "Thor"
+    ],
     "answers": [
       {
         "answer": "Aren't you scared?",
@@ -2497,6 +3311,15 @@
   },
   {
     "question": "If you ask me, it's a lot more fun ta go chasin' after younger ladies, but...",
+    "shadows": [
+      "Atavaka",
+      "Belphegor",
+      "Bicorn",
+      "Chernobog",
+      "Fuu-ki",
+      "Koropokguru",
+      "Oni"
+    ],
     "answers": [
       {
         "answer": "This is true.",
@@ -2510,7 +3333,10 @@
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "You dirty old man.",
@@ -2523,6 +3349,12 @@
   },
   {
     "question": "If you capture me, what you going to do to me?",
+    "shadows": [
+      "Anzu",
+      "Nue",
+      "Orthrus",
+      "Shiisaa"
+    ],
     "answers": [
       {
         "answer": "Take pride in capturing you",
@@ -2549,6 +3381,12 @@
   },
   {
     "question": "If your girlfriend asked if you wanted to have dinner with \"everybody\", what you you say?",
+    "shadows": [
+      "Ame-no-Uzume",
+      "Lamia",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "Sure.",
@@ -2575,6 +3413,10 @@
   },
   {
     "question": "If your girlfriend asked if you were free to have dinner with her \"friends\", what would you say?",
+    "shadows": [
+      "Lamia",
+      "Nekomata"
+    ],
     "answers": [
       {
         "answer": "Sure.",
@@ -2601,6 +3443,11 @@
   },
   {
     "question": "If your parents could see you now, I'm sure it would break their hearts...",
+    "shadows": [
+      "Andras",
+      "Barong",
+      "Naga"
+    ],
     "answers": [
       {
         "answer": "You might be right...",
@@ -2627,6 +3474,12 @@
   },
   {
     "question": "I'll go out with you just for today if there are no strings attached.",
+    "shadows": [
+      "Angel",
+      "Hua Po",
+      "Mandrake",
+      "Pixie"
+    ],
     "answers": [
       {
         "answer": "If it pleases you.",
@@ -2653,6 +3506,11 @@
   },
   {
     "question": "I'm a super popular Shadow, you hee-know. My fans won't just sit around and take this, ho.",
+    "shadows": [
+      "Jack Frost",
+      "Jack-o-Lantern",
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "Please forgive me.",
@@ -2673,12 +3531,20 @@
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "I'm busy, ho. It's tough being so popular.",
+    "shadows": [
+      "Jack Frost",
+      "Jack-o-Lantern",
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "You do sound busy.",
@@ -2705,6 +3571,16 @@
   },
   {
     "question": "I'm inclined to turn you down, but if you still wish to speak, I will perhaps consider it.",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Norn",
+      "Queen Mab",
+      "Sarasvati",
+      "Scathach",
+      "Titania"
+    ],
     "answers": [
       {
         "answer": "You have nothing I want.",
@@ -2718,7 +3594,10 @@
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "Don't turn me down.",
@@ -2731,65 +3610,105 @@
   },
   {
     "question": "I'm just putting this out there, but you wouldn't treat me this way if I were younger, right? ...It's true, isn't it?",
+    "shadows": [
+      "Lamia"
+    ],
     "answers": [
       {
         "answer": "It's not true.",
         "gloomy": "BAD💢",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable",
+          "timid"
+        ]
       },
       {
         "answer": "Maybe.",
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "Cougars are all the rage now.",
         "gloomy": "OK💦",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "...I'm not going to go easy on you for doing something like this, you know...",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "I'm sorry.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "Prepare for the worst.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "timid"
+        ]
       },
       {
         "answer": "How much do you want?",
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy",
+          "irritable",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "I'm not the one you should want to shoot...",
+    "shadows": [
+      "Cu Chulainn",
+      "Dionysus",
+      "Kurama Tengu",
+      "Narcissus",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "You've got a point there...",
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Not necessarily.",
@@ -2803,12 +3722,21 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "I'm sure a miracle's gonna happen to me, right?",
+    "shadows": [
+      "Kaiwan",
+      "Kumbhanda",
+      "Loa",
+      "Sui-ki"
+    ],
     "answers": [
       {
         "answer": "Miracles don't exist.",
@@ -2829,38 +3757,62 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "I'm sure there're other people in the world who'd irritate you more. C'mon, tell me.",
+    "shadows": [
+      "Angel",
+      "Kikuri-Hime"
+    ],
     "answers": [
       {
         "answer": "Older people trying to look young.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "No one bothers me.",
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       },
       {
         "answer": "I hate everyone.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "I'm thinking that maybe I should act more grandmotherly. How can I go ahead and do that for you?",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "Make me a homemade meal.",
@@ -2887,13 +3839,19 @@
   },
   {
     "question": "I'm tired of being a kid. Didn't you feel that way when you were little, too?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "Sure did.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Not really.",
@@ -2907,12 +3865,21 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       }
     ]
   },
   {
     "question": "I'm well-connected, okay? I know some people that are pretty complicated.",
+    "shadows": [
+      "Barong",
+      "Naga",
+      "Narcissus",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "I want to meet them.",
@@ -2926,7 +3893,11 @@
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       },
       {
         "answer": "Liar.",
@@ -2939,6 +3910,9 @@
   },
   {
     "question": "In the end, killin' me's just a waste of yer time and energy. You get what I'm sayin', right?",
+    "shadows": [
+      "Atavaka"
+    ],
     "answers": [
       {
         "answer": "When you put it that way...",
@@ -2952,45 +3926,69 @@
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Enemies must be eliminated.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Is it because I'm not acting mature enough? Like, what the heck makes someone mature, anyway?",
+    "shadows": [
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "Being old enough to drink.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Paying your own rent.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Questioning maturity.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Is it 'cause I wasn't a \"good kid\"?",
+    "shadows": [
+      "Cait Sith",
+      "Obariyon",
+      "Onmoraki",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "Yes.",
@@ -3017,6 +4015,15 @@
   },
   {
     "question": "Is it just me, or does something stink?",
+    "shadows": [
+      "Decarabia",
+      "Ganesha",
+      "Girimehkala",
+      "Kaiwan",
+      "Kumbhanda",
+      "Ose",
+      "Sui-ki"
+    ],
     "answers": [
       {
         "answer": "It's just you.",
@@ -3043,6 +4050,9 @@
   },
   {
     "question": "Is it not a breeding ground for impudent humans? How do you view this world of yours?",
+    "shadows": [
+      "Melchizedek"
+    ],
     "answers": [
       {
         "answer": "Full of corrupt adults.",
@@ -3069,6 +4079,16 @@
   },
   {
     "question": "Is it not possible for this series of events involving you and me to be attributed to that?",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Norn",
+      "Parvati",
+      "Silky",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "Fair enough.",
@@ -3082,7 +4102,10 @@
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "GOOD / OK"
+        "upbeat": "GOOD / OK",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "What are you talking about?",
@@ -3095,6 +4118,11 @@
   },
   {
     "question": "Is it okay if I get mad right now?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "Do it.",
@@ -3121,13 +4149,21 @@
   },
   {
     "question": "Is it only for men? Where did you get it?",
+    "shadows": [
+      "Kikuri-Hime",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "Do you want it?",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "Internet shopping.",
@@ -3147,6 +4183,9 @@
   },
   {
     "question": "Is it scary to get a shot? Does it make you cry, mister?",
+    "shadows": [
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "I did.",
@@ -3160,7 +4199,10 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I like shots.",
@@ -3173,6 +4215,10 @@
   },
   {
     "question": "Is there a reason why I just can't beat you?",
+    "shadows": [
+      "Kushinada",
+      "Lamia"
+    ],
     "answers": [
       {
         "answer": "I'm younger, that's all.",
@@ -3186,7 +4232,10 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Figure it out yourself.",
@@ -3199,13 +4248,22 @@
   },
   {
     "question": "Is there really any benefit for me if I joined with you?",
+    "shadows": [
+      "Isis",
+      "Norn",
+      "Parvati",
+      "Queen Mab"
+    ],
     "answers": [
       {
         "answer": "I think there is.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I can't promise that.",
@@ -3225,6 +4283,12 @@
   },
   {
     "question": "Isn't that just like when a human woman gets married and moves in with her husband?",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "That's right.",
@@ -3251,6 +4315,9 @@
   },
   {
     "question": "Isn't that kinda... outdated thinking?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "Yea.",
@@ -3277,6 +4344,10 @@
   },
   {
     "question": "Isn't that kinda... outdated thinking?",
+    "shadows": [
+      "Kodama",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "Sorry.",
@@ -3303,6 +4374,11 @@
   },
   {
     "question": "It is to become aware of the gaze of our Father, who watches over you with loving grace.",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Power"
+    ],
     "answers": [
       {
         "answer": "I don't understand.",
@@ -3329,6 +4405,11 @@
   },
   {
     "question": "It look like you corner me... But how me know this not trick? How me know you really winning?",
+    "shadows": [
+      "Kin-ki",
+      "Slime",
+      "Yamata-no-Orochi"
+    ],
     "answers": [
       {
         "answer": "Because it's the truth.",
@@ -3355,20 +4436,30 @@
   },
   {
     "question": "It seems the Son of Man have denounced the word of our father. Tell me, what worth have you found?",
+    "shadows": [
+      "Archangel",
+      "Leanan Sidhe"
+    ],
     "answers": [
       {
         "answer": "I noticed.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I can survive alone.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Find it for me.",
@@ -3381,13 +4472,23 @@
   },
   {
     "question": "It'd prolly be a big downer if the birthday boy didn't show to his party, sooo...",
+    "shadows": [
+      "Choronzon",
+      "Ganesha",
+      "Legion",
+      "Mot",
+      "Ose"
+    ],
     "answers": [
       {
         "answer": "Happy birthday.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I had no idea.",
@@ -3401,12 +4502,25 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "It's clichéd, but we could talk about life... Ask each other things like what sort of girls we're into...",
+    "shadows": [
+      "Andras",
+      "Koppa Tengu",
+      "Kurama Tengu",
+      "Mithras",
+      "Mokoi",
+      "Naga",
+      "Narcissus",
+      "Nebiros"
+    ],
     "answers": [
       {
         "answer": "I like older women.",
@@ -3433,6 +4547,16 @@
   },
   {
     "question": "...It's fine. Do as you please.",
+    "shadows": [
+      "Baal",
+      "Dionysus",
+      "Koppa Tengu",
+      "Mithras",
+      "Mokoi",
+      "Naga",
+      "Nebiros",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "I need your help.",
@@ -3459,39 +4583,63 @@
   },
   {
     "question": "It's hard to tell under the mask, but... you're actually handsome, aren't you?",
+    "shadows": [
+      "Kikuri-Hime",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "How did you know?",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "No, not all.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable",
+          "timid"
+        ]
       },
       {
         "answer": "I look ok, I guess.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "It's no fun going home when only my annoying mom and dad are there.",
+    "shadows": [
+      "Hua Po",
+      "Kikuri-Hime",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "Parents are annoying.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid",
+          "upbeat"
+        ]
       },
       {
         "answer": "You should love your parents.",
@@ -3505,12 +4653,25 @@
         "gloomy": "OK💦",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "It's pretty rude, man.",
+    "shadows": [
+      "Girimehkala",
+      "Incubus",
+      "Kaiwan",
+      "Kumbhanda",
+      "Orthrus",
+      "Rakshasa",
+      "Sandman",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "No it isn't.",
@@ -3537,6 +4698,16 @@
   },
   {
     "question": "I've been projecting a \"don't speak to me\" aura towards you.",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Parvati",
+      "Queen Mab",
+      "Sarasvati",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "I noticed.",
@@ -3550,7 +4721,10 @@
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "OK💦",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "But we may never meet again.",
@@ -3563,6 +4737,10 @@
   },
   {
     "question": "I've heard that love can bloom anywhere, even on a battlefield. Don't you think that's possible?",
+    "shadows": [
+      "Lamia",
+      "Lilith"
+    ],
     "answers": [
       {
         "answer": "Can it?",
@@ -3576,7 +4754,10 @@
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "What are you saying?",
@@ -3589,20 +4770,36 @@
   },
   {
     "question": "Just thinkin' about hierarchy, you should be showin' me a little more respect, shouldn't you?",
+    "shadows": [
+      "Black Ooze",
+      "Decarabia",
+      "Ganesha",
+      "Girimehkala",
+      "Kumbhanda",
+      "Orobas",
+      "Rakshasa",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "You're right, Senpai.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I never thought about it.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I prefer mutual respect.",
@@ -3615,32 +4812,55 @@
   },
   {
     "question": "Know how they say, \"Be kind ta yer elders\"? Has no one ever taught ya that?",
+    "shadows": [
+      "Baphomet",
+      "Bicorn",
+      "Hanuman",
+      "Koropokguru",
+      "Oni",
+      "Thor"
+    ],
     "answers": [
       {
         "answer": "Someone did once.",
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I don't care.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I don't want to grow old.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "BAD💢",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "Let me hear you utter words of repentance.",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Melchizedek",
+      "Power"
+    ],
     "answers": [
       {
         "answer": "Sorry.",
@@ -3667,6 +4887,9 @@
   },
   {
     "question": "Life's nothing but pain anyways. Just do whatever you want.",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "You should have stayed home.",
@@ -3680,7 +4903,10 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "Don't get desperate.",
@@ -3693,39 +4919,62 @@
   },
   {
     "question": "Man, I'm about ta be a victim of that too. Hell, does this country even have a future?",
+    "shadows": [
+      "Fafnir",
+      "Kelpie",
+      "Koropokguru"
+    ],
     "answers": [
       {
         "answer": "It does.",
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "Don't expect it.",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "The elderly have bad manners.",
         "gloomy": "BAD💢",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Maybe I should try something new! I don't want to fall into mediocrity, ho...",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "You're fine as is.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "timid"
+        ]
       },
       {
         "answer": "Your act is a bit stale...",
@@ -3739,12 +4988,22 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "...Maybe I'll call the police. Maybe I'll tell 'em that you were worse than you actually were!",
+    "shadows": [
+      "Angel",
+      "Hua Po",
+      "Kikuri-Hime",
+      "Lilim",
+      "Mandrake"
+    ],
     "answers": [
       {
         "answer": "Call them. I dare you.",
@@ -3771,13 +5030,20 @@
   },
   {
     "question": "Maybe kids got spanked a long time ago, but people don't do that anymore, right?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "I didn't know that.",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "You need a good spanking.",
@@ -3791,12 +5057,27 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Me am really in soup, now. Do what you want. Me am ready if you want grill me, so...",
+    "shadows": [
+      "Anzu",
+      "Cerberus",
+      "Chimera",
+      "Hastur",
+      "Kelpie",
+      "Makami",
+      "Nue",
+      "Orthrus",
+      "Slime",
+      "Yamata-no-Orochi"
+    ],
     "answers": [
       {
         "answer": "I'll make you into soup.",
@@ -3823,6 +5104,12 @@
   },
   {
     "question": "Me guessing you have power that me not have. But what is it...?",
+    "shadows": [
+      "Garuda",
+      "Kin-ki",
+      "Slime",
+      "Unicorn"
+    ],
     "answers": [
       {
         "answer": "Academics.",
@@ -3836,7 +5123,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Girl power.",
@@ -3849,13 +5139,24 @@
   },
   {
     "question": "Me not curse you, but me curse your commander! Me curse the one who order you...!",
+    "shadows": [
+      "Anzu",
+      "Jatayu",
+      "Makami",
+      "Orthrus",
+      "Shiisaa",
+      "Thoth"
+    ],
     "answers": [
       {
         "answer": "This was my choice.",
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "BAD💢",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Fighting me is bad luck.",
@@ -3875,6 +5176,19 @@
   },
   {
     "question": "Me not understand in what way you superior to me...",
+    "shadows": [
+      "Anzu",
+      "Arahabaki",
+      "Inugami",
+      "Makami",
+      "Nue",
+      "Orthrus",
+      "Shiisaa",
+      "Slime",
+      "Thoth",
+      "Thunderbird",
+      "Unicorn"
+    ],
     "answers": [
       {
         "answer": "Youthfulness.",
@@ -3901,6 +5215,16 @@
   },
   {
     "question": "Me really want to eat something.",
+    "shadows": [
+      "Anzu",
+      "Byakhee",
+      "Chimera",
+      "Hastur",
+      "Jatayu",
+      "Nue",
+      "Slime",
+      "Yamata-no-Orochi"
+    ],
     "answers": [
       {
         "answer": "Do not mock me.",
@@ -3914,7 +5238,10 @@
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Want something delivered?",
@@ -3927,39 +5254,63 @@
   },
   {
     "question": "Me want to ask some recommendations, so me can at least imagine.",
+    "shadows": [
+      "Garuda",
+      "Jatayu",
+      "Orthrus",
+      "Thunderbird"
+    ],
     "answers": [
       {
         "answer": "Bread soaked in coffee.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I don't have any.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Hunger is the best ingredient.",
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Me want you to give me some nice \"words of compassion\"-as my rival- as me pass away...!",
+    "shadows": [
+      "Arahabaki",
+      "Byakhee",
+      "Cerberus",
+      "Jatayu"
+    ],
     "answers": [
       {
         "answer": "Die in peace.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Why show mercy to my enemy?",
@@ -3979,6 +5330,9 @@
   },
   {
     "question": "My chest is beating so fast. What is this feeling?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "Are you alright?",
@@ -3992,7 +5346,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "It's love.",
@@ -4005,6 +5362,12 @@
   },
   {
     "question": "My horoscope said I was going to have \"relationship difficulties\" today.",
+    "shadows": [
+      "Angel",
+      "Hua Po",
+      "Kikuri-Hime",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "Looks like it came true.",
@@ -4031,32 +5394,52 @@
   },
   {
     "question": "My only choice now... is to retire, ho.",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "That's too far.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "What are your plans?",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "You had a good run...",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "No matter the crime, humans treat it more lightly if the perpetrator is a minor, do they not? Ah, so I suppose you commit such extreme acts because you know you won't be punished harshly…",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Sarasvati",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "I'm sorry.",
@@ -4077,12 +5460,20 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy",
+          "timid"
+        ]
       }
     ]
   },
   {
     "question": "Now, people don't even know who lives next door to them. Shouldn't we know our neighbors better?",
+    "shadows": [
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "It's saddening.",
@@ -4109,6 +5500,12 @@
   },
   {
     "question": "Oh, they're so self-assured that they'll be so successful in the future. Are you like that, child?",
+    "shadows": [
+      "Alilat",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "That's right.",
@@ -4135,6 +5532,14 @@
   },
   {
     "question": "Ooh, what if this leaves a scar and it's permanent?",
+    "shadows": [
+      "Angel",
+      "Hua Po",
+      "Lilim",
+      "Mandrake",
+      "Pixie",
+      "Succubus"
+    ],
     "answers": [
       {
         "answer": "Sorry...",
@@ -4161,6 +5566,10 @@
   },
   {
     "question": "Out of respect for our Father, let us take a moment's respite...",
+    "shadows": [
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "If it's what you want.",
@@ -4174,7 +5583,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I'm a minor.",
@@ -4187,39 +5599,63 @@
   },
   {
     "question": "Seriously, cosplaying in a place like this? Are you just bored outta your mind?",
+    "shadows": [
+      "Ganesha",
+      "Girimehkala",
+      "Kaiwan",
+      "Mot",
+      "Sandman",
+      "Sui-ki"
+    ],
     "answers": [
       {
         "answer": "I am.",
         "gloomy": "OK💦",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I'm actually very busy.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "Shut up!",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "She said, \"I'll buy it for you on the way home,\" but she didn't but it for me! Isn't that not fair?",
+    "shadows": [
+      "Obariyon"
+    ],
     "answers": [
       {
         "answer": "It's unfair.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "It's your fault for being tricked.",
@@ -4239,6 +5675,10 @@
   },
   {
     "question": "She said, \"I'll buy it for you on the way home,\" but she didn't buy it for me! That's SO unfair, right?!",
+    "shadows": [
+      "Kodama",
+      "Obariyon"
+    ],
     "answers": [
       {
         "answer": "That's not fair.",
@@ -4265,13 +5705,19 @@
   },
   {
     "question": "...So, I'm sorry, but can I go and fix my bangs first?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "Quit joking around.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "You're fine as you are.",
@@ -4291,6 +5737,9 @@
   },
   {
     "question": "So... I'm sorry, but can I go and fix my bangs first?",
+    "shadows": [
+      "Lamia"
+    ],
     "answers": [
       {
         "answer": "Quit joking around.",
@@ -4317,6 +5766,14 @@
   },
   {
     "question": "So me am going to haunt you for the rest of your life. Me always right behind you...",
+    "shadows": [
+      "Anzu",
+      "Arahabaki",
+      "Byakhee",
+      "Cerberus",
+      "Slime",
+      "Thoth"
+    ],
     "answers": [
       {
         "answer": "That would be troublesome.",
@@ -4343,6 +5800,15 @@
   },
   {
     "question": "...So uh, instead of killin' me, you started chattin' with me... You tryin' to get somethin' from me?",
+    "shadows": [
+      "Choronzon",
+      "Girimehkala",
+      "Kaiwan",
+      "Kumbhanda",
+      "Legion",
+      "Pisaca",
+      "Sandman"
+    ],
     "answers": [
       {
         "answer": "Yup.",
@@ -4363,12 +5829,21 @@
         "gloomy": "OK💦",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "...So? What's going to happen to me now?",
+    "shadows": [
+      "Lamia",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "You'll be killed.",
@@ -4395,6 +5870,13 @@
   },
   {
     "question": "So? What's gonna happen to me?",
+    "shadows": [
+      "Girimehkala",
+      "Kaiwan",
+      "Lamia",
+      "Orobas",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "I'll make mincemeat of you.",
@@ -4408,7 +5890,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I'll be your dominatrix.",
@@ -4421,32 +5906,61 @@
   },
   {
     "question": "So who're you tryin' to impress with that mask?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "Nobody.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "irritable",
+          "timid"
+        ]
       },
       {
         "answer": "Shuddup...",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "BAD💢",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable",
+          "timid",
+          "upbeat"
+        ]
       },
       {
         "answer": "I'm actually still young...",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "So why me in this situation right now? Why me at your mercy?",
+    "shadows": [
+      "Byakhee",
+      "Chimera",
+      "Inugami",
+      "Kelpie",
+      "Makami",
+      "Orthrus",
+      "Shiisaa",
+      "Slime",
+      "Thoth",
+      "Unicorn"
+    ],
     "answers": [
       {
         "answer": "Times have changed.",
@@ -4467,12 +5981,19 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "So... You enjoy teasing older women like this?",
+    "shadows": [
+      "Lamia",
+      "Lilith"
+    ],
     "answers": [
       {
         "answer": "I had no intention.",
@@ -4486,7 +6007,10 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I'm serious.",
@@ -4499,6 +6023,11 @@
   },
   {
     "question": "Some old people refuse to make use of special seats reserved for the elderly. What do you think of that?",
+    "shadows": [
+      "Dakini",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "No problem with it.",
@@ -4525,6 +6054,18 @@
   },
   {
     "question": "Somethin' bad happen in yer life or somethin', sonny?",
+    "shadows": [
+      "Belphegor",
+      "Berith",
+      "Bicorn",
+      "Chernobog",
+      "Fafnir",
+      "Forneus",
+      "Fuu-ki",
+      "Koropokguru",
+      "Oni",
+      "Shiki-Ouji"
+    ],
     "answers": [
       {
         "answer": "It's not like that.",
@@ -4545,12 +6086,18 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "Something about people putting honey on cucumbers to feel like they're eating fancy cantaloupe?",
+    "shadows": [
+      "Rangda"
+    ],
     "answers": [
       {
         "answer": "I follow those tips.",
@@ -4564,7 +6111,10 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Never heard of that.",
@@ -4577,13 +6127,19 @@
   },
   {
     "question": "Sorry, but I want you to go hee-home now. I'm already feeling so tired and weary, ho...",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "Sorry.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "No.",
@@ -4603,6 +6159,9 @@
   },
   {
     "question": "Taking that into consideration, do you still want me?",
+    "shadows": [
+      "Titania"
+    ],
     "answers": [
       {
         "answer": "That's right.",
@@ -4616,19 +6175,32 @@
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "The feelings will come.",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Tell me, what does \"equal footing\" mean to you?",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Norn",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "Not talking down to people.",
@@ -4655,6 +6227,10 @@
   },
   {
     "question": "That is to say, we are brothers. There is no reason for us to fight.",
+    "shadows": [
+      "Archangel",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "Leave my parents out of this.",
@@ -4681,6 +6257,11 @@
   },
   {
     "question": "That power, it originates from our Father. Thus, is it not reasonable to repay him for the favor?",
+    "shadows": [
+      "Melchizedek",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "I never considered it.",
@@ -4694,7 +6275,10 @@
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I don't know.",
@@ -4707,32 +6291,55 @@
   },
   {
     "question": "That's wack, man. Maybe you should get your head checked out.",
+    "shadows": [
+      "Choronzon",
+      "Ganesha",
+      "Macabre",
+      "Pisaca",
+      "Sui-ki"
+    ],
     "answers": [
       {
         "answer": "I probably should.",
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Now way.",
         "gloomy": "BAD💢",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable",
+          "timid"
+        ]
       },
       {
         "answer": "I'm going feral!",
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "...The least I can do is extend this small mercy. Name a calamity you can bear.",
+    "shadows": [
+      "Archangel",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "Make it crowded where I shop.",
@@ -4759,6 +6366,13 @@
   },
   {
     "question": "The truth is... You're a good person, aren't you?",
+    "shadows": [
+      "Andras",
+      "Koppa Tengu",
+      "Mithras",
+      "Mokoi",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "I get that a lot.",
@@ -4772,7 +6386,10 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Are you mocking me?",
@@ -4785,6 +6402,12 @@
   },
   {
     "question": "The way you treat me, though, is giving me mixed messages. How to you really feel about me?",
+    "shadows": [
+      "Lamia",
+      "Lilith",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "You're beautiful.",
@@ -4811,6 +6434,19 @@
   },
   {
     "question": "There something you want say to me, right?",
+    "shadows": [
+      "Arahabaki",
+      "Cerberus",
+      "Hastur",
+      "Inugami",
+      "Kelpie",
+      "Makami",
+      "Makami",
+      "Nekomata",
+      "Nue",
+      "Orthrus",
+      "Yamata-no-Orochi"
+    ],
     "answers": [
       {
         "answer": "I want you.",
@@ -4837,6 +6473,17 @@
   },
   {
     "question": "They always give the guy a katsudon! You got anything like that for me!?",
+    "shadows": [
+      "Black Ooze",
+      "Choronzon",
+      "Ganesha",
+      "Kumbhanda",
+      "Legion",
+      "Rakshasa",
+      "Sandman",
+      "Sui-ki",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "Katsudon, coming right up.",
@@ -4857,12 +6504,19 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "They wear sleeveless shirts in the winter, right? What do you think about that, dearie?",
+    "shadows": [
+      "Kali",
+      "Rangda"
+    ],
     "answers": [
       {
         "answer": "It's what's in.",
@@ -4876,7 +6530,10 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I don't care.",
@@ -4889,6 +6546,11 @@
   },
   {
     "question": "Think carefully. I am not the one you should detest.",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "You're right.",
@@ -4915,6 +6577,11 @@
   },
   {
     "question": "Think carefully. I cannot be destroyed. Desist from this pointlessness.",
+    "shadows": [
+      "Archangel",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "What are you talking about?",
@@ -4941,6 +6608,11 @@
   },
   {
     "question": "This is all some kind of TV thing, hee-ho! Where's the camera?",
+    "shadows": [
+      "Jack Frost",
+      "Jack-o-Lantern",
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "Wow, you got me.",
@@ -4961,12 +6633,21 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "This is that \"domestic violins\" thing, right?",
+    "shadows": [
+      "Agathion",
+      "Cait Sith",
+      "Obariyon",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "That's \"domestic violence.\"",
@@ -4993,6 +6674,10 @@
   },
   {
     "question": "To tell you the hee-truth, this is all an act, ho. What do you think I'm really like, ho?",
+    "shadows": [
+      "Jack Frost",
+      "Jack-o-Lantern"
+    ],
     "answers": [
       {
         "answer": "I can't image it.",
@@ -5019,6 +6704,12 @@
   },
   {
     "question": "To view me as an enemy is to incur our Father's wrath. Man's future rests in your hands.",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "Leave the future to me.",
@@ -5045,6 +6736,13 @@
   },
   {
     "question": "Today I have what you humans call a girl's night out.",
+    "shadows": [
+      "Ame-no-Uzume",
+      "Kushinada",
+      "Lamia",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "Quit messing with me.",
@@ -5071,20 +6769,31 @@
   },
   {
     "question": "...Um, this has been buggin' me for a while, but... Is it me, or does something stink?",
+    "shadows": [
+      "Girimehkala",
+      "Kumbhanda"
+    ],
     "answers": [
       {
         "answer": "It's just you.",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       },
       {
         "answer": "It's coming from you.",
         "gloomy": "-",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I smell a lie.",
@@ -5097,32 +6806,54 @@
   },
   {
     "question": "...Um, why're you going' for me? Ain't there worse people out there? What kind of guys piss you off?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "Slow walkers.",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       },
       {
         "answer": "Loud talkers...",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable",
+          "timid",
+          "upbeat"
+        ]
       },
       {
         "answer": "Nobody.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       }
     ]
   },
   {
     "question": "...Very well. In the place of our Father, I shall listen to your complaints.",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Melchizedek",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "Why can't we end war?",
@@ -5149,6 +6880,13 @@
   },
   {
     "question": "Vow that you will use that power in the name of our Father.",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Melchizedek",
+      "Power",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "I'll think about it.",
@@ -5175,32 +6913,48 @@
   },
   {
     "question": "Well, I need to see myself home soon...",
+    "shadows": [
+      "Kushinada",
+      "Lilith"
+    ],
     "answers": [
       {
         "answer": "Go home then.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "What do you mean?",
         "gloomy": "-",
         "irritable": "-",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "Let's go home together.",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Well, I'm still here... That guy is really keeping me waiting.",
+    "shadows": [
+      "Angel"
+    ],
     "answers": [
       {
         "answer": "Life isn't like fairy tales.",
@@ -5227,13 +6981,21 @@
   },
   {
     "question": "We'll just say you win. So can we stop this?",
+    "shadows": [
+      "Angel",
+      "Kikuri-Hime",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "I feel bad.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I don't agree with this.",
@@ -5253,6 +7015,11 @@
   },
   {
     "question": "Well, quite frankly... No one wants you here. You do understand that, right?",
+    "shadows": [
+      "Dakini",
+      "Kali",
+      "Rangda"
+    ],
     "answers": [
       {
         "answer": "I know.",
@@ -5279,13 +7046,22 @@
   },
   {
     "question": "What are we gonna do, huh?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "Tag.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "OK/BAD?"
+        "upbeat": "OK/BAD?",
+        "unconfirmed": [
+          "gloomy",
+          "upbeat"
+        ]
       },
       {
         "answer": "I don't feel like playing.",
@@ -5305,6 +7081,11 @@
   },
   {
     "question": "What did I do to deserve this?",
+    "shadows": [
+      "Baal",
+      "Kurama Tengu",
+      "Nebiros"
+    ],
     "answers": [
       {
         "answer": "It's karma for your evil deeds.",
@@ -5318,7 +7099,10 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Nothing in particular.",
@@ -5331,6 +7115,9 @@
   },
   {
     "question": "What did you want, coming all the way to a place like this?",
+    "shadows": [
+      "Jatayu"
+    ],
     "answers": [
       {
         "answer": "A thrilling adventure.",
@@ -5357,20 +7144,33 @@
   },
   {
     "question": "What do ya usually eat?",
+    "shadows": [
+      "Bicorn",
+      "Eligor",
+      "Fuu-ki",
+      "Mara",
+      "Thor"
+    ],
     "answers": [
       {
         "answer": "Curry.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "All sorts of things.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "Protein.",
@@ -5383,6 +7183,9 @@
   },
   {
     "question": "What do you hope to accomplish by injuring me further...?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "More sleep.",
@@ -5396,26 +7199,40 @@
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "There's no end if I start.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "What do you think about humans showing pictures of their baby to others?",
+    "shadows": [
+      "Lamia",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "It's cute.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I'm not interested.",
@@ -5435,13 +7252,19 @@
   },
   {
     "question": "What do you think I should wear? I admit it, I wanna draw some attention to myself.",
+    "shadows": [
+      "Pixie"
+    ],
     "answers": [
       {
         "answer": "High School uniform.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "A Kimono.",
@@ -5455,12 +7278,23 @@
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "What has brought you to a place like this? What are you seeking?",
+    "shadows": [
+      "Koppa Tengu",
+      "Mithras",
+      "Naga",
+      "Nebiros",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "An adventure.",
@@ -5487,13 +7321,22 @@
   },
   {
     "question": "What if I was a human? Then, what you're doing... well, it'd be a criminal act!",
+    "shadows": [
+      "Dionysus",
+      "Koppa Tengu",
+      "Naga",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "That's true...",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "That can't be true.",
@@ -5513,6 +7356,14 @@
   },
   {
     "question": "What in the hell are ya tryin' ta tell me, anyway?",
+    "shadows": [
+      "Bicorn",
+      "Ippon-Datara",
+      "Koropokguru",
+      "Moloch",
+      "Oni",
+      "Shiki-Ouji"
+    ],
     "answers": [
       {
         "answer": "You're going to die.",
@@ -5526,7 +7377,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I don't really know...",
@@ -5539,6 +7393,12 @@
   },
   {
     "question": "What is irritating you so much?",
+    "shadows": [
+      "Isis",
+      "Queen Mab",
+      "Titania",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "Rotten adults.",
@@ -5559,12 +7419,23 @@
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy",
+          "timid"
+        ]
       }
     ]
   },
   {
     "question": "What kinda \"fate\" do ya think there is in this meetin' between me and you?",
+    "shadows": [
+      "Anubis",
+      "Bicorn",
+      "Eligor",
+      "Hanuman",
+      "Shiki-Ouji"
+    ],
     "answers": [
       {
         "answer": "Fate brought us together.",
@@ -5578,19 +7449,32 @@
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I want to end this fate.",
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "What kinda \"hospitality\" will you show me at the end of my life?",
+    "shadows": [
+      "Atavaka",
+      "Bicorn",
+      "Forneus",
+      "Hanuman"
+    ],
     "answers": [
       {
         "answer": "You won't suffer long.",
@@ -5604,19 +7488,34 @@
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       },
       {
         "answer": "I'll be at your side until the end.",
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "What kinda guys piss you off?",
+    "shadows": [
+      "Choronzon",
+      "Ganesha",
+      "Incubus",
+      "Loa",
+      "Macabre",
+      "Ose"
+    ],
     "answers": [
       {
         "answer": "Pissy guys.",
@@ -5643,6 +7542,13 @@
   },
   {
     "question": "What was that, anyway?",
+    "shadows": [
+      "Agathion",
+      "Cait Sith",
+      "Kodama",
+      "Onmoraki",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "A love letter.",
@@ -5669,6 +7575,12 @@
   },
   {
     "question": "What was... the cause of my defeat?",
+    "shadows": [
+      "Barong",
+      "Cu Chulainn",
+      "Dyonisus",
+      "Nebiros"
+    ],
     "answers": [
       {
         "answer": "Your lack of resolve.",
@@ -5689,12 +7601,24 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "What you thinking now?",
+    "shadows": [
+      "Cerberus",
+      "Inugami",
+      "Jatayu",
+      "Makami",
+      "Nue",
+      "Slime",
+      "Unicorn"
+    ],
     "answers": [
       {
         "answer": "How to negotiate..",
@@ -5721,13 +7645,23 @@
   },
   {
     "question": "What're you gonna tell your kids about this shit?",
+    "shadows": [
+      "Choronzon",
+      "Loa",
+      "Macabre",
+      "Mot",
+      "Ose"
+    ],
     "answers": [
       {
         "answer": "It was a hard-fought battle.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "It was an easy win.",
@@ -5747,6 +7681,11 @@
   },
   {
     "question": "What's it like to be all kissy face with somebody?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "It's incredible...",
@@ -5773,13 +7712,26 @@
   },
   {
     "question": "What's wrong with the way I look, huh?",
+    "shadows": [
+      "Anubis",
+      "Berith",
+      "Bicorn",
+      "Eligor",
+      "Moloch",
+      "Oni",
+      "Shiki-Ouji",
+      "Thor"
+    ],
     "answers": [
       {
         "answer": "You tempt people.",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "You're ugly.",
@@ -5799,6 +7751,12 @@
   },
   {
     "question": "When I was young, I could make anyone back off-if they were smart enough-with just my glare.",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "That's so neat.",
@@ -5825,6 +7783,13 @@
   },
   {
     "question": "When it came right down to it, you couldn't do anything to me!",
+    "shadows": [
+      "Angel",
+      "Hua Po",
+      "Mandrake",
+      "Pixie",
+      "Succubus"
+    ],
     "answers": [
       {
         "answer": "I could.",
@@ -5851,32 +7816,50 @@
   },
   {
     "question": "When you eat curry, mister, what do you like to add?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "Soy sauce.",
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "Worcestershire sauce.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I don't add anything.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "timid"
+        ]
       }
     ]
   },
   {
     "question": "When you were little, what did you wanna be when you grow up?",
+    "shadows": [
+      "Obariyon",
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "A pro athlete.",
@@ -5890,19 +7873,30 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "A winner in society.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       }
     ]
   },
   {
     "question": "Where do babies come from?",
+    "shadows": [
+      "Kodama",
+      "Obariyon",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "Storks deliver them.",
@@ -5923,26 +7917,38 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "Where should I go? I want something yummy, ho!",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "A place with no wait.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "A place with western toilets.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "You won't survive.",
@@ -5955,6 +7961,14 @@
   },
   {
     "question": "Who the blazes do you think you are?",
+    "shadows": [
+      "Andras",
+      "Barong",
+      "Koppa Tengu",
+      "Mithras",
+      "Naga",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "I feel bad about that.",
@@ -5968,7 +7982,10 @@
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I don't owe you an answer.",
@@ -5981,6 +7998,9 @@
   },
   {
     "question": "Why are you so interested in me, anyway?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "If it pleases you.",
@@ -6007,6 +8027,13 @@
   },
   {
     "question": "Why did you come to this dangerous place? Isn't it safer in the real world?",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "I've got business here.",
@@ -6033,20 +8060,29 @@
   },
   {
     "question": "Why do they like \"making out\"?",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "How should I know?",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I can't tell you.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Ask your parents.",
@@ -6059,13 +8095,23 @@
   },
   {
     "question": "Why have you decided to be more communicative with me?",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Sarasvati"
+    ],
     "answers": [
       {
         "answer": "Your looks.",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "You seemed useful.",
@@ -6079,12 +8125,27 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "Why you come all the way here?",
+    "shadows": [
+      "Byakhee",
+      "Cerberus",
+      "Inugami",
+      "Jatayu",
+      "Nue",
+      "Orthrus",
+      "Shiisaa",
+      "Thoth",
+      "Thunderbird",
+      "Unicorn"
+    ],
     "answers": [
       {
         "answer": "For a treasure hunt.",
@@ -6111,6 +8172,17 @@
   },
   {
     "question": "Why you fight and put yourself in harm's way?",
+    "shadows": [
+      "Anzu",
+      "Arahabaki",
+      "Cerberus",
+      "Garuda",
+      "Jatayu",
+      "Kin-ki",
+      "Slime",
+      "Thunderbird",
+      "Yamata-no-Orochi"
+    ],
     "answers": [
       {
         "answer": "I want to get stronger.",
@@ -6124,7 +8196,10 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "BAD💢",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "I don't actually know.",
@@ -6137,13 +8212,31 @@
   },
   {
     "question": "Why you keep trampling here? What you humans thinking?",
+    "shadows": [
+      "Anzu",
+      "Arahabaki",
+      "Byakhee",
+      "Hastur",
+      "Inugami",
+      "Jatayu",
+      "Kelpie",
+      "Makami",
+      "Mothman",
+      "Nue",
+      "Orthrus",
+      "Shiisaa",
+      "Thoth"
+    ],
     "answers": [
       {
         "answer": "I'm sorry.",
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "Should I take off my shoes?",
@@ -6163,6 +8256,15 @@
   },
   {
     "question": "Why you not care for me like that? Why you treat me like this, then?",
+    "shadows": [
+      "Anzu",
+      "Arahabaki",
+      "Chimera",
+      "Jatayu",
+      "Nue",
+      "Slime",
+      "Thunderbird"
+    ],
     "answers": [
       {
         "answer": "You look scary.",
@@ -6189,13 +8291,21 @@
   },
   {
     "question": "Why you wear mask to fight, anyway?",
+    "shadows": [
+      "Garuda",
+      "Nue",
+      "Yamata-no-Orochi"
+    ],
     "answers": [
       {
         "answer": "I care about my looks.",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "It keeps my foes' blood off.",
@@ -6215,6 +8325,16 @@
   },
   {
     "question": "Why're you so desperate?",
+    "shadows": [
+      "Black Ooze",
+      "Decarabia",
+      "Incubus",
+      "Orobas",
+      "Ose",
+      "Rakshasa",
+      "Sandman",
+      "Take-Minakata"
+    ],
     "answers": [
       {
         "answer": "I don't want to die.",
@@ -6228,7 +8348,10 @@
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I want girls to like me.",
@@ -6241,32 +8364,55 @@
   },
   {
     "question": "Won't you just leave me be?",
+    "shadows": [
+      "High Pixie",
+      "Isis",
+      "Norn",
+      "Scathach",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "Fine, I will.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy",
+          "timid"
+        ]
       },
       {
         "answer": "I can't just leave you.",
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid",
+          "upbeat"
+        ]
       },
       {
         "answer": "Is that reverse psychology?",
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "Would you be willing to spend time and money to see people you haven't contacted for years?",
+    "shadows": [
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "I suppose so.",
@@ -6293,6 +8439,13 @@
   },
   {
     "question": "Would you do to anyone else what you're doing to me now?",
+    "shadows": [
+      "Apsaras",
+      "Norn",
+      "Sarasvati",
+      "Titania",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "I sure would.",
@@ -6306,7 +8459,10 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "This is a special exception.",
@@ -6319,6 +8475,10 @@
   },
   {
     "question": "Wouldn't your girlfriend get jealous if she could see us?",
+    "shadows": [
+      "Ame-no-Uzume",
+      "Apsaras"
+    ],
     "answers": [
       {
         "answer": "No need to worry.",
@@ -6332,7 +8492,10 @@
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I don't have a girlfriend.",
@@ -6345,6 +8508,14 @@
   },
   {
     "question": "Y'know, if I'm gonna be killed, I'd rather be offed by a beautiful, classy lady.",
+    "shadows": [
+      "Fafnir",
+      "Forneus",
+      "Fuu-ki",
+      "Hanuman",
+      "Mara",
+      "Moloch"
+    ],
     "answers": [
       {
         "answer": "Sorry.",
@@ -6371,6 +8542,13 @@
   },
   {
     "question": "...Y'know what I'm gettin' at, right? Ya think ya could let me go see my girl?",
+    "shadows": [
+      "Atavaka",
+      "Bicorn",
+      "Hanuman",
+      "Ippon-Datara",
+      "Moloch"
+    ],
     "answers": [
       {
         "answer": "Nope.",
@@ -6384,19 +8562,32 @@
         "gloomy": "BAD💢",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy",
+          "irritable"
+        ]
       },
       {
         "answer": "What kind of girl is she?",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "You better enjoy and be drunk on victory while you can. It not last long.",
+    "shadows": [
+      "Cerberus",
+      "Hastur",
+      "Nue",
+      "Slime"
+    ],
     "answers": [
       {
         "answer": "I'll just keep winning.",
@@ -6410,7 +8601,10 @@
         "gloomy": "BAD💢",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I can't drink, I'm underage.",
@@ -6423,13 +8617,22 @@
   },
   {
     "question": "You carry a gun because you think it'll make you more popular with the girls?",
+    "shadows": [
+      "Angel",
+      "Mandrake",
+      "Pixie",
+      "Succubus"
+    ],
     "answers": [
       {
         "answer": "That's right.",
         "gloomy": "BAD💢",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "It won't?",
@@ -6449,13 +8652,21 @@
   },
   {
     "question": "You didn't stray from the path or get lost?",
+    "shadows": [
+      "Andras",
+      "Naga",
+      "Oberon"
+    ],
     "answers": [
       {
         "answer": "I downloaded an app.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "Well, I got a little lost.",
@@ -6475,6 +8686,12 @@
   },
   {
     "question": "You do realize it's useless to go waving that thing around aimlessly.",
+    "shadows": [
+      "Anzu",
+      "Cu Chulainn",
+      "Kurama Tengu",
+      "Mithras"
+    ],
     "answers": [
       {
         "answer": "I know.",
@@ -6501,6 +8718,14 @@
   },
   {
     "question": "You do understand that we are here because of people like you, right?",
+    "shadows": [
+      "Apsaras",
+      "Isis",
+      "Leanan Sidhe",
+      "Silky",
+      "Titania",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "I never thought of that.",
@@ -6514,19 +8739,33 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "BAD💢",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "What do you mean?",
         "gloomy": "-",
         "irritable": "OK💦",
         "timid": "OK💦",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "You given much thought, what if you go to place where you could die at any moment?",
+    "shadows": [
+      "Anzu",
+      "Arahabaki",
+      "Inugami",
+      "Jatayu",
+      "Slime",
+      "Thunderbird"
+    ],
     "answers": [
       {
         "answer": "I've thought about it.",
@@ -6540,7 +8779,10 @@
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "I'm not comfortable with this.",
@@ -6553,6 +8795,16 @@
   },
   {
     "question": "You go back to your mother's arms. You need take nap now.",
+    "shadows": [
+      "Arahabaki",
+      "Cerberus",
+      "Garuda",
+      "Jatayu",
+      "Mothman",
+      "Nue",
+      "Slime",
+      "Thunderbird"
+    ],
     "answers": [
       {
         "answer": "I'm not that young.",
@@ -6579,6 +8831,16 @@
   },
   {
     "question": "You had something you lost, and you not know how important it was until after it gone, right?",
+    "shadows": [
+      "Anzu",
+      "Inugami",
+      "Makami",
+      "Mothman",
+      "Nue",
+      "Orthrus",
+      "Thoth",
+      "Thunderbird"
+    ],
     "answers": [
       {
         "answer": "My pal who switched schools.",
@@ -6599,12 +8861,19 @@
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "You have appeared to test my adoration of our Father. Yes, you are... the Tempter",
+    "shadows": [
+      "Archangel",
+      "Throne"
+    ],
     "answers": [
       {
         "answer": "You got me.",
@@ -6631,13 +8900,25 @@
   },
   {
     "question": "You have wishes you not can let go of, even after you die?",
+    "shadows": [
+      "Inugami",
+      "Makami",
+      "Nue",
+      "Orthrus",
+      "Shiisaa",
+      "Thunderbird",
+      "Unicorn"
+    ],
     "answers": [
       {
         "answer": "Everyone's happiness.",
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "A grand funeral.",
@@ -6651,26 +8932,44 @@
         "gloomy": "GOOD🎶",
         "irritable": "GOOD🎶",
         "timid": "BAD💢",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "You, however are talking to me right here. Are you the exception to this rule?",
+    "shadows": [
+      "Apsaras",
+      "High Pixie",
+      "Isis",
+      "Leanan Sidhe",
+      "Sarasvati",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "I'm not special.",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "That's right.",
         "gloomy": "-",
         "irritable": "GOOD🎶",
         "timid": "BAD💢",
-        "upbeat": "OK💦"
+        "upbeat": "OK💦",
+        "unconfirmed": [
+          "timid",
+          "upbeat"
+        ]
       },
       {
         "answer": "I have ulterior motives.",
@@ -6683,6 +8982,17 @@
   },
   {
     "question": "You knocked me down, and now my goddamn watch is broken!",
+    "shadows": [
+      "Choronzon",
+      "Decarabia",
+      "Ganesha",
+      "Girimehkala",
+      "Kaiwan",
+      "Kumbhanda",
+      "Legion",
+      "Ose",
+      "Sandman"
+    ],
     "answers": [
       {
         "answer": "My apologies.",
@@ -6709,20 +9019,29 @@
   },
   {
     "question": "You know, a mascot's life isn't hee-easy. Are you sure you could handle all the adversity, ho?",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "I'm ready for it.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "timid"
+        ]
       },
       {
         "answer": "What kind of adversity?",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "You're a mascot?",
@@ -6735,6 +9054,13 @@
   },
   {
     "question": "You know, if I were to whip something up for you, what would you want?",
+    "shadows": [
+      "Ame-no-Uzume",
+      "Lamia",
+      "Lilith",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "Meat and potatoes.",
@@ -6761,6 +9087,14 @@
   },
   {
     "question": "You know, if you're willin' to let this go... I'll make it worth your while.",
+    "shadows": [
+      "Ame-no-Uzume",
+      "Kushinada",
+      "Lamia",
+      "Lilith",
+      "Nekomata",
+      "Yaksini"
+    ],
     "answers": [
       {
         "answer": "Worth my while?",
@@ -6781,12 +9115,21 @@
         "gloomy": "BAD💢",
         "irritable": "GOOD🎶",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "You must be one of those delinquents I hear about. Do you have poor grades in school?",
+    "shadows": [
+      "Dakini",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "I'm a straight-A student.",
@@ -6813,13 +9156,19 @@
   },
   {
     "question": "You new? Did you get hee-hired, ho?",
+    "shadows": [
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "Yeah! Nice you meetcha!",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I'm a transfer student.",
@@ -6833,12 +9182,23 @@
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "You not worry you get in trouble if those groups hear what you are doing to me?",
+    "shadows": [
+      "Anzu",
+      "Arahabaki",
+      "Cerberus",
+      "Chimera",
+      "Thoth",
+      "Thunderbird"
+    ],
     "answers": [
       {
         "answer": "That's true.",
@@ -6865,6 +9225,12 @@
   },
   {
     "question": "You were so sure of yourself, so it's embarrassing now to admit you're struggling here. Right?",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "That's right.",
@@ -6891,6 +9257,11 @@
   },
   {
     "question": "You, who reside in that world of the almighty, what is it that has beleaguered you so?",
+    "shadows": [
+      "Archangel",
+      "Dominion",
+      "Power"
+    ],
     "answers": [
       {
         "answer": "Omnipotent?",
@@ -6917,6 +9288,15 @@
   },
   {
     "question": "You will receive punishment for treating me this way, mark my words.",
+    "shadows": [
+      "Apsaras",
+      "Norn",
+      "Queen Mab",
+      "Sarasvati",
+      "Silky",
+      "Titania",
+      "Valkyrie"
+    ],
     "answers": [
       {
         "answer": "I'm sorry.",
@@ -6943,32 +9323,56 @@
   },
   {
     "question": "You'd have no idea I was about to use my ultimate move.",
+    "shadows": [
+      "Choronzon",
+      "Decarabia",
+      "Incubus",
+      "Kumbhanda",
+      "Sandman",
+      "Sui-ki"
+    ],
     "answers": [
       {
         "answer": "For real!?",
         "gloomy": "GOOD🎶",
         "irritable": "OK💦",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       },
       {
         "answer": "That's worrying...",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "...Try me.",
         "gloomy": "OK💦",
         "irritable": "GOOD🎶",
         "timid": "BAD💢",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "You'll have a bleak future if you spend too much time running around pretending to be a phantom thief.",
+    "shadows": [
+      "Alilat",
+      "Dakini",
+      "Kali",
+      "Rangda",
+      "Skadi"
+    ],
     "answers": [
       {
         "answer": "Thank you.",
@@ -6995,39 +9399,59 @@
   },
   {
     "question": "You'll probably break down in tears when you see my angry face. I'm a real monstrosity, ho!",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "That's scary...",
         "gloomy": "GOOD🎶",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy",
+          "upbeat"
+        ]
       },
       {
         "answer": "I would never cry.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "upbeat"
+        ]
       },
       {
         "answer": "I want to see your fury.",
         "gloomy": "-",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "You're a big bully! don't you think that's \"immature\"?",
+    "shadows": [
+      "Onmoraki"
+    ],
     "answers": [
       {
         "answer": "Now that you mention it...",
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy",
+          "timid"
+        ]
       },
       {
         "answer": "No, I don't think so.",
@@ -7041,19 +9465,31 @@
         "gloomy": "GOOD🎶",
         "irritable": "BAD💢",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "irritable",
+          "upbeat"
+        ]
       }
     ]
   },
   {
     "question": "You're hitting on me, right? Don't you think you're totally doing it wrong?",
+    "shadows": [
+      "Angel",
+      "Kikuri-Hime",
+      "Lilim"
+    ],
     "answers": [
       {
         "answer": "Nothing wrong about it.",
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "What's the right way, then?",
@@ -7073,6 +9509,12 @@
   },
   {
     "question": "You're lucky it was just me. You can't do anything like this in the real world, right?",
+    "shadows": [
+      "Hua Po",
+      "Kikuri-Hime",
+      "Lilim",
+      "Pixie"
+    ],
     "answers": [
       {
         "answer": "That's right.",
@@ -7099,6 +9541,9 @@
   },
   {
     "question": "You're showing off your strength to me, aren't you? I total-hee read your mind, ho.",
+    "shadows": [
+      "None"
+    ],
     "answers": [
       {
         "answer": "You're misunderstanding.",
@@ -7119,19 +9564,32 @@
         "gloomy": "OK💦",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "-"
+        "upbeat": "-",
+        "unconfirmed": [
+          "gloomy"
+        ]
       }
     ]
   },
   {
     "question": "You're s'posed to go easy on kids! Are you stupid? Do you go to school and get stupid grades?",
+    "shadows": [
+      "Agathion",
+      "Cait Sith",
+      "Obariyon",
+      "Onmoraki",
+      "Sudama"
+    ],
     "answers": [
       {
         "answer": "I'm smart.",
         "gloomy": "BAD💢",
         "irritable": "GOOD🎶",
         "timid": "GOOD🎶",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "gloomy"
+        ]
       },
       {
         "answer": "I'm good at PE.",
@@ -7151,6 +9609,16 @@
   },
   {
     "question": "You're violatin' the weapons code or whatever, man.",
+    "shadows": [
+      "Black Ooze",
+      "Girimehkala",
+      "Kaiwan",
+      "Kumbhanda",
+      "Legion",
+      "Orobas",
+      "Rakshasa",
+      "Sandman"
+    ],
     "answers": [
       {
         "answer": "I didn't know.",
@@ -7171,12 +9639,19 @@
         "gloomy": "OK💦",
         "irritable": "BAD💢",
         "timid": "OK💦",
-        "upbeat": "GOOD🎶"
+        "upbeat": "GOOD🎶",
+        "unconfirmed": [
+          "irritable"
+        ]
       }
     ]
   },
   {
     "question": "...You've come from some other company to scout me-hee out. There's no mistaking it, ho!",
+    "shadows": [
+      "Jack Frost",
+      "King Frost"
+    ],
     "answers": [
       {
         "answer": "You got me.",
@@ -7197,7 +9672,11 @@
         "gloomy": "BAD💢",
         "irritable": "-",
         "timid": "-",
-        "upbeat": "BAD💢"
+        "upbeat": "BAD💢",
+        "unconfirmed": [
+          "gloomy",
+          "upbeat"
+        ]
       }
     ]
   }

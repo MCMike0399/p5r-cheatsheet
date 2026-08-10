@@ -8,6 +8,11 @@
           "It's for brainpower. +0",
           "It's for my exams. +0",
           "It's for studying. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -15,6 +20,10 @@
         "values": [
           "I need that medicine. +0",
           "I'll tell people. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -22,6 +31,10 @@
         "values": [
           "I'm not leaving. +0",
           "Can I work for it? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -29,6 +42,10 @@
         "values": [
           "What would I be doing? +0",
           "How much does it pay? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -36,6 +53,10 @@
         "values": [
           "Don't mind if I do. +0",
           "Bottoms up. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -43,6 +64,10 @@
         "values": [
           "I'm not outta my mind. +0",
           "It's for my exams. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -50,6 +75,10 @@
         "values": [
           "Of course. +0",
           "Same goes for you. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -58,6 +87,11 @@
           "Fine by me. +2",
           "Please go easy on me.+3",
           "So many pretty lights… +2"
+        ],
+        "wo": [
+          1,
+          3,
+          1
         ]
       }
     ]
@@ -71,6 +105,11 @@
           "I have a bad heart.+2",
           "We're on a date. +0",
           "I know my rights. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -79,6 +118,11 @@
           "I agree.+2",
           "Harassment? +0",
           "The Plague? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       },
       {
@@ -87,6 +131,11 @@
           "I'm totally fine.+2",
           "I feel lightheaded +0",
           "I think I have superpowers+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -99,6 +148,10 @@
         "values": [
           "What was that about? +0",
           "Was that an emergency? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -106,6 +159,10 @@
         "values": [
           "A medical error? +0",
           "What do you mean? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -114,6 +171,11 @@
           "I don't mind.+2",
           "Is it true? +0",
           "I need the medicine.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       },
       {
@@ -122,6 +184,11 @@
           "Of course not.+2",
           "I don't think I did... +0",
           "Have you? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -134,6 +201,10 @@
         "values": [
           "You'll be OK. +0",
           "Dr. Takemi will help.+2"
+        ],
+        "wo": [
+          0,
+          1
         ]
       },
       {
@@ -142,6 +213,11 @@
           "You seem happy.+3",
           "You're so kind. +2",
           "Why free? +2"
+        ],
+        "wo": [
+          2,
+          1,
+          1
         ]
       },
       {
@@ -150,6 +226,11 @@
           "I'll reflect on my mistakes+2",
           "But she ended up okay. +0",
           "Punish me more. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -162,6 +243,10 @@
         "values": [
           "They trust you. +0",
           "Was it really your fault? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -169,6 +254,10 @@
         "values": [
           "I had no idea. +0",
           "It's not too late. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -177,6 +266,11 @@
           "That's good.+3",
           "When will it be done? +2",
           "… \"Probably\"? +0"
+        ],
+        "wo": [
+          2,
+          1,
+          0
         ]
       },
       {
@@ -185,6 +279,11 @@
           "About Miwa-chan?+2",
           "About Oyamada? +0",
           "About Crawford-Ende's? +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -198,6 +297,11 @@
           "Well, someone's popular. +0",
           "You seem annoyed. +0",
           "Did something happen? +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -205,6 +309,10 @@
         "values": [
           "Having fun? +0",
           "You ARE a genius. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -213,6 +321,11 @@
           "You're a masochist. +0",
           "It suits you.+3",
           "You're not honest. +2"
+        ],
+        "wo": [
+          0,
+          2,
+          1
         ]
       },
       {
@@ -221,6 +334,11 @@
           "You can count on me.+2",
           "I think I'm at my limit... +0",
           "Anything for you.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -234,6 +352,11 @@
           "This is harassment. +2",
           "She's a great doctor. +2",
           "Please be quiet. +2"
+        ],
+        "wo": [
+          1,
+          1,
+          1
         ]
       },
       {
@@ -242,6 +365,11 @@
           "Don't lose hope. +0",
           "Let's ask for details. +0",
           "…… +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
         ]
       },
       {
@@ -250,6 +378,11 @@
           "Just rest for today.+2",
           "Anything I can do?+2",
           "Let's retaliate. +0"
+        ],
+        "wo": [
+          1,
+          1,
+          0
         ]
       },
       {
@@ -258,6 +391,11 @@
           "It was inevitable. +0",
           "We all do sometimes.+3",
           "I'm glad you did. +2"
+        ],
+        "wo": [
+          0,
+          2,
+          null
         ]
       }
     ]
@@ -270,6 +408,10 @@
         "values": [
           "What about Miwa-chan? +0",
           "You OK with this? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -278,6 +420,11 @@
           "Don't give up. +0",
           "Anything you can do? +0",
           "I'm your ally.+2"
+        ],
+        "wo": [
+          0,
+          0,
+          null
         ]
       },
       {
@@ -285,6 +432,10 @@
         "values": [
           "You gonna run away? +0",
           "And your patients? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -292,6 +443,10 @@
         "values": [
           "What's his full name? +0",
           "Tell me about him. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -299,6 +454,10 @@
         "values": [
           "I won't do anything. +0",
           "It's for my research. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       }
     ]
@@ -311,6 +470,10 @@
         "values": [
           "Miwa-chan is alive. +0",
           "Oyamada lied to you. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -319,6 +482,11 @@
           "You should hurry. +2",
           "Let's get to work, doctor.+3",
           "It's not over yet.+3"
+        ],
+        "wo": [
+          1,
+          3,
+          2
         ]
       },
       {
@@ -327,6 +495,11 @@
           "It's for Miwa-chan+3",
           "It's for my exams. +2",
           "It's for you.+3"
+        ],
+        "wo": [
+          null,
+          1,
+          2
         ]
       },
       {
@@ -335,6 +508,11 @@
           "I'll be cheering you on.+2",
           "Don't burn yourself out. +0",
           "Anything else I can do.+2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]
@@ -348,6 +526,11 @@
           "Don't worry about it. +2",
           "It was for my exams. +2",
           "It was rough.+3"
+        ],
+        "wo": [
+          1,
+          1,
+          2
         ]
       },
       {
@@ -355,13 +538,21 @@
         "values": [
           "That's troubling. +0",
           "And your patients? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
         "response": "Response 3",
         "values": [
           "I wanted to see you. +0",
-          "It was for my exams. +0"
+          "It was for my exams. +2"
+        ],
+        "wo": [
+          null,
+          1
         ]
       },
       {
@@ -384,6 +575,11 @@
           "It's true love. +0",
           "So did you.+2",
           "I've always loved you. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -396,6 +592,10 @@
         "values": [
           "Uh, what? +0",
           "Is that a joke? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -404,6 +604,11 @@
           "It's a coincidence. +0",
           "I wonder…+2",
           "So what if it's true? +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]
@@ -416,6 +621,10 @@
         "values": [
           "Uh, what? +0",
           "Is that a joke? +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
@@ -424,6 +633,11 @@
           "It's a coincidence. +0",
           "I wonder…+2",
           "So what if it's true? +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       },
       {
@@ -431,6 +645,10 @@
         "values": [
           "What kind? +2",
           "Yes, please.+3"
+        ],
+        "wo": [
+          1,
+          2
         ]
       }
     ]

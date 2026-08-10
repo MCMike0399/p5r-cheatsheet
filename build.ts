@@ -2,7 +2,7 @@
 import { build, type BuildConfig } from "bun";
 import plugin from "bun-plugin-tailwind";
 import { existsSync } from "fs";
-import { rm } from "fs/promises";
+import { mkdir, rm } from "fs/promises";
 import path from "path";
 
 // Print help text if requested
@@ -153,6 +153,65 @@ const result = await build({
   },
   ...cliConfig, // Merge in any CLI-provided options
 });
+
+// ─── PWA assets ───────────────────────────────────────────────────────────────
+// Bun content-hashes every asset it bundles, which is exactly wrong for a
+// manifest, service worker and icon set — those need stable, predictable URLs.
+// So they live in public/ and are copied verbatim, then wired into the emitted
+// HTML here. Doing it post-build (rather than in src/index.html) keeps them out
+// of the bundler's resolution graph, where the paths would not resolve.
+const publicDir = path.join(process.cwd(), "public");
+const buildId = Date.now().toString(36);
+
+if (existsSync(publicDir)) {
+  const staticFiles = [...new Bun.Glob("**/*").scanSync(publicDir)];
+  for (const rel of staticFiles) {
+    const from = path.join(publicDir, rel);
+    const to = path.join(outdir, rel);
+    await mkdir(path.dirname(to), { recursive: true });
+    if (rel === "sw.js") {
+      // Stamp the build id so each deploy gets a fresh cache bucket.
+      const source = await Bun.file(from).text();
+      await Bun.write(to, source.replaceAll("__BUILD_ID__", buildId));
+    } else {
+      await Bun.write(to, Bun.file(from));
+    }
+  }
+  console.log(`📦 Copied ${staticFiles.length} static file(s) from public/`);
+}
+
+// All paths stay relative — the app is served from a GitHub Pages subpath.
+const PWA_HEAD = `    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="P5R" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <link
+      rel="apple-touch-startup-image"
+      media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3)"
+      href="./icons/splash-1320x2868.png"
+    />
+  </head>`;
+
+const PWA_BODY = `    <script>
+      if ("serviceWorker" in navigator) {
+        addEventListener("load", function () {
+          navigator.serviceWorker.register("./sw.js").catch(function () {});
+        });
+      }
+    </script>
+  </body>`;
+
+const htmlOut = path.join(outdir, "index.html");
+if (existsSync(htmlOut)) {
+  const html = await Bun.file(htmlOut).text();
+  if (!html.includes("manifest.webmanifest")) {
+    await Bun.write(htmlOut, html.replace("</head>", PWA_HEAD).replace("</body>", PWA_BODY));
+    console.log("📱 Injected PWA manifest, iOS meta tags and service worker registration");
+  }
+}
 
 // Print the results
 const end = performance.now();
