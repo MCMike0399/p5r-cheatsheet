@@ -49,9 +49,12 @@ export const ConfidantView = ({ confidant, onBack, highlightQuery }: ConfidantVi
                   arcanaMatch ? "bg-p5-red" : "bg-p5-panel border border-p5-muted/30"
                }`}
             >
+               {/* left-0.5 is required, not decorative: a bare `absolute` would resolve
+                   left:auto to the knob's static position, which a button's UA
+                   text-align:center puts at the middle of the track. */}
                <span
-                  className={`absolute top-0.5 w-6 h-6 rounded-full bg-p5-white transition-transform duration-150 ${
-                     arcanaMatch ? "translate-x-7" : "translate-x-0.5"
+                  className={`absolute top-0.5 left-0.5 w-6 h-6 rounded-full bg-p5-white transition-transform duration-150 ${
+                     arcanaMatch ? "translate-x-7" : "translate-x-0"
                   }`}
                />
             </button>
