@@ -1,6 +1,6 @@
 {
-   "name": "bun-react-template",
-   "version": "0.1.0",
+   "name": "p5r-cheatsheet",
+   "version": "1.1.0",
    "private": true,
    "type": "module",
    "main": "src/index.tsx",
@@ -9,9 +9,13 @@
       "dev": "bun --hot src/index.tsx",
       "start": "NODE_ENV=production bun src/index.tsx",
       "build": "bun run build.ts",
+      "bump": "bun run scripts/bump-version.ts patch",
+      "bump:minor": "bun run scripts/bump-version.ts minor",
+      "bump:major": "bun run scripts/bump-version.ts major",
       "predeploy": "bun run build",
       "deploy": "gh-pages -d dist",
-      "publish": "bun run predeploy && bun run deploy"
+      "publish": "bun run bump && bun run predeploy && bun run deploy",
+      "publish:same": "bun run predeploy && bun run deploy"
    },
    "dependencies": {
       "bun-plugin-tailwind": "^0.0.14",

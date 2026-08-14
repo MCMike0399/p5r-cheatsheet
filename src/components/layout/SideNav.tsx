@@ -1,4 +1,5 @@
 import { TABS } from "./tabs";
+import { APP_VERSION } from "../../version";
 
 interface SideNavProps {
    activeTab: string;
@@ -64,6 +65,7 @@ export const SideNav = ({ activeTab, setActiveTab, clearSearch }: SideNavProps) 
             <p>
                <kbd className="font-mono px-1 py-0.5 rounded border border-p5-muted/25">Esc</kbd> clear / back
             </p>
+            <p className="pt-1 text-p5-muted/60 tabular-nums">v{APP_VERSION}</p>
          </div>
       </nav>
    );

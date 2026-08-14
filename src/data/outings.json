@@ -1,0 +1,4696 @@
+[
+  {
+    "id": "lovers-study-0509",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shibuya Diner",
+    "date": "5/9",
+    "invitedOn": "5/9",
+    "time": "Evening",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "I think so.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "lovers-study-0711",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shibuya Diner",
+    "date": "7/11",
+    "invitedOn": "7/11",
+    "time": "Evening",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let's think together.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "lovers-study-1015",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shibuya Diner",
+    "date": "10/15",
+    "invitedOn": "10/15",
+    "time": "Evening",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "I knew.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "lovers-movie-0717",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "movie",
+    "title": "Movie night",
+    "location": "Shibuya Theater",
+    "date": "7/17",
+    "invitedOn": "7/17",
+    "time": "Evening",
+    "requires": [
+      "Kaneshiro’s Palace cleared",
+      "Not a platonic Rank 9–10 relationship"
+    ],
+    "rewards": [
+      "+Charm"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 2,
+            "text": "Understandable.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "lovers-meiji-0806",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "invitation",
+    "title": "Meiji Shrine",
+    "location": "Meiji Shrine",
+    "date": "8/6",
+    "invitedOn": "8/5",
+    "time": "Afternoon",
+    "requires": [
+      "Futaba’s Palace cleared (calling card sent on or before 8/4)",
+      "Death Confidant unlocked",
+      "Not a platonic Rank 9–10 relationship with Ann or Takemi"
+    ],
+    "rewards": [
+      "Unlocks Meiji Shrine"
+    ],
+    "note": "The first two prompts have no impact.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "You’re amazing, doc.",
+            "w": 2,
+            "wo": null,
+            "also": {
+              "Tae Takemi": 2
+            }
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Tae Takemi",
+      "Morgana"
+    ]
+  },
+  {
+    "id": "lovers-inokashira",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "outing",
+    "title": "Inokashira Park",
+    "location": "Inokashira Park",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Let’s just enjoy the air.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "legacy"
+    ]
+  },
+  {
+    "id": "lovers-shibuya-buffet",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "outing",
+    "title": "Wilton Buffet",
+    "location": "Shibuya",
+    "gift": "Choco Fountain",
+    "prompts": [
+      {
+        "prompt": "\"Oh! How about this? Operation: Eat a Bit of Everything!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Sounds like a good plan.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "I think we'll fail.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 3,
+            "text": "Just a bit?",
+            "w": null,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "lovers-harajuku",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "outing",
+    "title": "Harajuku",
+    "location": "Harajuku",
+    "gift": "Idol Poster",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Yeah.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "lovers-ikebukuro",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "outing",
+    "title": "Planetarium",
+    "location": "Ikebukuro",
+    "prompts": [
+      {
+        "prompt": "\"Oh, a shooting star! Did you see that, Joker?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I missed it.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Where was it?",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "Did you make a wish?",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki"
+    ]
+  },
+  {
+    "id": "lovers-ueno",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "outing",
+    "title": "Ueno",
+    "location": "Ueno",
+    "requires": [
+      "Rank 9+"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "A lot has changed.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "lovers-hawaii",
+    "confidant": "Ann Takamaki",
+    "arcana": "Lovers",
+    "kind": "trip",
+    "title": "Hawaii trip",
+    "location": "Hawaii",
+    "date": "9/10",
+    "requires": [
+      "Romance"
+    ],
+    "note": "Several romance lines all award the same points.",
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ],
+    "prompts": []
+  },
+  {
+    "id": "chariot-study-0510",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shibuya Diner",
+    "date": "5/10",
+    "invitedOn": "5/10",
+    "time": "Evening",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Try starting over.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "chariot-harajuku-0529",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "invitation",
+    "title": "Harajuku",
+    "location": "Harajuku",
+    "date": "5/29",
+    "invitedOn": "5/28",
+    "time": "Afternoon",
+    "requires": [
+      "Madarame’s Palace cleared",
+      "Not a platonic Rank 9–10 relationship with Ann"
+    ],
+    "rewards": [
+      "Unlocks Harajuku"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Kinda want to try it.",
+            "w": 3,
+            "wo": null,
+            "also": {
+              "Ann Takamaki": 3
+            }
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Yuuki Mishima",
+      "Ann Takamaki"
+    ]
+  },
+  {
+    "id": "chariot-movie-0529",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "movie",
+    "title": "Movie night",
+    "location": "Shibuya Theater",
+    "date": "5/29",
+    "invitedOn": "5/29",
+    "time": "Evening",
+    "rewards": [
+      "+Kindness"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "They do.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "chariot-ichigaya-0703",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "invitation",
+    "title": "Ichigaya Fishing Pond",
+    "location": "Ichigaya",
+    "date": "7/3",
+    "invitedOn": "7/2",
+    "time": "Afternoon",
+    "requires": [
+      "Kaneshiro’s Palace cleared",
+      "Temperance Confidant unlocked",
+      "Not a platonic Rank 9–10 relationship with Kawakami"
+    ],
+    "rewards": [
+      "Unlocks Ichigaya Fishing Pond"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"...Hey, doesn't meetin' in a place like this look like we're talkin' some shady business...? I like it.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "This is shady.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Think so?",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"...How am I supposed to do that?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let go of all worldly desires.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Accept the grim reality of society.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"She keeps gettin' fish even as she nags... I'm impressed!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Call her \"Master\" Kawakami.",
+            "w": 3,
+            "wo": 3,
+            "also": {
+              "Sadayo Kawakami": 3
+            }
+          },
+          {
+            "index": 2,
+            "text": "She's the true master fisher.",
+            "w": 3,
+            "wo": 3,
+            "also": {
+              "Sadayo Kawakami": 3
+            }
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Sadayo Kawakami"
+    ]
+  },
+  {
+    "id": "chariot-study-0712",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shibuya Diner",
+    "date": "7/12",
+    "invitedOn": "7/12",
+    "time": "Evening",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "note": "The social-events tables list Choice 2 “I’ll manage.” for this session.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Better than usual.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "chariot-leblanc-0728",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "leblanc",
+    "title": "Leblanc — manga",
+    "location": "Café Leblanc",
+    "date": "7/28",
+    "invitedOn": "7/27",
+    "rewards": [
+      "+Guts"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"So, hey. Who do you usually root for? The main hero or the rival?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "The main hero, of course.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "The rival, actually.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "The hero's allies.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "chariot-leblanc-0803",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "leblanc",
+    "title": "Leblanc — DVD",
+    "location": "Café Leblanc",
+    "date": "8/3",
+    "invitedOn": "8/2",
+    "rewards": [
+      "+Charm"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"How about you? Whaddya like more, soccer or baseball?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Soccer.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "Baseball.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "I don't like either...",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "chariot-leblanc-0813",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "leblanc",
+    "title": "Leblanc — retro game",
+    "location": "Café Leblanc",
+    "date": "8/13",
+    "invitedOn": "8/12",
+    "rewards": [
+      "+Guts"
+    ],
+    "prompts": [
+      {
+        "prompt": "Win or lose, the outcome is the same.",
+        "choices": [
+          {
+            "index": null,
+            "text": "Win or lose",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "chariot-study-1016",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shibuya Diner",
+    "date": "10/16",
+    "invitedOn": "10/16",
+    "time": "Evening",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "note": "The social-events tables list Choice 2 “Doing okay?” for this session.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "I believe you.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "chariot-ogikubo",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "outing",
+    "title": "Ogikubo ramen",
+    "location": "Ogikubo",
+    "requires": [
+      "Unlocked at Chariot Rank 4"
+    ],
+    "gift": "Ramen Bowl",
+    "prompts": [
+      {
+        "prompt": "\"Ain't you totally fallin' for this soy sauce flavor too!?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I'm in love.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "I prefer richer soups.",
+            "w": 2,
+            "wo": 1
+          },
+          {
+            "index": 3,
+            "text": "It was lacking in umami.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "chariot-nakano",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "outing",
+    "title": "Nakano Broadway",
+    "location": "Nakano",
+    "gift": "Featherman Dolls",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 2,
+            "text": "Let’s go to the game center.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      },
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let’s check it out.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "chariot-hawaii",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "trip",
+    "title": "Hawaii trip",
+    "location": "Hawaii",
+    "date": "9/10",
+    "note": "No answer here awards points — it is pure flavour.",
+    "prompts": [
+      {
+        "speaker": "Mishima",
+        "prompt": "\"Will this really work...?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "We won't lose.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "You got this, Ryuji.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "I love swimming!",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"Even in Hawaii, it's the same ol' Yusuke.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "He's a weirdo.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "He's perverted...",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"Oooh! I never thought of that!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Uh, no.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Let's use the Phan-Site.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"Man... Shit went south real fast...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "That was a major defeat.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "It's all your fault.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "Let's go on a food binge.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki"
+    ],
+    "with": [
+      "Yuuki Mishima",
+      "Yusuke Kitagawa"
+    ]
+  },
+  {
+    "id": "chariot-tsukishima",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "outing",
+    "title": "Tsukishima monjayaki",
+    "location": "Tsukishima",
+    "requires": [
+      "Unlocked at Chariot Rank 7"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Wanna see who can eat more?",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "chariot-suidobashi",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "outing",
+    "title": "Dome Town",
+    "location": "Suidobashi",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Don’t get sick again, OK?",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "chariot-akihabara",
+    "confidant": "Ryuji Sakamoto",
+    "arcana": "Chariot",
+    "kind": "outing",
+    "title": "Akihabara",
+    "location": "Akihabara",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Money is everything.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "priestess-study-0712",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shujin Academy",
+    "date": "7/12",
+    "invitedOn": "7/12",
+    "time": "Afternoon",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "note": "The social-events tables list Choice 2 “This is difficult...” for this session.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "I think I can do it.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "priestess-movie-0728",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "movie",
+    "title": "Movie night",
+    "location": "Shinjuku Theater",
+    "date": "7/28",
+    "invitedOn": "7/28",
+    "time": "Evening",
+    "rewards": [
+      "+Guts"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Not at all.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "priestess-ikebukuro-0730",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "invitation",
+    "title": "Planetarium",
+    "location": "Ikebukuro",
+    "date": "7/30",
+    "invitedOn": "7/29",
+    "time": "Afternoon",
+    "requires": [
+      "Futaba’s Palace calling card sent on or before 7/28",
+      "Emperor Confidant unlocked",
+      "Not a platonic Rank 9–10 relationship with Makoto"
+    ],
+    "rewards": [
+      "Unlocks Ikebukuro Planetarium"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Look. He's all alone, and he's scanning around the place. Definitely suspicious...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "What a shady character.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Wait, isn't that...",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Mishima",
+        "prompt": "\"...Wait, don't tell me you two are here on a...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "We're investigating.",
+            "w": null,
+            "wo": 1
+          },
+          {
+            "index": 2,
+            "text": "We're looking for someone.",
+            "w": null,
+            "wo": 1
+          },
+          {
+            "index": 3,
+            "text": "Keep it quiet, okay?",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Mishima",
+        "prompt": "\"Talking about the beauty of the universe, some kind of worldly balance... so, a textbook crazy.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Sounds like a total loon.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Sounds kind of familiar...",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Yusuke",
+        "prompt": "\"How rude. Who are you calling a 'weirdo'?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "You.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Let's be real here...",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Yusuke",
+        "prompt": "\"...And rest assured, I shall be keeping a vigilant eye out for this weirdo of yours.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "That helps.",
+            "w": null,
+            "wo": 2,
+            "also": {
+              "Yusuke Kitagawa": 2
+            }
+          },
+          {
+            "index": 2,
+            "text": "We caught him.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"But it's good that we were diligent. That's important for the Phantom Thieves, right?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Exactly.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "Is it?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "The stars were pretty.",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Yuuki Mishima",
+      "Yusuke Kitagawa"
+    ]
+  },
+  {
+    "id": "priestess-jinbocho-0815",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "invitation",
+    "title": "Jinbocho bookstore",
+    "location": "Jinbocho",
+    "date": "8/15",
+    "invitedOn": "8/14",
+    "time": "Afternoon",
+    "requires": [
+      "Futaba’s Palace calling card sent on or before 8/13",
+      "Star Confidant unlocked",
+      "Not a platonic Rank 9–10 relationship with Makoto or Hifumi"
+    ],
+    "rewards": [
+      "Unlocks Jinbocho Book Store"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"I doubt we will find any public information, but maybe an older academic journal may mention it…\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let's get cracking.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "Chances might be slim…",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"…Is she a friend of yours?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "She's my shogi master.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "She's my fellow shogi warrior.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"Hmm, I see. That way you can surround them and…\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Wow, this is useful information.",
+            "w": null,
+            "wo": null,
+            "also": {
+              "Hifumi Togo": 2
+            }
+          },
+          {
+            "index": 2,
+            "text": "You two are hitting it off, huh?",
+            "w": null,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Hifumi Togo"
+    ]
+  },
+  {
+    "id": "priestess-study-1014",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Shujin Academy",
+    "date": "10/14",
+    "invitedOn": "10/14",
+    "time": "Afternoon",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Good, I think.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "priestess-suidobashi",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "outing",
+    "title": "Dome Town",
+    "location": "Suidobashi",
+    "gift": "Gi-Nyant Doll",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Let’s go ride something.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "priestess-chinatown",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "outing",
+    "title": "Yokohama Chinatown",
+    "location": "Chinatown",
+    "requires": [
+      "Read “Chinese Sweets”",
+      "Sunday or holiday"
+    ],
+    "gift": "Shumai Cushion",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Spring rolls?",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      },
+      {
+        "choices": [
+          {
+            "index": 2,
+            "text": "Let’s find some.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "priestess-hawaii",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "trip",
+    "title": "Hawaii trip",
+    "location": "Hawaii",
+    "date": "9/10",
+    "prompts": [
+      {
+        "prompt": "\"I honestly wanted to contact you earlier, but this is the first free moment I've had.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "You're doing great.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "Let's enjoy this then.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "I can't decide where to look.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      },
+      {
+        "prompt": "\"Are you... adventurous when it comes to food?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Yeah, sometimes.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Not really.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "It depends.",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      },
+      {
+        "prompt": "\"But if it's like this... I think I'd like to come again.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "It's been fun.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "I'm good for a while.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "Chaperone us next year too.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"It's not the best souvenir... but it will remind you of the memories we made today.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I love it.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "They're great memories.",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      },
+      {
+        "prompt": "\"Well, we should probably return before it gets dark.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Just a little longer.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "We still have some time.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "priestess-ogikubo",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "outing",
+    "title": "Ogikubo ramen",
+    "location": "Ogikubo",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "You’re not alone now.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "priestess-harajuku",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "outing",
+    "title": "Harajuku",
+    "location": "Harajuku",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "That’s not necessarily true.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "priestess-tsukishima",
+    "confidant": "Makoto Niijima",
+    "arcana": "Priestess",
+    "kind": "outing",
+    "title": "Tsukishima monjayaki",
+    "location": "Tsukishima",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Anything’s worth a try.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "emperor-leblanc-0727",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "leblanc",
+    "title": "Leblanc visit",
+    "location": "Café Leblanc",
+    "date": "7/27",
+    "invitedOn": "7/26",
+    "rewards": [
+      "+Charm"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "A bit of everything!",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "emperor-leblanc-0801",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "leblanc",
+    "title": "Leblanc visit",
+    "location": "Café Leblanc",
+    "date": "8/1",
+    "invitedOn": "7/31",
+    "rewards": [
+      "+Charm"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Just go to the library.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "emperor-leblanc-0804",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "leblanc",
+    "title": "Leblanc visit",
+    "location": "Café Leblanc",
+    "date": "8/4",
+    "invitedOn": "8/3",
+    "rewards": [
+      "+Charm"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let’s go.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "emperor-leblanc-0808",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "leblanc",
+    "title": "Leblanc visit",
+    "location": "Café Leblanc",
+    "date": "8/8",
+    "invitedOn": "8/7",
+    "rewards": [
+      "+Charm"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "If I can find a good deal.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "emperor-leblanc-0811",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "leblanc",
+    "title": "Leblanc visit",
+    "location": "Café Leblanc",
+    "date": "8/11",
+    "invitedOn": "8/10",
+    "rewards": [
+      "+Charm"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "There’s no way.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "emperor-movie-0805",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "movie",
+    "title": "Movie night",
+    "location": "Shibuya Theater",
+    "date": "8/5",
+    "invitedOn": "8/5",
+    "time": "Evening",
+    "rewards": [
+      "+Kindness"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "I don’t mind.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "emperor-study-1015",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "study",
+    "title": "Study session",
+    "location": "Café Leblanc",
+    "date": "10/15",
+    "invitedOn": "10/15",
+    "time": "Afternoon",
+    "rewards": [
+      "+Knowledge"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Absolutely.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "emperor-ueno",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "outing",
+    "title": "Ueno art museum",
+    "location": "Ueno",
+    "requires": [
+      "Unlocked at Emperor Rank 3"
+    ],
+    "gift": "Nude Statue",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "This noise is relaxing?",
+            "w": 3,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "Glad you’re enjoying this.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "emperor-meiji",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "outing",
+    "title": "Meiji Shrine",
+    "location": "Meiji Shrine",
+    "gift": "Hamaya",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Boatloads of money.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "emperor-ikebukuro",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "outing",
+    "title": "Planetarium",
+    "location": "Ikebukuro",
+    "gift": "Star Stickers",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 2,
+            "text": "I’m glad you’re better now.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "emperor-shinagawa",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "outing",
+    "title": "Shinagawa Aquarium",
+    "location": "Shinagawa",
+    "prompts": [
+      {
+        "prompt": "\"Look, Joker. That creature has such an unusual form... It's fascinating, is it not?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "It's pretty bizarre.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "You think so?",
+            "w": 2,
+            "wo": 1
+          },
+          {
+            "index": 3,
+            "text": "Truly one of life's mysteries.",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      },
+      {
+        "prompt": "\"It may be the fish we're looking at, but I'm feeling a bit hungry.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "They're not for sale!",
+            "w": 2,
+            "wo": 1
+          },
+          {
+            "index": 2,
+            "text": "Same here.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "Want a free sample?",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "emperor-hawaii",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "trip",
+    "title": "Hawaii trip",
+    "location": "Hawaii",
+    "date": "9/10",
+    "note": "The wiki files this scene under Persona 5; Royal keeps it unchanged.",
+    "prompts": [
+      {
+        "speaker": "Mishima",
+        "prompt": "\"Will this really work...?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "We won't lose.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "You got this, Ryuji.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "I love swimming!",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ryuji",
+        "prompt": "\"Even in Hawaii, it's the same ol' Yusuke.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "He's a weirdo.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "He's perverted...",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ryuji",
+        "prompt": "\"Oooh! I never thought of that!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Uh, no.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Let's use the Phan-Site.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ryuji",
+        "prompt": "\"Man... Shit went south real fast...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "That was a major defeat.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "It's all your fault.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "Let's go on a food binge.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki"
+    ]
+  },
+  {
+    "id": "emperor-ogikubo",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "outing",
+    "title": "Ogikubo ramen",
+    "location": "Ogikubo",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Nutrients?",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "emperor-jinbocho",
+    "confidant": "Yusuke Kitagawa",
+    "arcana": "Emperor",
+    "kind": "outing",
+    "title": "Jinbocho bookstore",
+    "location": "Jinbocho",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "It’s an incredible book.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "hermit-leblanc-0925",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "leblanc",
+    "title": "Leblanc — retro game",
+    "location": "Café Leblanc",
+    "date": "9/25",
+    "invitedOn": "9/24",
+    "rewards": [
+      "+Guts"
+    ],
+    "prompts": [
+      {
+        "prompt": "Win or lose, the outcome is the same.",
+        "choices": [
+          {
+            "index": null,
+            "text": "Win or lose",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "hermit-movie-1002",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "movie",
+    "title": "Movie night",
+    "location": "Yongen-Jaya Theater",
+    "date": "10/2",
+    "invitedOn": "10/2",
+    "time": "Evening",
+    "requires": [
+      "Mementos request “Who’s Muscling in Yongen-Jaya?” completed"
+    ],
+    "rewards": [
+      "+Knowledge"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 2,
+            "text": "I think so...",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "hermit-nakano-1009",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "invitation",
+    "title": "Nakano Broadway",
+    "location": "Nakano",
+    "date": "10/9",
+    "invitedOn": "10/8",
+    "time": "Afternoon",
+    "requires": [
+      "Hanged Man Confidant unlocked"
+    ],
+    "rewards": [
+      "Unlocks Nakano"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Work a part time job?",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      },
+      {
+        "choices": [
+          {
+            "index": 2,
+            "text": "Basically my sister.",
+            "w": null,
+            "wo": null,
+            "also": {
+              "Munehisa Iwai": 1
+            }
+          }
+        ]
+      },
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "He’s my boss.",
+            "w": null,
+            "wo": null,
+            "also": {
+              "Munehisa Iwai": 2
+            }
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Munehisa Iwai"
+    ]
+  },
+  {
+    "id": "hermit-leblanc-1010",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "leblanc",
+    "title": "Leblanc — magazine",
+    "location": "Café Leblanc",
+    "date": "10/10",
+    "invitedOn": "10/9",
+    "rewards": [
+      "+Proficiency"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Of course.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events"
+    ]
+  },
+  {
+    "id": "hermit-akihabara",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "outing",
+    "title": "Akihabara",
+    "location": "Akihabara",
+    "gift": "Hero Figurine",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "You feel betrayed...",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "hermit-asakusa",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "outing",
+    "title": "Nakamise shopping street",
+    "location": "Asakusa",
+    "gift": "I ♥ Tokyo Shirt",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Hey look, a ninja.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "hermit-harajuku",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "outing",
+    "title": "Harajuku",
+    "location": "Harajuku",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Are you giving up?",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "hermit-skytree",
+    "confidant": "Futaba Sakura",
+    "arcana": "Hermit",
+    "kind": "outing",
+    "title": "Tokyo Sky Tree",
+    "location": "Asakusa",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "I’m glad you like it.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "empress-asakusa-1106",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "invitation",
+    "title": "Asakusa festival",
+    "location": "Nakamise, Asakusa",
+    "date": "11/6",
+    "invitedOn": "11/5",
+    "time": "Afternoon",
+    "requires": [
+      "Empress and Devil Confidants unlocked before 11/5",
+      "Not a platonic Rank 9–10 relationship with Ohya"
+    ],
+    "gift": "Kumade",
+    "prompts": [
+      {
+        "prompt": "\"Thank you for helping me out. ...And, sorry.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "No need to apologize.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "It was fun.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "Sure is lively here.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      },
+      {
+        "speaker": "Ohya",
+        "prompt": "\"I think this means we need an interview!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I refuse.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Leave Haru alone.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ohya",
+        "prompt": "\"I would have thought a high-class lady like yourself would be out of his league.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "She's my friend.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "She's my senpai in school.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"Oh, um... OK...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "It's fine.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "There's nothing to fear.",
+            "w": null,
+            "wo": null,
+            "also": {
+              "Ichiko Ohya": 2
+            }
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Ichiko Ohya"
+    ]
+  },
+  {
+    "id": "empress-movie-1113",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "movie",
+    "title": "Movie night",
+    "location": "Shinjuku Theater",
+    "date": "11/13",
+    "invitedOn": "11/13",
+    "time": "Evening",
+    "rewards": [
+      "+Guts"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"How was it for you? Do you like scary movies?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Not really, actually...",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "I like them a lot.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "empress-tsukishima",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "outing",
+    "title": "Tsukishima monjayaki",
+    "location": "Tsukishima",
+    "gift": "Giant Spatula",
+    "note": "Community guides report every answer awards +3 here.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "We’ll try together.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "empress-ogikubo",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "outing",
+    "title": "Ogikubo",
+    "location": "Ogikubo",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Don’t worry.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "empress-harajuku",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "outing",
+    "title": "Harajuku",
+    "location": "Harajuku",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "You were smiling too.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "empress-ginza",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "outing",
+    "title": "Ginza",
+    "location": "Ginza",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Do you come here often?",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "empress-akihabara",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "outing",
+    "title": "Akihabara",
+    "location": "Akihabara",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Electronics are incredible.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "empress-meiji",
+    "confidant": "Haru Okumura",
+    "arcana": "Empress",
+    "kind": "outing",
+    "title": "Meiji Shrine",
+    "location": "Meiji Shrine",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "What kind of odor?",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "justice-shinagawa-0729",
+    "confidant": "Goro Akechi",
+    "arcana": "Justice",
+    "kind": "invitation",
+    "title": "Shinagawa Aquarium",
+    "location": "Shinagawa",
+    "date": "7/29",
+    "invitedOn": "7/28",
+    "time": "Afternoon",
+    "requires": [
+      "Devil Confidant unlocked",
+      "Not a platonic Rank 9–10 relationship with Ohya"
+    ],
+    "rewards": [
+      "Unlocks Shinagawa Aquarium"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Sorry for dragging you along.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "It's a nice place.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Why me?",
+            "w": 2,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "Could bring a girl here...",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ohya",
+        "prompt": "\"W-Wait, what!?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Keep it quiet, please...",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Why are you here?",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ohya",
+        "prompt": "\"And unlike you, he's pretty hardline anti-Phantom-Thieves, right? Mind if I ask a couple questions about you two?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "If you like.",
+            "w": null,
+            "wo": null,
+            "also": {
+              "Ichiko Ohya": 2
+            }
+          },
+          {
+            "index": 2,
+            "text": "That's kind of personal.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "What's it worth to you?",
+            "w": null,
+            "wo": null
+          }
+        ]
+      },
+      {
+        "prompt": "\"And if I heard right, you two have some sort of professional agreement?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "What of it?",
+            "w": 2,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "It's nothing bad.",
+            "w": 2,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "How about these fish, huh?",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Ichiko Ohya"
+    ]
+  },
+  {
+    "id": "faith-inokashira-early",
+    "confidant": "Kasumi Yoshizawa",
+    "arcana": "Faith",
+    "kind": "outing",
+    "title": "Inokashira Park",
+    "location": "Inokashira Park",
+    "requires": [
+      "Rank 5 or below"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Sorry for dragging you out on one of these. I was just so curious about what it'd be like!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I don't mind.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "It's a nice view.",
+            "w": 3,
+            "wo": null
+          },
+          {
+            "index": 3,
+            "text": "As long as you're happy.",
+            "w": null,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "faith-shinagawa",
+    "confidant": "Kasumi Yoshizawa",
+    "arcana": "Faith",
+    "kind": "outing",
+    "title": "Shinagawa Aquarium",
+    "location": "Shinagawa",
+    "requires": [
+      "Before 12/22"
+    ],
+    "gift": "Sea Slug Doll",
+    "note": "The wiki records only the scoring lines for these two prompts.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Yeah.",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      },
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let's see both.",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "faith-inokashira-0129",
+    "confidant": "Kasumi Yoshizawa",
+    "arcana": "Faith",
+    "kind": "outing",
+    "title": "Inokashira Park — rowboat",
+    "location": "Inokashira Park",
+    "date": "1/29",
+    "requires": [
+      "Third semester"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"You're really great at rowing, you know. We were moving so smoothly... I was so surprised.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "This is easy.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "I did my best.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "Yeah, tell me how great I am.",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "faith-skytree-0130",
+    "confidant": "Kasumi Yoshizawa",
+    "arcana": "Faith",
+    "kind": "outing",
+    "title": "Tokyo Sky Tree",
+    "location": "Asakusa",
+    "date": "1/30",
+    "requires": [
+      "Third semester"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"What an incredible view! Can you imagine being this tall?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "You don't mind heights?",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "It is quite a view.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "B-But if we fell...",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "faith-meiji",
+    "confidant": "Kasumi Yoshizawa",
+    "arcana": "Faith",
+    "kind": "outing",
+    "title": "Meiji Shrine",
+    "location": "Meiji Shrine",
+    "requires": [
+      "Rank 5 or below"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "When I have a wish, sure.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "faith-seaside-park",
+    "confidant": "Kasumi Yoshizawa",
+    "arcana": "Faith",
+    "kind": "outing",
+    "title": "Odaiba Seaside Park",
+    "location": "Odaiba",
+    "requires": [
+      "Rank 5",
+      "Before 12/22"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "I know how you feel.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "temperance-ichigaya-0703",
+    "confidant": "Sadayo Kawakami",
+    "arcana": "Temperance",
+    "kind": "invitation",
+    "title": "Ichigaya Fishing Pond",
+    "location": "Ichigaya",
+    "date": "7/3",
+    "invitedOn": "7/2",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Ryuji",
+      "Not a platonic Rank 9–10 relationship"
+    ],
+    "prompts": [
+      {
+        "speaker": "Ryuji",
+        "prompt": "\"She keeps gettin' fish even as she nags... I'm impressed!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Call her \"Master\" Kawakami.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "She's the true master fisher.",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Ryuji Sakamoto"
+    ]
+  },
+  {
+    "id": "temperance-hawaii",
+    "confidant": "Sadayo Kawakami",
+    "arcana": "Temperance",
+    "kind": "trip",
+    "title": "Hawaii trip",
+    "location": "Hawaii",
+    "date": "9/10",
+    "requires": [
+      "Romance"
+    ],
+    "gift": "Hawaiian Ring",
+    "prompts": [
+      {
+        "prompt": "\"What are you looking at?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Your swimsuit.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "The Waikiki beach.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "I can't really say.",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      },
+      {
+        "prompt": "\"Tasting the local delicacies is an absolute must on vacation, don't you think?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "It's the true pleasure of traveling.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Let's eat together.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "Treat me.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"If that's true, then... I'm sorry.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "There's nothing we can do about it.",
+            "w": 2,
+            "wo": 1
+          },
+          {
+            "index": 2,
+            "text": "I'll endure it.",
+            "w": 2,
+            "wo": 1
+          },
+          {
+            "index": 3,
+            "text": "I want to see you more.",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      },
+      {
+        "prompt": "\"...Just kidding. It's to commemorate today.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Thanks.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "Are these matching?",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      },
+      {
+        "prompt": "\"We should head back.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I don't want you to go.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Just a bit longer.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "temperance-festival-1026",
+    "confidant": "Sadayo Kawakami",
+    "arcana": "Temperance",
+    "kind": "trip",
+    "title": "Post-school-festival party",
+    "location": "Café Leblanc",
+    "date": "10/26",
+    "requires": [
+      "Rank 10",
+      "Romance"
+    ],
+    "gift": "Sadayo Taiyaki",
+    "prompts": [
+      {
+        "prompt": "\"That's today's youth for you, I guess.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "You're right.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "It's all fruitless effort.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "You're quite dignified.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"I'll be there to help you.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Thanks.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "That's reassuring.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "You're the ideal maid.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      },
+      {
+        "prompt": "\"But depend on me sometimes, all right?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "How about a massage?",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Can I sleep on your lap?",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"...This is embarrassing.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "It looks delicious.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "This makes me happy.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "temperance-ueno",
+    "confidant": "Sadayo Kawakami",
+    "arcana": "Temperance",
+    "kind": "outing",
+    "title": "Ueno art museum",
+    "location": "Ueno",
+    "requires": [
+      "Rank 10",
+      "Romance"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"I'm going to start acting like an honest teacher again.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I'm looking forward to it.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "You know about art too?",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "No more \"Master\"?",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "temperance-odaiba",
+    "confidant": "Sadayo Kawakami",
+    "arcana": "Temperance",
+    "kind": "outing",
+    "title": "Odaiba Seaside Park",
+    "location": "Odaiba",
+    "requires": [
+      "Rank 10",
+      "Romance"
+    ],
+    "gift": "Night Pennant",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Not as much as I love you.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace"
+    ]
+  },
+  {
+    "id": "devil-shinagawa-0729",
+    "confidant": "Ichiko Ohya",
+    "arcana": "Devil",
+    "kind": "invitation",
+    "title": "Shinagawa Aquarium",
+    "location": "Shinagawa",
+    "date": "7/29",
+    "invitedOn": "7/28",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Akechi",
+      "Not a platonic Rank 9–10 relationship"
+    ],
+    "note": "Akechi’s page carries the full table for this scene; Ohya gains +2 from “If you like.”",
+    "prompts": [
+      {
+        "prompt": "Ohya: “Mind if I ask a couple questions about you two?”",
+        "choices": [
+          {
+            "index": 1,
+            "text": "If you like.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Goro Akechi"
+    ]
+  },
+  {
+    "id": "devil-asakusa-1106",
+    "confidant": "Ichiko Ohya",
+    "arcana": "Devil",
+    "kind": "invitation",
+    "title": "Asakusa festival",
+    "location": "Nakamise, Asakusa",
+    "date": "11/6",
+    "invitedOn": "11/5",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Haru",
+      "Not a platonic Rank 9–10 relationship"
+    ],
+    "gift": "Kumade",
+    "prompts": [
+      {
+        "speaker": "Haru",
+        "prompt": "\"Thank you for helping me out. ...And, sorry.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "No need to apologize.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "It was fun.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "Sure is lively here.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      },
+      {
+        "prompt": "\"I think this means we need an interview!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I refuse.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Leave Haru alone.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"I would have thought a high-class lady like yourself would be out of his league.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "She's my friend.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "She's my senpai in school.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Haru",
+        "prompt": "\"Oh, um... OK...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "It's fine.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "There's nothing to fear.",
+            "w": null,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Haru Okumura"
+    ]
+  },
+  {
+    "id": "devil-seaside-park",
+    "confidant": "Ichiko Ohya",
+    "arcana": "Devil",
+    "kind": "outing",
+    "title": "Odaiba Seaside Park",
+    "location": "Odaiba",
+    "requires": [
+      "Rank 4–6"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Oh, isn't this just wonderful, Joker-kun!? Going on a date is so much fun!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "...Are you OK?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "Yeah, totally!",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "You're a terrible actress.",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "legacy"
+    ]
+  },
+  {
+    "id": "devil-ginza",
+    "confidant": "Ichiko Ohya",
+    "arcana": "Devil",
+    "kind": "outing",
+    "title": "Ginza sushi",
+    "location": "Ginza",
+    "requires": [
+      "Rank 8+"
+    ],
+    "gift": "Sushi Mug",
+    "prompts": [
+      {
+        "prompt": "\"Plus, I like to eat normal food once in a while too, you know.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let's keep our spirits up.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Easy on the alcohol, okay?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "Normal food...?",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "death-inokashira",
+    "confidant": "Tae Takemi",
+    "arcana": "Death",
+    "kind": "outing",
+    "title": "Inokashira Park",
+    "location": "Inokashira Park",
+    "requires": [
+      "Rank 3–9",
+      "Not raining"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Well then, shall we begin?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "You're changing something?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "What're you gonna to make me do?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "What's on today's menu?",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "death-meiji-0806",
+    "confidant": "Tae Takemi",
+    "arcana": "Death",
+    "kind": "invitation",
+    "title": "Meiji Shrine",
+    "location": "Meiji Shrine",
+    "date": "8/6",
+    "invitedOn": "8/5",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Ann",
+      "Not a platonic Rank 9–10 relationship"
+    ],
+    "note": "Takemi gains +2 alongside Ann for the “You’re amazing, doc.” answer.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "You’re amazing, doc.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Ann Takamaki",
+      "Morgana"
+    ]
+  },
+  {
+    "id": "death-tsukishima",
+    "confidant": "Tae Takemi",
+    "arcana": "Death",
+    "kind": "outing",
+    "title": "Tsukishima monjayaki",
+    "location": "Tsukishima",
+    "requires": [
+      "Rank 9+",
+      "Friendship"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": null,
+            "text": "Wow. Cooking for me now?",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ]
+  },
+  {
+    "id": "hanged-inokashira",
+    "confidant": "Munehisa Iwai",
+    "arcana": "Hanged Man",
+    "kind": "outing",
+    "title": "Inokashira Park",
+    "location": "Inokashira Park",
+    "requires": [
+      "Rank 3+"
+    ],
+    "gift": "Swan Boat",
+    "prompts": [
+      {
+        "prompt": "\"Yeah, this'll do. Thanks for tellin' me about it.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "What're you going to do?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "I want my reward.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "You gonna have a picnic here?",
+            "w": 3,
+            "wo": 3
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "hanged-ikebukuro",
+    "confidant": "Munehisa Iwai",
+    "arcana": "Hanged Man",
+    "kind": "outing",
+    "title": "Planetarium",
+    "location": "Ikebukuro",
+    "requires": [
+      "Rank 6+"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Barely understood what they were sayin', though. I better educate myself before I bring Kaoru here.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Want me to teach you?",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Don't be a show off.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "Can you do that?",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "hanged-nakano-1009",
+    "confidant": "Munehisa Iwai",
+    "arcana": "Hanged Man",
+    "kind": "invitation",
+    "title": "Nakano Broadway",
+    "location": "Nakano",
+    "date": "10/9",
+    "invitedOn": "10/8",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Futaba"
+    ],
+    "note": "Iwai gains points from how you describe your relationships.",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 2,
+            "text": "Basically my sister.",
+            "w": 1,
+            "wo": null
+          }
+        ]
+      },
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "He’s my boss.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Futaba Sakura"
+    ]
+  },
+  {
+    "id": "fortune-akihabara-0922",
+    "confidant": "Chihaya Mifune",
+    "arcana": "Fortune",
+    "kind": "invitation",
+    "title": "Akihabara",
+    "location": "Akihabara",
+    "date": "9/22",
+    "invitedOn": "9/21",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Hifumi",
+      "Not a platonic Rank 9–10 relationship"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Don't you think you should have something like that, as a modern day hero?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Like what?",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Modern day hero?",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"...Sorry, Joker.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Leave it to me.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "I can recommend one.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "Mishima is more knowledgeable.",
+            "w": null,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Hifumi Togo",
+      "Yusuke Kitagawa"
+    ]
+  },
+  {
+    "id": "fortune-jinbocho",
+    "confidant": "Chihaya Mifune",
+    "arcana": "Fortune",
+    "kind": "outing",
+    "title": "Jinbocho bookstore",
+    "location": "Jinbocho",
+    "requires": [
+      "Rank 4+"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Hmm, there's a lot here... Which ones would be good as reference?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Autobiographies of great people.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Books on business.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "Whatever's popular.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "fortune-skytree",
+    "confidant": "Chihaya Mifune",
+    "arcana": "Fortune",
+    "kind": "outing",
+    "title": "Tokyo Sky Tree",
+    "location": "Asakusa",
+    "requires": [
+      "Rank 8+",
+      "Jinbocho outing done first"
+    ],
+    "gift": "Skytree Lamp",
+    "prompts": [
+      {
+        "prompt": "\"The skyscrapers are now under our feet... Doesn't that give you a sense of superiority?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Superiority?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "Such a delicious thrill...",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "That's so petty.",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "moon-harajuku-0529",
+    "confidant": "Yuuki Mishima",
+    "arcana": "Moon",
+    "kind": "invitation",
+    "title": "Harajuku",
+    "location": "Harajuku",
+    "date": "5/29",
+    "invitedOn": "5/28",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Ryuji"
+    ],
+    "note": "Mishima tags along; the scoring answer belongs to Ryuji and Ann.",
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "prompts": [],
+    "with": [
+      "Ryuji Sakamoto",
+      "Ann Takamaki"
+    ]
+  },
+  {
+    "id": "moon-ikebukuro-0730",
+    "confidant": "Yuuki Mishima",
+    "arcana": "Moon",
+    "kind": "invitation",
+    "title": "Planetarium",
+    "location": "Ikebukuro",
+    "date": "7/30",
+    "invitedOn": "7/29",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Makoto"
+    ],
+    "note": "Mishima and Yusuke both show up; the scoring answers belong to Makoto and Yusuke.",
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "prompts": [],
+    "with": [
+      "Makoto Niijima",
+      "Yusuke Kitagawa"
+    ]
+  },
+  {
+    "id": "moon-hawaii",
+    "confidant": "Yuuki Mishima",
+    "arcana": "Moon",
+    "kind": "trip",
+    "title": "Hawaii trip",
+    "location": "Hawaii",
+    "date": "9/10",
+    "note": "No answer here awards points.",
+    "prompts": [
+      {
+        "prompt": "\"Will this really work...?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "We won't lose.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "You got this, Ryuji.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "I love swimming!",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ryuji",
+        "prompt": "\"Even in Hawaii, it's the same ol' Yusuke.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "He's a weirdo.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "He's perverted...",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ryuji",
+        "prompt": "\"Oooh! I never thought of that!\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Uh, no.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "Let's use the Phan-Site.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Ryuji",
+        "prompt": "\"Man... Shit went south real fast...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "That was a major defeat.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "It's all your fault.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 3,
+            "text": "Let's go on a food binge.",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki"
+    ],
+    "with": [
+      "Ryuji Sakamoto",
+      "Yusuke Kitagawa"
+    ]
+  },
+  {
+    "id": "moon-suidobashi-1103",
+    "confidant": "Yuuki Mishima",
+    "arcana": "Moon",
+    "kind": "invitation",
+    "title": "Dome Town",
+    "location": "Suidobashi",
+    "date": "11/3",
+    "invitedOn": "11/2",
+    "time": "Afternoon",
+    "requires": [
+      "Tower Confidant unlocked"
+    ],
+    "rewards": [
+      "Shinya Oda +3"
+    ],
+    "prompts": [
+      {
+        "speaker": "Shinya",
+        "prompt": "\"Oh, Joker-san... What are you doing here?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I'm humoring him.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "I'm taking a breather.",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      },
+      {
+        "speaker": "Shinya",
+        "prompt": "\"...Who IS this guy? Your friend?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "More or less.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "......",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "prompt": "\"H-Hey, ummm...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Can he join us?",
+            "w": 3,
+            "wo": 2,
+            "also": {
+              "Shinya Oda": 3
+            }
+          },
+          {
+            "index": 2,
+            "text": "He wants to play too.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "He can hold our bags.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Shinya Oda"
+    ]
+  },
+  {
+    "id": "star-jinbocho-0815",
+    "confidant": "Hifumi Togo",
+    "arcana": "Star",
+    "kind": "invitation",
+    "title": "Jinbocho bookstore",
+    "location": "Jinbocho",
+    "date": "8/15",
+    "invitedOn": "8/14",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Makoto",
+      "Not a platonic Rank 9–10 relationship"
+    ],
+    "note": "Hifumi gains +2 alongside Makoto for “Wow, this is useful information.”",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Wow, this is useful information.",
+            "w": 2,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Makoto Niijima"
+    ]
+  },
+  {
+    "id": "star-akihabara-0922",
+    "confidant": "Hifumi Togo",
+    "arcana": "Star",
+    "kind": "invitation",
+    "title": "Akihabara",
+    "location": "Akihabara",
+    "date": "9/22",
+    "invitedOn": "9/21",
+    "time": "Afternoon",
+    "requires": [
+      "Fortune Confidant unlocked",
+      "Emperor Confidant unlocked",
+      "Easy to miss — skipped if the calling card goes out immediately",
+      "Not a platonic Rank 9–10 relationship with Hifumi or Chihaya"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"I'm sorry I'm holding this up...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Take your time.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Go with your gut.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 3,
+            "text": "Why not take both?",
+            "w": 2,
+            "wo": 2
+          }
+        ]
+      },
+      {
+        "speaker": "Yusuke",
+        "prompt": "\"Thus, the clear solution was to find a place of more comfort, so that my creativity might flow once more.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "How frugal of you.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "Good thinking.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 3,
+            "text": "Why not just strip?",
+            "w": null,
+            "wo": null,
+            "also": {
+              "Yusuke Kitagawa": 3
+            }
+          }
+        ]
+      },
+      {
+        "speaker": "Yusuke",
+        "prompt": "\"A bit eccentric, isn't she?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "You're one to talk.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "Kind of like you.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 3,
+            "text": "That's good, right?",
+            "w": null,
+            "wo": null,
+            "note": "romance only",
+            "also": {
+              "Yusuke Kitagawa": 2
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "\"Fascinating. What kinds of fortunes does she tell?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Money.",
+            "w": null,
+            "wo": null
+          },
+          {
+            "index": 2,
+            "text": "Luck.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "She knows everything.",
+            "w": null,
+            "wo": null,
+            "also": {
+              "Chihaya Mifune": 2
+            }
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Yusuke Kitagawa",
+      "Chihaya Mifune"
+    ]
+  },
+  {
+    "id": "star-inokashira",
+    "confidant": "Hifumi Togo",
+    "arcana": "Star",
+    "kind": "outing",
+    "title": "Inokashira Park",
+    "location": "Inokashira Park",
+    "requires": [
+      "Rank 3+"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"I'll be able to utilize all five of my senses... Perhaps I'll even come up with some new ideas.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I'm glad to hear that.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "It's a good stimulator, huh?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "You use your senses in shogi?",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "star-jinbocho",
+    "confidant": "Hifumi Togo",
+    "arcana": "Star",
+    "kind": "outing",
+    "title": "Jinbocho bookstore",
+    "location": "Jinbocho",
+    "requires": [
+      "Rank 7+",
+      "Inokashira Park outing done first"
+    ],
+    "gift": "King Piece",
+    "prompts": [
+      {
+        "prompt": "\"...But look at all these books. It's not going to be easy to find.\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Leave it to me.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 2,
+            "text": "Let's take our time.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "Let's hope for the best.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "star-wilton",
+    "confidant": "Hifumi Togo",
+    "arcana": "Star",
+    "kind": "outing",
+    "title": "Wilton Buffet",
+    "location": "Shibuya",
+    "requires": [
+      "Rank 9+",
+      "Friendship"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Now, how shall we plan our attack?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "No need to be hasty.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "I have a recommendation.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "Let's see what you've got.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "star-odaiba",
+    "confidant": "Hifumi Togo",
+    "arcana": "Star",
+    "kind": "outing",
+    "title": "Odaiba Seaside Park",
+    "location": "Odaiba",
+    "requires": [
+      "Rank 9+",
+      "Romance"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Similar to this Ferris wheel... You showed me a different view, and changed my world...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "What kind of world is that?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "You can always count on me.",
+            "w": 3,
+            "wo": 3
+          },
+          {
+            "index": 3,
+            "text": "But this goes around...",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "legacy"
+    ]
+  },
+  {
+    "id": "star-hawaii",
+    "confidant": "Hifumi Togo",
+    "arcana": "Star",
+    "kind": "trip",
+    "title": "Hawaii trip",
+    "location": "Hawaii",
+    "date": "9/10",
+    "requires": [
+      "Rank 5+"
+    ],
+    "partial": true,
+    "unverified": true,
+    "sources": [
+      "legacy"
+    ],
+    "prompts": []
+  },
+  {
+    "id": "tower-suidobashi-1103",
+    "confidant": "Shinya Oda",
+    "arcana": "Tower",
+    "kind": "invitation",
+    "title": "Dome Town",
+    "location": "Suidobashi",
+    "date": "11/3",
+    "invitedOn": "11/2",
+    "time": "Afternoon",
+    "requires": [
+      "Invited by Mishima"
+    ],
+    "rewards": [
+      "One of the few days to get the Balloons decoration"
+    ],
+    "prompts": [
+      {
+        "prompt": "\"Oh, Joker-san... What are you doing here?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "I'm humoring him.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "I'm taking a breather.",
+            "w": 2,
+            "wo": 1
+          }
+        ]
+      },
+      {
+        "prompt": "\"...Who is this guy? Your friend?\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "More or less.",
+            "w": 0,
+            "wo": 0
+          },
+          {
+            "index": 2,
+            "text": "......",
+            "w": 0,
+            "wo": 0
+          }
+        ]
+      },
+      {
+        "speaker": "Mishima",
+        "prompt": "\"H-Hey, ummm...\"",
+        "choices": [
+          {
+            "index": 1,
+            "text": "Can he join us?",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 2,
+            "text": "He wants to play too.",
+            "w": 3,
+            "wo": 2
+          },
+          {
+            "index": 3,
+            "text": "He can hold our bags.",
+            "w": 3,
+            "wo": 2
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "wiki",
+      "wiki-invites",
+      "aqiu-events",
+      "aqiu-ace"
+    ],
+    "with": [
+      "Yuuki Mishima"
+    ]
+  },
+  {
+    "id": "tower-asakusa",
+    "confidant": "Shinya Oda",
+    "arcana": "Tower",
+    "kind": "outing",
+    "title": "Nakamise shopping street",
+    "location": "Asakusa",
+    "requires": [
+      "Rank 4, 5, 6 or 9"
+    ],
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 1,
+            "text": "Let’s walk around and eat.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  },
+  {
+    "id": "tower-maihama",
+    "confidant": "Shinya Oda",
+    "arcana": "Tower",
+    "kind": "outing",
+    "title": "Tokyo Destinyland",
+    "location": "Maihama",
+    "requires": [
+      "Asakusa outing done first",
+      "Rank 6 on 10/10, 10/30 or 11/3 — or Rank 9 on 11/3",
+      "Sunday or holiday"
+    ],
+    "gift": "Balloons",
+    "prompts": [
+      {
+        "choices": [
+          {
+            "index": 3,
+            "text": "Coming alone isn’t bad.",
+            "w": 3,
+            "wo": null
+          }
+        ]
+      }
+    ],
+    "partial": true,
+    "sources": [
+      "aqiu-events",
+      "aqiu-ace",
+      "legacy"
+    ]
+  }
+]

@@ -40,6 +40,13 @@ self.addEventListener("fetch", (event) => {
    const url = new URL(request.url);
    if (url.origin !== self.location.origin) return;
 
+   // The update beacon must always come from the network. Caching it would mean
+   // the app compares its version against its own frozen copy and never updates.
+   if (url.pathname.endsWith("/version.json")) {
+      event.respondWith(fetch(request, { cache: "no-store" }));
+      return;
+   }
+
    // Navigations go network-first so a redeploy is picked up on the next launch,
    // with the cached shell as the offline fallback.
    if (request.mode === "navigate") {

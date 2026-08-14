@@ -32,6 +32,70 @@ export interface Confidant {
    ranks: ConfidantRank[];
 }
 
+/**
+ * Everything you can do with a Confidant that is not a rank-up conversation:
+ * hangout-spot outings you start, SNS invitations they send you, study/movie
+ * sessions, Leblanc visits and the fixed trips.
+ */
+export type OutingKind = "invitation" | "outing" | "study" | "movie" | "leblanc" | "trip";
+
+export interface OutingChoice {
+   /** 1-based position in the in-game answer list, where the source records it. */
+   index?: number | null;
+   text: string;
+   /** Points WITH a matching-arcana Persona equipped (the wiki's "W" column). */
+   w: number | null;
+   /** Points WITHOUT one (the "W/O" column). `null` where no source lists it. */
+   wo: number | null;
+   /**
+    * Points this answer also awards to the *other* Confidants in the scene —
+    * the whole reason group outings are worth planning around.
+    */
+   also?: Record<string, number>;
+   /** Branch marker, e.g. "romance only". */
+   note?: string;
+}
+
+export interface OutingPrompt {
+   /** Set when a guest, not the Confidant, delivers the line. */
+   speaker?: string;
+   prompt?: string;
+   choices: OutingChoice[];
+}
+
+export interface Outing {
+   id: string;
+   /** Display name — must match a `Confidant.name`. */
+   confidant: string;
+   arcana: string;
+   kind: OutingKind;
+   title: string;
+   location?: string;
+   /** Calendar date the event happens, for fixed events. */
+   date?: string;
+   /** Date the SNS invite arrives — miss it and the event is gone. */
+   invitedOn?: string;
+   time?: string;
+   /** Other Confidants who show up. */
+   with?: string[];
+   requires?: string[];
+   rewards?: string[];
+   /** Decoration or accessory received. */
+   gift?: string;
+   note?: string;
+   prompts: OutingPrompt[];
+   /** Only the scoring answers are documented; the other options are unknown. */
+   partial?: boolean;
+   /** Carried over from the old dataset with no corroborating source. */
+   unverified?: boolean;
+   sources?: string[];
+}
+
+export interface JazzClubSkill {
+   date: string;
+   skill: string;
+}
+
 export interface CrosswordItem {
    clue: string;
    answer: string;
@@ -75,12 +139,15 @@ export interface TwinOuting {
 export interface DataContextType {
    confidants: Confidant[];
    negotiations: Negotiation[];
+   outings: Outing[];
    crosswords: CrosswordItem[];
    darts: DartsAnswer[];
    twinOutings: TwinOuting[];
    filteredConfidants: (searchText: string) => Confidant[];
    filteredNegotiations: (searchText: string) => Negotiation[];
    filteredCrosswords: (searchText: string) => CrosswordItem[];
+   filteredOutings: (searchText: string) => Outing[];
+   outingsFor: (confidantName: string) => Outing[];
    isLoading: boolean;
    fusion: FusionEngine;
 }

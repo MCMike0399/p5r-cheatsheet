@@ -25,16 +25,10 @@ export const ConfidantRank = ({ rank, highlightQuery, arcanaMatch }: ConfidantRa
       setOpenResponses(newState);
    };
 
-   const isHangout = rank.rank.startsWith("Hangout:");
-
    return (
       <div className="mb-4">
-         <div
-            className={`flex justify-between items-center mb-2 p-3 clip-angular-sm border-l-4 ${
-               isHangout ? "bg-p5-ink border-blue-600" : "bg-p5-ink border-p5-red"
-            }`}
-         >
-            <h3 className={`p5-heading text-base ${isHangout ? "text-blue-400" : "text-p5-red-bright"}`}>
+         <div className="flex justify-between items-center mb-2 p-3 clip-angular-sm border-l-4 bg-p5-ink border-p5-red">
+            <h3 className="p5-heading text-base text-p5-red-bright">
                <HighlightText text={rank.rank} query={highlightQuery} />
             </h3>
             <button

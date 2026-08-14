@@ -12,10 +12,12 @@ Persona 5 Royal cheatsheet web app — a gaming guide providing confidant dialog
 bun install              # Install dependencies
 bun dev                  # Hot-reload dev server
 bun run build            # Production build to dist/
-bun run publish          # Build + deploy to GitHub Pages
+bun run bump             # Patch-bump the version in package.json (also :minor, :major)
+bun run publish          # Bump + build + deploy to GitHub Pages
+bun run publish:same     # Redeploy without bumping
 ```
 
-No test runner or linter is configured.
+No test runner or linter is configured. Type-check with `bunx tsc --noEmit`.
 
 ## Architecture
 
@@ -32,6 +34,20 @@ from the HTML, and these need stable URLs. All paths are relative because the si
 served from a GitHub Pages subpath. `build.ts` stamps a build id into `sw.js` so each
 deploy gets a fresh cache.
 
+**Versioning & auto-update:** `package.json`'s `version` is the single source of truth.
+`build.ts` bakes it into the bundle (`__APP_VERSION__` / `__BUILD_ID__` defines, read
+through `src/version.ts`) *and* writes the same values to `dist/version.json`.
+`useVersionCheck` polls that file every 15 minutes — paused while the tab is hidden,
+re-run on focus — and `UpdateBanner` offers a one-tap reload. Three things this
+depends on, all easy to break:
+
+- `sw.js` must never cache `version.json`, or a stale copy makes the app compare
+  against itself and never update.
+- `bun run publish` bumps the patch version first. A deploy that reuses a version
+  tells nobody to refresh.
+- Reading `__APP_VERSION__` directly throws under `bun dev` (no `define` there) —
+  always go through `src/version.ts`, which guards with `typeof`.
+
 **UI structure:** Modular component architecture. No React Router — tab-based navigation with state managed in `AppContent.tsx`.
 
 **Key component hierarchy:**
@@ -42,10 +58,15 @@ App (src/App.tsx) → DataProvider → AppContent (src/AppContent.tsx)
   └── Content (routed by activeTab state)
       ├── HomeScreen (home/)
       ├── ConfidantGrid → ConfidantCard → ConfidantView (confidants/)
+      ├── OutingsScreen → OutingCard / JazzClub (outings/)
       ├── NegotiationsListView (negotiations/)
       ├── FusionScreen → PersonaSearch / FusionGraph (fusion/)
       └── CrosswordList / DartsList / TwinOutingsList (misc/)
 ```
+
+`ConfidantView` also renders that confidant's `OutingCard`s below the ranks, so the
+card component has to work in both a per-confidant and an all-confidants context
+(`showConfidant` prop).
 
 `BottomTabBar` is mobile-only; from `lg` up `SideNav` takes over. Both read the
 shared tab list in `components/layout/tabs.ts` — add a tab there, not in each nav.
@@ -60,12 +81,13 @@ shared tab list in `components/layout/tabs.ts` — add a tab there, not in each 
 
 **Data:** Static JSON/TS files loaded via imports, served through React Context.
 - `src/data/confidants/*.json` — 20 confidant dialogue trees (one file per confidant)
-- `src/data/hangouts.ts` — extra hangout ranks merged in by the loader, **keyed by display name**; renaming a confidant means updating this key too or its hangouts silently vanish
+- `src/data/outings.json` — hangout outings, SNS invitations, study/movie/Leblanc events and trips, **keyed by confidant display name**; renaming a confidant means updating `confidant`, `with[]` and every `also{}` key or those records silently detach
+- `src/data/jazzClub.ts` — Kichijoji Jazz Club drink effects and Sunday skill calendar
 - `src/data/negotiation.json` — Shadow negotiation Q&A per personality type (gloomy, irritable, timid, upbeat)
 - `src/data/fusion/*.json` — persona compendium, arcana chart, special/treasure recipes, warden requests
 - `src/data/{crosswords,darts,twinOutings}.ts` — minigame reference data
 
-**Two data conventions that are easy to break:**
+**Three data conventions that are easy to break:**
 
 1. Confidant `values[]` store points **with** a matching-arcana Persona equipped. The
    index-aligned optional `wo[]` array stores the points **without** one (`null` where
@@ -73,6 +95,12 @@ shared tab list in `components/layout/tabs.ts` — add a tab there, not in each 
    tag (`+0(ROMANCE)`, `+3END`), so a regex anchored on `\+(\d+)$` silently fails.
 2. Negotiation answers may carry `unconfirmed: Personality[]`, marking outcomes never
    verified for Royal. Render those visibly distinct; do not present them as facts.
+3. Outings use the same two point columns under different keys (`w` / `wo`, not
+   `values`/`wo`) — convert with `utils/outing.ts#asParsed` rather than reimplementing
+   the best-answer maths. Two flags must stay visible in the UI: `partial` (only the
+   scoring answers are documented) and `unverified` (no source corroborates it).
+   `choices[].also` is the cross-confidant payout in group scenes and is the main
+   reason this dataset exists — don't drop it when reshaping records.
 
 Provenance and corrections: `docs/audits/`.
 

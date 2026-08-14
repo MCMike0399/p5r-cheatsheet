@@ -134,6 +134,14 @@ if (existsSync(outdir)) {
 
 const start = performance.now();
 
+// ─── Version stamp ────────────────────────────────────────────────────────────
+// One value, baked into the bundle *and* written to dist/version.json. The running
+// app polls that file and compares it to its own baked-in copy, which is how a
+// phone that already has the PWA installed finds out a new build exists.
+const pkg = (await Bun.file(path.join(process.cwd(), "package.json")).json()) as { version: string };
+const appVersion = pkg.version;
+const buildId = Date.now().toString(36);
+
 // Scan for all HTML files in the project
 const entrypoints = [...new Bun.Glob("**.html").scanSync("src")]
   .map(a => path.resolve("src", a))
@@ -150,6 +158,8 @@ const result = await build({
   sourcemap: "linked",
   define: {
     "process.env.NODE_ENV": JSON.stringify("production"),
+    __APP_VERSION__: JSON.stringify(appVersion),
+    __BUILD_ID__: JSON.stringify(buildId),
   },
   ...cliConfig, // Merge in any CLI-provided options
 });
@@ -161,7 +171,6 @@ const result = await build({
 // HTML here. Doing it post-build (rather than in src/index.html) keeps them out
 // of the bundler's resolution graph, where the paths would not resolve.
 const publicDir = path.join(process.cwd(), "public");
-const buildId = Date.now().toString(36);
 
 if (existsSync(publicDir)) {
   const staticFiles = [...new Bun.Glob("**/*").scanSync(publicDir)];
@@ -179,6 +188,14 @@ if (existsSync(publicDir)) {
   }
   console.log(`📦 Copied ${staticFiles.length} static file(s) from public/`);
 }
+
+// The update beacon. Deliberately not content-hashed and excluded from the
+// service worker cache — a stale copy here would mean clients never update.
+await Bun.write(
+  path.join(outdir, "version.json"),
+  JSON.stringify({ version: appVersion, buildId, builtAt: new Date().toISOString() }, null, 2) + "\n"
+);
+console.log(`🔖 version.json → ${appVersion} (build ${buildId})`);
 
 // All paths stay relative — the app is served from a GitHub Pages subpath.
 const PWA_HEAD = `    <link rel="manifest" href="./manifest.webmanifest" />

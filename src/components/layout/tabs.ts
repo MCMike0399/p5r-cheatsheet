@@ -1,4 +1,4 @@
-import { BookOpen, Combine, Home, MessageSquare, Users, type LucideIcon } from "lucide-react";
+import { BookOpen, CalendarHeart, Combine, Home, MessageSquare, Users, type LucideIcon } from "lucide-react";
 
 export interface TabDef {
    id: string;
@@ -12,6 +12,7 @@ export interface TabDef {
 export const TABS: TabDef[] = [
    { id: "home", label: "Home", longLabel: "Home", Icon: Home },
    { id: "confidants", label: "Confidants", longLabel: "Confidants", Icon: Users },
+   { id: "outings", label: "Outings", longLabel: "Outings & Invites", Icon: CalendarHeart },
    { id: "negotiations", label: "Negotiate", longLabel: "Negotiations", Icon: MessageSquare },
    { id: "fusion", label: "Fusion", longLabel: "Persona Fusion", Icon: Combine },
    { id: "misc", label: "Misc", longLabel: "Misc & Extras", Icon: BookOpen },

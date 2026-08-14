@@ -1,8 +1,8 @@
 # P5R Cheatsheet
 
-A Persona 5 Royal field guide — confidant dialogue answers, shadow negotiation
-tables, persona fusion, crosswords and minigames. Built with Bun, React 19 and
-Tailwind 4. Installable as a PWA and fully usable offline.
+A Persona 5 Royal field guide — confidant dialogue answers, outings and invitations,
+shadow negotiation tables, persona fusion, crosswords and minigames. Built with Bun,
+React 19 and Tailwind 4. Installable as a PWA and fully usable offline.
 
 ## Development
 
@@ -10,7 +10,9 @@ Tailwind 4. Installable as a PWA and fully usable offline.
 bun install              # install dependencies
 bun dev                  # hot-reload dev server
 bun run build            # production build to dist/
-bun run publish          # build + deploy to GitHub Pages
+bun run bump             # patch-bump the version (also bump:minor, bump:major)
+bun run publish          # bump + build + deploy to GitHub Pages
+bun run publish:same     # redeploy without bumping
 ```
 
 No test runner or linter is configured. Type-check with `bunx tsc --noEmit`.
@@ -30,8 +32,32 @@ badged **Varies**.
 carried over from vanilla Persona 5 and have never been confirmed for Royal. Those
 render dimmed and dashed with a `?` — treat them as a best guess, not a fact.
 
-See [`docs/audits/2026-08-data-refresh.md`](docs/audits/2026-08-data-refresh.md) for
-provenance and the full list of corrections.
+**Outings carry two more flags.** *Best answers only* means the sources record just
+the scoring lines for that scene, so anything not listed is worth 0. *Unverified*
+means the entry survives from the old dataset with no corroborating source.
+
+See [`docs/audits/2026-08-data-refresh.md`](docs/audits/2026-08-data-refresh.md) and
+[`docs/audits/2026-08-outings.md`](docs/audits/2026-08-outings.md) for provenance and
+the full list of corrections.
+
+## Outings & invitations
+
+The Outings tab is the calendar side of the game: which Confidant texts you on which
+day, where they take you, what answer scores, and — the part worth planning around —
+which scenes put two or three Confidants in the same afternoon so one answer advances
+several bonds at once. Answers that pay a second Confidant show a chip saying so.
+
+Reply to an invitation immediately and that event's points are multiplied by 1.2.
+Entering the Metaverse on the invite day usually cancels the text, and the women stop
+inviting you once a platonic bond reaches Rank 9.
+
+## Updates
+
+The version in `package.json` is baked into each build and written to
+`dist/version.json`. A running app polls that file and offers a one-tap reload when a
+newer build appears — which matters because this is a PWA people leave installed on a
+phone for weeks. `bun run publish` bumps the patch version automatically, so every
+deploy is something clients can notice.
 
 ## Installing on iPhone
 
@@ -42,14 +68,14 @@ The app is a PWA, so it gets a real home-screen icon and runs without browser ch
 3. Choose **Add to Home Screen**, then **Add**.
 
 It caches itself on first load, so it works with no signal — handy next to a console.
-After a redeploy, launching the app fetches the new version; reopen it once to pick
-up the update.
+When a new version is deployed, the app notices within a few minutes (or as soon as
+you switch back to it) and offers an **Update** button.
 
 ## Layout
 
 - **Mobile** — bottom tab bar, single column.
 - **Desktop** (`lg` and up) — persistent sidebar, multi-column content.
-  Keyboard: `⌘K` or `/` focuses search, `1`–`5` switch tabs, `Esc` clears/goes back.
+  Keyboard: `⌘K` or `/` focuses search, `1`–`6` switch tabs, `Esc` clears/goes back.
 
 ## PWA assets
 

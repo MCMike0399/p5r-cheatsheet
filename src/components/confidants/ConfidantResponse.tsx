@@ -1,7 +1,7 @@
 import { ChevronDown, ChevronUp, Star, TriangleAlert } from "lucide-react";
 import type { ConfidantResponse as ConfidantResponseType } from "../../types";
 import { HighlightText } from "../../utils/highlight";
-import { bestDiffers, bestIndices, parseResponse, pointsFor } from "../../utils/choice";
+import { bestDiffers, bestIndices, parseResponse, pointColor, pointsFor } from "../../utils/choice";
 
 interface ConfidantResponseProps {
    response: ConfidantResponseType;
@@ -11,14 +11,6 @@ interface ConfidantResponseProps {
    /** Whether a matching-arcana Persona is assumed equipped (switches point column). */
    arcanaMatch: boolean;
 }
-
-const pointColor = (points: number | null): string => {
-   if (points === null) return "text-p5-muted";
-   if (points >= 3) return "text-green-400";
-   if (points === 2) return "text-yellow-400";
-   if (points === 1) return "text-yellow-600";
-   return "text-p5-muted";
-};
 
 const tagClass = (tag: string): string => {
    if (tag.includes("ROMANCE")) return "bg-pink-500/15 text-pink-300 border-pink-400/30";

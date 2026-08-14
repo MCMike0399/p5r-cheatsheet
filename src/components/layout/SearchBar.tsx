@@ -5,7 +5,7 @@ interface SearchBarProps {
    searchText: string;
    onSearchChange: (text: string) => void;
    onClear: () => void;
-   resultCounts?: { confidants: number; negotiations: number; crosswords: number } | null;
+   resultCounts?: { confidants: number; outings: number; negotiations: number; crosswords: number } | null;
 }
 
 export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
@@ -13,6 +13,7 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
       const chips = resultCounts
          ? ([
               ["Confidants", resultCounts.confidants],
+              ["Outings", resultCounts.outings],
               ["Negotiations", resultCounts.negotiations],
               ["Crosswords", resultCounts.crosswords],
            ] as const).filter(([, count]) => count > 0)

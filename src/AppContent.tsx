@@ -3,6 +3,7 @@ import { useData } from "./context/DataContext";
 import { useSearch } from "./hooks/useSearch";
 import { SearchBar } from "./components/layout/SearchBar";
 import { BottomTabBar } from "./components/layout/BottomTabBar";
+import { UpdateBanner } from "./components/layout/UpdateBanner";
 import { SideNav } from "./components/layout/SideNav";
 import { TABS } from "./components/layout/tabs";
 import { HomeScreen } from "./components/home/HomeScreen";
@@ -13,7 +14,11 @@ import { CrosswordList } from "./components/misc/CrosswordList";
 import { DartsList } from "./components/misc/DartsList";
 import { TwinOutingsList } from "./components/misc/TwinOutingsList";
 import { FusionScreen } from "./components/fusion/FusionScreen";
+import { OutingsScreen } from "./components/outings/OutingsScreen";
+import { OutingCard } from "./components/outings/OutingCard";
 import { SectionHeading } from "./components/ui/SectionHeading";
+import { usePersistedState } from "./hooks/usePersistedState";
+import { byDate } from "./utils/outing";
 
 const SEARCH_MIN = 2;
 
@@ -25,36 +30,46 @@ export const AppContent = () => {
    const {
       confidants,
       negotiations,
+      outings,
       crosswords,
       darts,
       twinOutings,
       filteredConfidants,
       filteredNegotiations,
       filteredCrosswords,
+      filteredOutings,
       isLoading,
    } = useData();
 
    const { searchText, debouncedText, setSearchText, clearSearch } = useSearch(150);
+   const [arcanaMatch] = usePersistedState<boolean>("p5r.arcanaMatch", true);
 
    const confResults = debouncedText.length >= SEARCH_MIN ? filteredConfidants(debouncedText) : [];
    const negResults = debouncedText.length >= SEARCH_MIN ? filteredNegotiations(debouncedText) : [];
    const crossResults = debouncedText.length >= SEARCH_MIN ? filteredCrosswords(debouncedText) : [];
+   const outingResults = debouncedText.length >= SEARCH_MIN ? filteredOutings(debouncedText).sort(byDate) : [];
    const isSearching = debouncedText.length >= SEARCH_MIN;
 
    const resultCounts = isSearching
-      ? { confidants: confResults.length, negotiations: negResults.length, crosswords: crossResults.length }
+      ? {
+           confidants: confResults.length,
+           outings: outingResults.length,
+           negotiations: negResults.length,
+           crosswords: crossResults.length,
+        }
       : null;
 
    // Auto-tab-switch when only one category matches
    useEffect(() => {
       if (!isSearching) return;
-      const hasConf = confResults.length > 0;
-      const hasNeg = negResults.length > 0;
-      const hasCross = crossResults.length > 0;
+      const hits = [confResults.length, outingResults.length, negResults.length, crossResults.length];
+      const onlyOne = hits.filter((count) => count > 0).length === 1;
+      if (!onlyOne) return;
 
-      if (hasConf && !hasNeg && !hasCross) setActiveTab("confidants");
-      else if (hasNeg && !hasConf && !hasCross) setActiveTab("negotiations");
-      else if (hasCross && !hasConf && !hasNeg) setActiveTab("misc");
+      if (confResults.length > 0) setActiveTab("confidants");
+      else if (outingResults.length > 0) setActiveTab("outings");
+      else if (negResults.length > 0) setActiveTab("negotiations");
+      else if (crossResults.length > 0) setActiveTab("misc");
    }, [debouncedText]);
 
    const focusSearch = useCallback(() => {
@@ -106,6 +121,7 @@ export const AppContent = () => {
 
    const dataCounts = {
       confidants: confidants.length,
+      outings: outings.length,
       negotiations: negotiations.length,
       crosswords: crosswords.length,
    };
@@ -121,7 +137,11 @@ export const AppContent = () => {
 
       // Search results
       if (isSearching) {
-         const noResults = confResults.length === 0 && negResults.length === 0 && crossResults.length === 0;
+         const noResults =
+            confResults.length === 0 &&
+            negResults.length === 0 &&
+            crossResults.length === 0 &&
+            outingResults.length === 0;
 
          return (
             <div className="p-3">
@@ -145,6 +165,22 @@ export const AppContent = () => {
                                  highlightQuery={debouncedText}
                               />
                            ))}
+                        </div>
+                     )}
+                     {outingResults.length > 0 && (
+                        <div className="mb-6">
+                           <SectionHeading count={outingResults.length}>Outings</SectionHeading>
+                           <div className="space-y-2">
+                              {outingResults.map((outing) => (
+                                 <OutingCard
+                                    key={outing.id}
+                                    outing={outing}
+                                    arcanaMatch={arcanaMatch}
+                                    highlightQuery={debouncedText}
+                                    showConfidant
+                                 />
+                              ))}
+                           </div>
                         </div>
                      )}
                      {negResults.length > 0 && (
@@ -191,6 +227,9 @@ export const AppContent = () => {
                   />
                </div>
             );
+
+         case "outings":
+            return <OutingsScreen />;
 
          case "negotiations":
             return (
@@ -267,6 +306,7 @@ export const AppContent = () => {
          </div>
 
          <BottomTabBar activeTab={activeTab} setActiveTab={setActiveTab} clearSearch={clearSearch} />
+         <UpdateBanner />
       </div>
    );
 };

@@ -1,5 +1,5 @@
 import { useState, useEffect, createContext, useContext, type ReactNode } from "react";
-import type { Confidant, Negotiation, CrosswordItem, DataContextType } from "../types";
+import type { Confidant, Negotiation, CrosswordItem, DataContextType, Outing } from "../types";
 import { loadData } from "../data/loader";
 import { crosswordData } from "../data/crosswords";
 import { dartsData } from "../data/darts";
@@ -13,12 +13,14 @@ const SEARCH_MIN = 2;
 export const DataProvider = ({ children }: { children: ReactNode }) => {
    const [confidants, setConfidants] = useState<Confidant[]>([]);
    const [negotiations, setNegotiations] = useState<Negotiation[]>([]);
+   const [outings, setOutings] = useState<Outing[]>([]);
    const [isLoading, setIsLoading] = useState<boolean>(true);
 
    useEffect(() => {
       const data = loadData();
       setConfidants(data.confidants);
       setNegotiations(data.negotiations);
+      setOutings(data.outings);
       setIsLoading(false);
    }, []);
 
@@ -63,6 +65,25 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
       });
    };
 
+   const outingsFor = (confidantName: string): Outing[] =>
+      outings.filter((outing) => outing.confidant === confidantName);
+
+   const filteredOutings = (searchText: string): Outing[] => {
+      if (!searchText || searchText.length < SEARCH_MIN) return [];
+
+      const needle = searchText.toLowerCase();
+      const hit = (value?: string) => !!value && value.toLowerCase().includes(needle);
+
+      return outings.filter((outing) => {
+         if (hit(outing.confidant) || hit(outing.title) || hit(outing.location) || hit(outing.gift)) return true;
+         if (outing.date === searchText || hit(outing.note)) return true;
+         if (outing.with?.some(hit) || outing.rewards?.some(hit) || outing.requires?.some(hit)) return true;
+         return outing.prompts.some(
+            (prompt) => hit(prompt.prompt) || prompt.choices.some((choice) => hit(choice.text))
+         );
+      });
+   };
+
    const filteredCrosswords = (searchText: string): CrosswordItem[] => {
       if (!searchText || searchText.length < SEARCH_MIN) return [];
 
@@ -78,12 +99,15 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
          value={{
             confidants,
             negotiations,
+            outings,
             crosswords: crosswordData,
             darts: dartsData,
             twinOutings: twinOutingsData,
             filteredConfidants,
             filteredNegotiations,
             filteredCrosswords,
+            filteredOutings,
+            outingsFor,
             isLoading,
             fusion: fusionEngine,
          }}

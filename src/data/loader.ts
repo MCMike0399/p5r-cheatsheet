@@ -1,7 +1,6 @@
-import type { Confidant, Negotiation, RawConfidantRank } from "../types";
+import type { Confidant, Negotiation, Outing, RawConfidantRank } from "../types";
 
 type RawNegotiation = Omit<Negotiation, "id">;
-import { getHangoutsForConfidant } from "./hangouts";
 
 import AnnTakamaki from "./confidants/Ann_Takamaki.json";
 import ChihayaMifune from "./confidants/Chihaya_Mifune.json";
@@ -24,6 +23,7 @@ import YusukeKitagawa from "./confidants/Yusuke_Kitagawa.json";
 import YuukiMishima from "./confidants/Yuuki_Mishima.json";
 import Morgana from "./confidants/Morgana.json";
 import NegotiationData from "./negotiation.json";
+import OutingData from "./outings.json";
 
 const confidantFiles = [
    { name: "Ann Takamaki", shortName: "Ann", arcana: "Lovers", data: AnnTakamaki as RawConfidantRank[] },
@@ -48,13 +48,13 @@ const confidantFiles = [
    { name: "Yuuki Mishima", shortName: "Mishima", arcana: "Moon", data: YuukiMishima as RawConfidantRank[] },
 ];
 
-export const loadData = (): { confidants: Confidant[]; negotiations: Negotiation[] } => {
+export const loadData = (): { confidants: Confidant[]; negotiations: Negotiation[]; outings: Outing[] } => {
    const confidants = confidantFiles.map((confidant, index) => ({
       id: (index + 1).toString(),
       name: confidant.name,
       shortName: confidant.shortName,
       arcana: confidant.arcana,
-      ranks: [...confidant.data, ...getHangoutsForConfidant(confidant.name)],
+      ranks: confidant.data,
    }));
 
    // JSON imports widen the `unconfirmed` string literals to string[], so the
@@ -64,5 +64,8 @@ export const loadData = (): { confidants: Confidant[]; negotiations: Negotiation
       id: (index + 1).toString(),
    }));
 
-   return { confidants, negotiations };
+   // Same widening problem for `kind`, which is a literal union.
+   const outings = OutingData as unknown as Outing[];
+
+   return { confidants, negotiations, outings };
 };

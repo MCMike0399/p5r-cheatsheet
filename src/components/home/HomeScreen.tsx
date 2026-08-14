@@ -1,13 +1,15 @@
-import { Search, Users, MessageSquare, BookOpen, Combine } from "lucide-react";
+import { Search, Users, MessageSquare, BookOpen, CalendarHeart, Combine } from "lucide-react";
+import { APP_VERSION } from "../../version";
 
 interface HomeScreenProps {
    setActiveTab: (tab: string) => void;
    focusSearch: () => void;
-   dataCounts: { confidants: number; negotiations: number; crosswords: number; fusion?: number };
+   dataCounts: { confidants: number; outings: number; negotiations: number; crosswords: number; fusion?: number };
 }
 
 const quickLinks = [
    { tab: "confidants", label: "Confidants", Icon: Users, countKey: "confidants" as const },
+   { tab: "outings", label: "Outings", Icon: CalendarHeart, countKey: "outings" as const },
    { tab: "negotiations", label: "Negotiate", Icon: MessageSquare, countKey: "negotiations" as const },
    { tab: "fusion", label: "Fusion", Icon: Combine, countKey: "fusion" as const },
    { tab: "misc", label: "Misc", Icon: BookOpen, countKey: "crosswords" as const },
@@ -21,7 +23,9 @@ export const HomeScreen = ({ setActiveTab, focusSearch, dataCounts }: HomeScreen
             <h1 className="p5-heading text-3xl text-p5-white">
                <span className="text-p5-red">P5R</span> Cheatsheet
             </h1>
-            <p className="text-p5-muted text-sm mt-1">Phantom Thieves field guide</p>
+            <p className="text-p5-muted text-sm mt-1">
+               Phantom Thieves field guide <span className="text-p5-muted/60 tabular-nums">· v{APP_VERSION}</span>
+            </p>
          </header>
 
          {/* Search prompt card */}
@@ -41,7 +45,7 @@ export const HomeScreen = ({ setActiveTab, focusSearch, dataCounts }: HomeScreen
          </button>
 
          {/* Quick-link grid */}
-         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {quickLinks.map(({ tab, label, Icon, countKey }) => {
                const count = dataCounts[countKey];
                return (
