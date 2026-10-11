@@ -31,7 +31,7 @@ const OutcomeChip = ({
    <div
       title={
          unconfirmed
-            ? "Unverified for Royal — carried over from the original Persona 5 and may not match in-game"
+            ? "Uncertain for Royal — unverified or conflicting source reports; may not match in-game"
             : undefined
       }
       className={`inline-flex w-full min-w-[3.5rem] flex-col items-center justify-center px-2 py-1 rounded border ${outcomeChipClass(
@@ -131,8 +131,8 @@ export const NegotiationView = ({ negotiation, highlightQuery }: NegotiationView
 
          {hasUnconfirmed && (
             <p className="mt-3 text-[11px] text-p5-muted">
-               <span className="text-amber-300 font-bold">?</span> = unverified for Royal (carried over from the
-               original Persona 5) — treat these as a best guess.
+               <span className="text-amber-300 font-bold">?</span> = unverified or conflicting Royal reports — treat
+               these as a best guess.
             </p>
          )}
       </div>

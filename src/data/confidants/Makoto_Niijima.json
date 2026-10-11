@@ -594,11 +594,29 @@
         ]
       },
       {
-        "response": "Followup",
+        "response": "Followup (Friendship)",
         "values": [
-          "No problem at all. / I'd do anything for you. +2",
-          "Man, that got tense. / Were you scared? +0",
-          "You could always slap me too. / No big deal. +0"
+          "No problem at all. +2",
+          "Man, that got tense. +0",
+          "You could always slap me too. +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Followup (Romance)",
+        "values": [
+          "I'd do anything for you. +2",
+          "Were you scared? +0",
+          "No big deal. +2"
+        ],
+        "wo": [
+          1,
+          0,
+          1
         ]
       }
     ]

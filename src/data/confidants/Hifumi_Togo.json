@@ -3,6 +3,76 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "Can you teach me shogi? +0",
+          "Can I be your student? +0",
+          "I want to be a pro. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I admire you. +0",
+          "I want to play like you. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I don't know how to play. +0",
+          "Fine with me. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "Concede? +0",
+          "I can still keep going. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "Sorry I'm a beginner. +0",
+          "You were different too. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 6",
+        "values": [
+          "Sounds good to me. +0",
+          "Bring it on! +0",
+          "I'm scared... +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
           "Sure. +2",
@@ -24,12 +94,12 @@
         "response": "Response 1",
         "values": [
           "That’s interesting.+2",
-          "I like that attitude change. +0",
+          "I like the attitude change. +0",
           "It’s a bit scary. +0"
         ],
         "wo": [
           1,
-          null,
+          0,
           0
         ]
       },
@@ -109,14 +179,14 @@
       {
         "response": "Response 1",
         "values": [
-          "I don’t mind.+2",
+          "I didn't mind. +2",
           "She has a bad vibe. +0",
           "Must’ve been the katsu curry.+2"
         ],
         "wo": [
-          null,
+          1,
           0,
-          null
+          1
         ]
       },
       {
@@ -391,23 +461,44 @@
       {
         "response": "Response 3",
         "values": [
-          "I want to become stronger. +0END",
+          "I want to become stronger. +0(PLATONIC)",
           "I want to stay by your side. +0(ROMANCE)"
+        ],
+        "wo": [
+          0,
+          null
         ]
       },
       {
         "response": "Response 4",
         "values": [
           "I want us to date. +0(ROMANCE)",
-          "We’ll be friends forever. +0"
+          "We’ll be friends forever. +0(PLATONIC)"
+        ],
+        "wo": [
+          null,
+          0
         ]
       },
       {
-        "response": "Followup",
+        "response": "Followup (Romance)",
         "values": [
           "Anything for you. +2",
           "It was all a big coincidence. +2",
           "It was love at first sight. +2"
+        ],
+        "wo": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "response": "Followup (Friendship)",
+        "values": [
+          "That's a great way to see it. +2",
+          "You're overthinking it. +2",
+          "Let's win the next one. +2"
         ],
         "wo": [
           1,

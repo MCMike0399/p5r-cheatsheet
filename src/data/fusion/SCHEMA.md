@@ -20,12 +20,12 @@ across all files (e.g. `"Jack Frost"`, `"Ame-no-Uzume"`, `"King Frost"`).
 ```jsonc
 [
    { "name": "Pixie", "arcana": "Lovers", "level": 2 },
-   { "name": "Jack Frost", "arcana": "Magician", "level": 19 },
-   { "name": "King Frost", "arcana": "Emperor", "level": 45, "special": true },
-   { "name": "Black Frost", "arcana": "Fool", "level": 38, "special": true },
-   { "name": "Regent", "arcana": "Star", "level": 9, "treasure": true },
-   { "name": "Satanael", "arcana": "World", "level": 99, "max": true },
-   { "name": "Raphael", "arcana": "Fool", "level": 85, "dlc": true }
+   { "name": "Jack Frost", "arcana": "Magician", "level": 11 },
+   { "name": "King Frost", "arcana": "Emperor", "level": 61 },
+   { "name": "Black Frost", "arcana": "Fool", "level": 67, "special": true },
+   { "name": "Regent", "arcana": "Emperor", "level": 10, "treasure": true },
+   { "name": "Satanael", "arcana": "Fool", "level": 95, "special": true, "max": true },
+   { "name": "Ariadne", "arcana": "Fortune", "level": 30, "dlc": true }
 ]
 ```
 
@@ -34,8 +34,10 @@ Field rules:
 - `level` = base/registration level (integer).
 - `special: true` → made only by an exact recipe (goes in `specialRecipes.json`).
 - `treasure: true` → treasure demon; never a normal fusion result.
-- `dlc: true` → DLC persona; never fused.
-- `max: true` → story/locked top persona; not a normal fusion result.
+- `dlc: true` → DLC persona; can be summoned or fused when its DLC is enabled.
+  The current engine excludes DLC results; that is an implementation limitation.
+- `max: true` → max-confidant/top persona, plus the story-locked Satanael.
+  This flag does not exclude ordinary fusion once the relevant requirement is met.
 - Omit a flag when false (don't write `"special": false`).
 
 ## `fusionChart.json` → `FusionChart`  (owner: P-DATA-CHART)
@@ -46,8 +48,8 @@ down). This is the standard P5R 2-persona arcana combination table.
 
 ```jsonc
 {
-   "Fool":     { "Fool": "Fool", "Magician": "Hierophant", "Priestess": "Emperor", "...": "..." },
-   "Magician": { "Fool": "Hierophant", "Magician": "Magician", "...": "..." }
+   "Fool":     { "Fool": "Fool", "Magician": "Death", "Priestess": "Moon", "...": "..." },
+   "Magician": { "Fool": "Death", "Magician": "Magician", "...": "..." }
 }
 ```
 
@@ -59,8 +61,8 @@ MUST match a `name` in `personas.json`.
 
 ```jsonc
 [
-   { "result": "Black Frost", "ingredients": ["Jack Frost", "Pyro Jack", "King Frost"] },
-   { "result": "Ariadne",     "ingredients": ["Hua Po", "Anzu", "Kushinada"] }
+   { "result": "Black Frost", "ingredients": ["Jack-o'-Lantern", "Jack Frost", "King Frost"] },
+   { "result": "Alice",       "ingredients": ["Belial", "Nebiros"] }
 ]
 ```
 
@@ -73,8 +75,8 @@ requests differ from vanilla P5).
 
 ```jsonc
 [
-   { "rank": 1, "persona": "Bicorn",     "reward": "..." },
-   { "rank": 2, "persona": "Berith",     "reward": "..." }
+   { "rank": 1, "persona": "Jack Frost",  "reward": "Group Guillotine", "note": "Must know Mabufu" },
+   { "rank": 2, "persona": "Ame-no-Uzume", "reward": "", "note": "Must know Frei" }
 ]
 ```
 

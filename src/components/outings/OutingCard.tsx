@@ -153,15 +153,22 @@ export const OutingCard = ({ outing, arcanaMatch, highlightQuery, showConfidant 
                                  </span>
                               )}
                               {choice.also &&
-                                 Object.entries(choice.also).map(([name, points]) => (
-                                    <span
-                                       key={name}
-                                       title={`This answer also gives ${name} +${points}`}
-                                       className="ml-2 px-1.5 py-0.5 rounded border border-sky-400/30 bg-sky-500/10 text-sky-300 text-[10px] font-semibold"
-                                    >
-                                       {name} +{points}
-                                    </span>
-                                 ))}
+                                 Object.entries(choice.also).map(([name, withPoints]) => {
+                                    const points = arcanaMatch ? withPoints : choice.alsoWo?.[name];
+                                    return (
+                                       <span
+                                          key={name}
+                                          title={
+                                             points === undefined
+                                                ? `Points without ${name}'s matching Persona are unknown; with one: +${withPoints}`
+                                                : `This answer also gives ${name} +${points} ${arcanaMatch ? "with" : "without"} their matching Persona`
+                                          }
+                                          className="inline-flex ml-2 px-1.5 py-0.5 rounded border border-sky-400/30 bg-sky-500/10 text-sky-300 text-[10px] font-semibold"
+                                       >
+                                          {name} {points === undefined ? "?" : `+${points}`}
+                                       </span>
+                                    );
+                                 })}
                            </span>
 
                            {shown !== null && (

@@ -54,13 +54,13 @@
         "response": "Followup",
         "values": [
           "Leave it to me. +2",
-          "As long as it's safe... +1",
+          "As long as it's safe... +2",
           "So what's my first job? +3"
         ],
         "wo": [
           1,
           1,
-          2
+          3
         ]
       }
     ]
@@ -133,11 +133,11 @@
       {
         "response": "Response 1",
         "values": [
-          "I know how it feels. +0",
+          "I know how that feels. +0",
           "Is it seriously that hard? +0"
         ],
         "wo": [
-          null,
+          0,
           0
         ]
       },
@@ -212,11 +212,11 @@
       {
         "response": "Response 3",
         "values": [
-          "Hong Kong mafia. +0",
+          "The Hong Kong mafia. +0",
           "A 100 million yen deal. +0"
         ],
         "wo": [
-          null,
+          0,
           0
         ]
       },
@@ -518,23 +518,23 @@
         "values": [
           "That’s great news. +2",
           "I feel bad for him. +0",
-          "Are you sure he’s alive?+3"
+          "Are you sure he's still alive? +3"
         ],
         "wo": [
           1,
           0,
-          null
+          2
         ]
       },
       {
         "response": "Response 2",
         "values": [
           "Who’s Masa? +0",
-          "Will Karou be OK? +0"
+          "Will Kaoru be okay? +0"
         ],
         "wo": [
           0,
-          null
+          0
         ]
       },
       {
@@ -573,12 +573,12 @@
       {
         "response": "Response 6",
         "values": [
-          "Karou is really strong-willed.+3",
+          "Kaoru is really strong-willed. +3",
           "He gets that maturity from you. +2",
           "He’s a cool kid, huh?+3"
         ],
         "wo": [
-          null,
+          3,
           1,
           2
         ]

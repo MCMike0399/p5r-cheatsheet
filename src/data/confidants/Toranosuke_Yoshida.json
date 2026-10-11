@@ -221,12 +221,12 @@
         "response": "Followup",
         "values": [
           "I will.+2",
-          "I'm not sure I can. +0",
+          "I'm not sure if I can. +0",
           "Can't forget your roots.+2"
         ],
         "wo": [
           1,
-          null,
+          0,
           1
         ]
       }
@@ -282,12 +282,12 @@
       {
         "response": "Followup",
         "values": [
-          "I'll keep this in mind.+2",
+          "I'll keep that in mind. +2",
           "Lose sight of who I am? +0",
           "You make quite a case.+2"
         ],
         "wo": [
-          null,
+          1,
           0,
           1
         ]

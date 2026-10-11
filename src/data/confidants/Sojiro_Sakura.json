@@ -216,12 +216,12 @@
       {
         "response": "Response 2",
         "values": [
-          "She was like Futaba? +2",
+          "Was she like Futaba? +2",
           "She wasn't normal, huh?+3",
           "So that's why you're a bachelor? +0"
         ],
         "wo": [
-          null,
+          1,
           2,
           0
         ]
@@ -315,12 +315,12 @@
       {
         "response": "Response 1",
         "values": [
-          "You might be right.+3",
+          "You might be right. +2",
           "That's not true. +0",
           "They're still delicious. +0"
         ],
         "wo": [
-          2,
+          1,
           0,
           0
         ]
@@ -333,7 +333,7 @@
           "Do you want to talk? +0"
         ],
         "wo": [
-          null,
+          0,
           0,
           0
         ]
@@ -387,12 +387,12 @@
         "values": [
           "I didn't do anything wrong. +0",
           "I was just protecting Futaba.+2",
-          "Sorry. +0"
+          "I'm sorry. +0"
         ],
         "wo": [
           0,
           1,
-          null
+          0
         ]
       }
     ]

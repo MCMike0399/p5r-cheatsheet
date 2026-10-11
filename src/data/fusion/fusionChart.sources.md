@@ -16,4 +16,8 @@ This repository is the same authoritative source family referenced in `src/data/
 
 ## Unconfirmed / omitted cells
 
-- **World × non-World arcana**: the source only includes `World + World`. In Persona 5 Royal the World arcana contains only `Satanael`, which is a max/story-locked persona and not a normal fusion result, so the normal arcana chart does not define pairings with other arcana. These cells were **not invented**; the `World` row contains only `"World": "World"`.
+- **World × non-World arcana**: the source only includes `World + World`.
+  In Royal, World contains the DLC personas `Izanagi-no-Okami` and its Picaro
+  variant. `Satanael` belongs to Fool. The source does not define World pairings
+  with other arcana; these cells were **not invented**. The `World` row contains
+  only `"World": "World"`, following the source's diagonal convention.

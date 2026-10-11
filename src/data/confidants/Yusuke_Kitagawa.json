@@ -64,14 +64,14 @@
         ]
       },
       {
-        "response": "Response 6",
+        "response": "Followup",
         "values": [
-          "Thanks. +0",
+          "Thanks. +2",
           "I'll try not to. +2",
           "I'll be asking a lot.+3"
         ],
         "wo": [
-          0,
+          1,
           1,
           2
         ]
@@ -156,12 +156,12 @@
         "values": [
           "You're really giving up? +2",
           "This isn't like you.+3",
-          "Stand up, Ysuke. +0"
+          "Stand up, Yusuke. +0"
         ],
         "wo": [
           1,
           2,
-          null
+          0
         ]
       },
       {

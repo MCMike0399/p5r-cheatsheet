@@ -519,6 +519,9 @@
             "wo": 3,
             "also": {
               "Sadayo Kawakami": 3
+            },
+            "alsoWo": {
+              "Sadayo Kawakami": 3
             }
           },
           {
@@ -527,6 +530,9 @@
             "w": 3,
             "wo": 3,
             "also": {
+              "Sadayo Kawakami": 3
+            },
+            "alsoWo": {
               "Sadayo Kawakami": 3
             }
           }
@@ -946,7 +952,7 @@
         "choices": [
           {
             "index": null,
-            "text": "Don’t get sick again, OK?",
+            "text": "Don't get sick again, okay?",
             "w": 3,
             "wo": null
           }
@@ -956,7 +962,8 @@
     "partial": true,
     "unverified": true,
     "sources": [
-      "legacy"
+      "legacy",
+      "game-dialogue"
     ]
   },
   {
@@ -1092,14 +1099,26 @@
           {
             "index": 1,
             "text": "We're investigating.",
-            "w": null,
-            "wo": 1
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Yuuki Mishima": 2
+            },
+            "alsoWo": {
+              "Yuuki Mishima": 1
+            }
           },
           {
             "index": 2,
             "text": "We're looking for someone.",
-            "w": null,
-            "wo": 1
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Yuuki Mishima": 2
+            },
+            "alsoWo": {
+              "Yuuki Mishima": 1
+            }
           },
           {
             "index": 3,
@@ -1152,9 +1171,12 @@
           {
             "index": 1,
             "text": "That helps.",
-            "w": null,
-            "wo": 2,
+            "w": 0,
+            "wo": 0,
             "also": {
+              "Yusuke Kitagawa": 3
+            },
+            "alsoWo": {
               "Yusuke Kitagawa": 2
             }
           },
@@ -1194,7 +1216,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Yuuki Mishima",
@@ -1226,8 +1249,8 @@
           {
             "index": 1,
             "text": "Let's get cracking.",
-            "w": null,
-            "wo": null
+            "w": 2,
+            "wo": 1
           },
           {
             "index": 2,
@@ -1260,10 +1283,10 @@
           {
             "index": 1,
             "text": "Wow, this is useful information.",
-            "w": null,
+            "w": 3,
             "wo": null,
             "also": {
-              "Hifumi Togo": 2
+              "Hifumi Togo": 3
             }
           },
           {
@@ -1279,7 +1302,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Hifumi Togo"
@@ -1596,8 +1620,8 @@
           {
             "index": 3,
             "text": "A bit of everything!",
-            "w": 2,
-            "wo": null
+            "w": 3,
+            "wo": 2
           }
         ]
       }
@@ -1687,7 +1711,7 @@
             "index": 1,
             "text": "If I can find a good deal.",
             "w": 3,
-            "wo": null
+            "wo": 2
           }
         ]
       }
@@ -1716,8 +1740,8 @@
           {
             "index": 1,
             "text": "There’s no way.",
-            "w": 2,
-            "wo": null
+            "w": 3,
+            "wo": 2
           }
         ]
       }
@@ -2436,15 +2460,24 @@
           {
             "index": 1,
             "text": "It's fine.",
-            "w": null,
-            "wo": null
+            "w": 3,
+            "wo": 3,
+            "also": {
+              "Ichiko Ohya": 2
+            },
+            "alsoWo": {
+              "Ichiko Ohya": 2
+            }
           },
           {
             "index": 2,
             "text": "There's nothing to fear.",
-            "w": null,
-            "wo": null,
+            "w": 3,
+            "wo": 3,
             "also": {
+              "Ichiko Ohya": 2
+            },
+            "alsoWo": {
               "Ichiko Ohya": 2
             }
           }
@@ -2455,7 +2488,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Ichiko Ohya"
@@ -2719,10 +2753,13 @@
           {
             "index": 1,
             "text": "If you like.",
-            "w": null,
-            "wo": null,
+            "w": 0,
+            "wo": 0,
             "also": {
-              "Ichiko Ohya": 2
+              "Ichiko Ohya": 3
+            },
+            "alsoWo": {
+              "Ichiko Ohya": 3
             }
           },
           {
@@ -2734,8 +2771,14 @@
           {
             "index": 3,
             "text": "What's it worth to you?",
-            "w": null,
-            "wo": null
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Ichiko Ohya": 2
+            },
+            "alsoWo": {
+              "Ichiko Ohya": 2
+            }
           }
         ]
       },
@@ -2767,7 +2810,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Ichiko Ohya"
@@ -3346,7 +3390,7 @@
       "Invited by Akechi",
       "Not a platonic Rank 9–10 relationship"
     ],
-    "note": "Akechi’s page carries the full table for this scene; Ohya gains +2 from “If you like.”",
+    "note": "Akechi’s page carries the full table: “If you like.” awards Ohya +3 in both point columns.",
     "prompts": [
       {
         "prompt": "Ohya: “Mind if I ask a couple questions about you two?”",
@@ -3354,8 +3398,8 @@
           {
             "index": 1,
             "text": "If you like.",
-            "w": 2,
-            "wo": null
+            "w": 3,
+            "wo": 3
           }
         ]
       }
@@ -3365,7 +3409,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Goro Akechi"
@@ -3394,20 +3439,38 @@
           {
             "index": 1,
             "text": "No need to apologize.",
-            "w": 3,
-            "wo": 2
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Haru Okumura": 3
+            },
+            "alsoWo": {
+              "Haru Okumura": 2
+            }
           },
           {
             "index": 2,
             "text": "It was fun.",
-            "w": 3,
-            "wo": 3
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Haru Okumura": 3
+            },
+            "alsoWo": {
+              "Haru Okumura": 2
+            }
           },
           {
             "index": 3,
             "text": "Sure is lively here.",
-            "w": 3,
-            "wo": 2
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Haru Okumura": 3
+            },
+            "alsoWo": {
+              "Haru Okumura": 2
+            }
           }
         ]
       },
@@ -3452,14 +3515,26 @@
           {
             "index": 1,
             "text": "It's fine.",
-            "w": null,
-            "wo": null
+            "w": 2,
+            "wo": 2,
+            "also": {
+              "Haru Okumura": 3
+            },
+            "alsoWo": {
+              "Haru Okumura": 3
+            }
           },
           {
             "index": 2,
             "text": "There's nothing to fear.",
-            "w": null,
-            "wo": null
+            "w": 2,
+            "wo": 2,
+            "also": {
+              "Haru Okumura": 3
+            },
+            "alsoWo": {
+              "Haru Okumura": 3
+            }
           }
         ]
       }
@@ -3468,7 +3543,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Haru Okumura"
@@ -3581,7 +3657,7 @@
           },
           {
             "index": 2,
-            "text": "What're you gonna to make me do?",
+            "text": "What're you gonna make me do?",
             "w": 3,
             "wo": 2
           },
@@ -3596,7 +3672,8 @@
     ],
     "sources": [
       "wiki",
-      "legacy"
+      "legacy",
+      "game-dialogue"
     ]
   },
   {
@@ -3811,41 +3888,34 @@
     ],
     "prompts": [
       {
-        "prompt": "\"Don't you think you should have something like that, as a modern day hero?\"",
+        "speaker": "Hifumi",
+        "prompt": "\"Fascinating. What kinds of fortunes does she tell?\"",
         "choices": [
           {
             "index": 1,
-            "text": "Like what?",
+            "text": "Money.",
             "w": 0,
-            "wo": 0
+            "wo": 0,
+            "also": {
+              "Yusuke Kitagawa": 3
+            }
           },
           {
             "index": 2,
-            "text": "Modern day hero?",
+            "text": "Luck.",
             "w": 0,
-            "wo": 0
-          }
-        ]
-      },
-      {
-        "prompt": "\"...Sorry, Joker.\"",
-        "choices": [
-          {
-            "index": 1,
-            "text": "Leave it to me.",
-            "w": 3,
-            "wo": 2
-          },
-          {
-            "index": 2,
-            "text": "I can recommend one.",
-            "w": 3,
-            "wo": 2
+            "wo": 0,
+            "also": {
+              "Hifumi Togo": 3
+            },
+            "alsoWo": {
+              "Hifumi Togo": 3
+            }
           },
           {
             "index": 3,
-            "text": "Mishima is more knowledgeable.",
-            "w": null,
+            "text": "She knows everything.",
+            "w": 3,
             "wo": null
           }
         ]
@@ -3855,12 +3925,14 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Hifumi Togo",
       "Yusuke Kitagawa"
-    ]
+    ],
+    "note": "Royal group scene shared with Hifumi and Yusuke. The earlier Mishima dialogue belongs to the original Persona 5."
   },
   {
     "id": "fortune-jinbocho",
@@ -4163,6 +4235,9 @@
             "wo": 2,
             "also": {
               "Shinya Oda": 3
+            },
+            "alsoWo": {
+              "Shinya Oda": 2
             }
           },
           {
@@ -4204,14 +4279,14 @@
       "Invited by Makoto",
       "Not a platonic Rank 9–10 relationship"
     ],
-    "note": "Hifumi gains +2 alongside Makoto for “Wow, this is useful information.”",
+    "note": "With a matching Persona, Hifumi gains +3 alongside Makoto for “Wow, this is useful information.” The alternate guest payout is not documented.",
     "prompts": [
       {
         "choices": [
           {
             "index": 1,
             "text": "Wow, this is useful information.",
-            "w": 2,
+            "w": 3,
             "wo": null
           }
         ]
@@ -4221,7 +4296,8 @@
     "sources": [
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Makoto Niijima"
@@ -4261,7 +4337,7 @@
           },
           {
             "index": 3,
-            "text": "Why not take both?",
+            "text": "Why not both?",
             "w": 2,
             "wo": 2
           }
@@ -4281,7 +4357,10 @@
             "index": 2,
             "text": "Good thinking.",
             "w": null,
-            "wo": null
+            "wo": null,
+            "also": {
+              "Yusuke Kitagawa": 3
+            }
           },
           {
             "index": 3,
@@ -4308,7 +4387,10 @@
             "index": 2,
             "text": "Kind of like you.",
             "w": null,
-            "wo": null
+            "wo": null,
+            "also": {
+              "Yusuke Kitagawa": 2
+            }
           },
           {
             "index": 3,
@@ -4317,7 +4399,7 @@
             "wo": null,
             "note": "romance only",
             "also": {
-              "Yusuke Kitagawa": 2
+              "Yusuke Kitagawa": 3
             }
           }
         ]
@@ -4329,7 +4411,10 @@
             "index": 1,
             "text": "Money.",
             "w": null,
-            "wo": null
+            "wo": null,
+            "also": {
+              "Yusuke Kitagawa": 3
+            }
           },
           {
             "index": 2,
@@ -4343,7 +4428,7 @@
             "w": null,
             "wo": null,
             "also": {
-              "Chihaya Mifune": 2
+              "Chihaya Mifune": 3
             }
           }
         ]
@@ -4353,7 +4438,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Yusuke Kitagawa",
@@ -4426,7 +4512,7 @@
           },
           {
             "index": 2,
-            "text": "Let's take our time.",
+            "text": "We can take our time.",
             "w": 3,
             "wo": 2
           },
@@ -4443,7 +4529,8 @@
       "wiki",
       "aqiu-events",
       "aqiu-ace",
-      "legacy"
+      "legacy",
+      "game-dialogue"
     ]
   },
   {
@@ -4575,8 +4662,14 @@
           {
             "index": 2,
             "text": "I'm taking a breather.",
-            "w": 2,
-            "wo": 1
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Yuuki Mishima": 2
+            },
+            "alsoWo": {
+              "Yuuki Mishima": 1
+            }
           }
         ]
       },
@@ -4605,19 +4698,37 @@
             "index": 1,
             "text": "Can he join us?",
             "w": 3,
-            "wo": 2
+            "wo": 2,
+            "also": {
+              "Yuuki Mishima": 3
+            },
+            "alsoWo": {
+              "Yuuki Mishima": 2
+            }
           },
           {
             "index": 2,
             "text": "He wants to play too.",
-            "w": 3,
-            "wo": 2
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Yuuki Mishima": 3
+            },
+            "alsoWo": {
+              "Yuuki Mishima": 2
+            }
           },
           {
             "index": 3,
             "text": "He can hold our bags.",
-            "w": 3,
-            "wo": 2
+            "w": 0,
+            "wo": 0,
+            "also": {
+              "Yuuki Mishima": 3
+            },
+            "alsoWo": {
+              "Yuuki Mishima": 2
+            }
           }
         ]
       }
@@ -4626,7 +4737,8 @@
       "wiki",
       "wiki-invites",
       "aqiu-events",
-      "aqiu-ace"
+      "aqiu-ace",
+      "game-dialogue"
     ],
     "with": [
       "Yuuki Mishima"

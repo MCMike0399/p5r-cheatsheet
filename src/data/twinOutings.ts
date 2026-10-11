@@ -15,7 +15,7 @@ export const twinOutingsData: TwinOuting[] = [
    {
       location: "Shibuya Movie Theater",
       availableDate: "June 7",
-      requirements: "Must visit theater first",
+      requirements: "Must have watched a movie at the Shibuya theater first",
       rewards: ["Frei", "Psi"],
    },
    {
@@ -33,7 +33,7 @@ export const twinOutingsData: TwinOuting[] = [
    {
       location: "Shinagawa Aquarium",
       availableDate: "July 26",
-      requirements: "Read 'Everyday Aquarium' or Justice session",
+      requirements: "Read 'Aquarium-a-Day' or accept Akechi’s July 29 aquarium invitation",
       rewards: ["Masukukaja", "Masukunda"],
    },
    {
@@ -45,7 +45,7 @@ export const twinOutingsData: TwinOuting[] = [
    {
       location: "Miura Beach",
       availableDate: "September 2 – 29",
-      requirements: "None",
+      requirements: "Daytime or after school only; unavailable on rainy days",
       rewards: ["Growth 2"],
    },
    {
@@ -57,7 +57,7 @@ export const twinOutingsData: TwinOuting[] = [
    {
       location: "Destinyland",
       availableDate: "October 1",
-      requirements: "Story progression or Theme Park Escort book",
+      requirements: "October 11 story visit or read 'Theme Park Escort'; unavailable on rainy days",
       rewards: ["Tetrakarn"],
    },
    {

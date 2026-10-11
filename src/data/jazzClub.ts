@@ -14,7 +14,7 @@ export const jazzClubDrinks: { day: string; effect: string }[] = [
    { day: "Wednesday", effect: "Level +1, SP +10" },
    { day: "Thursday", effect: "Mag / Agi / Luck +1, plus a bonus +1 to one of them" },
    { day: "Friday", effect: "Str, Mag, End, Agi, Luck +1, HP +10, SP +5" },
-   { day: "Saturday", effect: "Rotates through the five above, starting from Monday's" },
+   { day: "Saturday", effect: "Varies by date through the weekday drinks; story events can interrupt the rotation" },
    { day: "Sunday", effect: "Teaches a skill — see the dates below" },
 ];
 

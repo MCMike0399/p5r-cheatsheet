@@ -505,12 +505,12 @@
       {
         "response": "Response 1",
         "values": [
-          "It's a surprise, yea.+2",
+          "It's a surprise, yeah. +2",
           "Not at all. +0",
           "What are you scheming? +0"
         ],
         "wo": [
-          null,
+          1,
           0,
           0
         ]
@@ -529,12 +529,12 @@
       {
         "response": "Response 3",
         "values": [
-          "It's a good idea. +2",
+          "It is a good idea. +2",
           "Go ahead. I'll watch.+3",
           "Maybe stick to gymnastics. +0"
         ],
         "wo": [
-          null,
+          1,
           2,
           0
         ]
@@ -542,12 +542,12 @@
       {
         "response": "Response 4",
         "values": [
-          "Don't give up. +0",
+          "Don't give up yet. +0",
           "Just don't lose hope. +0",
           "You can beat this, right? +0"
         ],
         "wo": [
-          null,
+          0,
           0,
           0
         ]
@@ -697,9 +697,11 @@
         "response": "Response 5",
         "values": [
           "She cared about you. +0",
-          "Sounds like tough training. +0"
+          "Sounds like tough training. +0",
+          "For the ice cream, right? +0"
         ],
         "wo": [
+          0,
           0,
           0
         ]
@@ -850,12 +852,12 @@
         "response": "Followup",
         "values": [
           "I was internally screaming. +0",
-          "Yeah, it was a breeze. +0",
+          "Yeah, that was a breeze. +0",
           "I love a good challenge.+3"
         ],
         "wo": [
           0,
-          null,
+          0,
           2
         ]
       }
@@ -988,6 +990,17 @@
     "rank": "Rank 9",
     "responses": [
       {
+        "response": "Meeting invitation",
+        "values": [
+          "Wanna come over? +0",
+          "We have a café. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
         "response": "Response 1",
         "values": [
           "It's no problem. +3",
@@ -1091,7 +1104,7 @@
         ]
       },
       {
-        "response": "Followup",
+        "response": "Followup (Romance)",
         "values": [
           "Get used to it.+3",
           "Should I hang up...? +0",
@@ -1101,6 +1114,32 @@
           2,
           0,
           0
+        ]
+      },
+      {
+        "response": "Response (Friendship)",
+        "values": [
+          "Show me your best. +3",
+          "I can't wait to see it. +3",
+          "You can always rely on me. +3"
+        ],
+        "wo": [
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "response": "Followup (Friendship)",
+        "values": [
+          "I'm glad to hear that. +3",
+          "I didn't do much. +0",
+          "I'll always have your back. +3"
+        ],
+        "wo": [
+          2,
+          0,
+          2
         ]
       }
     ]

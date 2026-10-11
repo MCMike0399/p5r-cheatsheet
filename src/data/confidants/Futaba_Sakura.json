@@ -37,7 +37,7 @@
         ],
         "wo": [
           0,
-          null,
+          0,
           0
         ]
       },
@@ -146,7 +146,7 @@
           "We'll both do our best.+2"
         ],
         "wo": [
-          null,
+          0,
           0,
           1
         ]
@@ -411,7 +411,7 @@
         "response": "Response 1",
         "values": [
           "You’ve really matured.+3",
-          "What if you get bullied again? +2"
+          "And if you're bullied again? +2"
         ],
         "wo": [
           2,
@@ -447,12 +447,16 @@
       {
         "response": "Response 4",
         "values": [
-          "Because we’re teammates. +0END",
+          "Because we’re teammates. +0(PLATONIC)",
           "Because I love you. +0(ROMANCE)"
+        ],
+        "wo": [
+          0,
+          null
         ]
       },
       {
-        "response": "Response 6",
+        "response": "Response (Friendship)",
         "values": [
           "A true friend. +2",
           "A partner. +2",
@@ -465,15 +469,40 @@
         ]
       },
       {
-        "response": "Response 5-7",
+        "response": "Response 5 (Romance)",
         "values": [
-          "I would like that / If that’s OK with you. +0",
-          "Um, Hello? / Is something wrong? +0",
-          "Earth to Futaba? / Are you still alive? +0"
+          "I would like that. +0",
+          "If that's okay with you. +0"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
-        "response": "Followup",
+        "response": "Response 6 (Romance)",
+        "values": [
+          "Um, hello? +0",
+          "Is something wrong? +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 7 (Romance)",
+        "values": [
+          "Earth to Futaba? +0",
+          "Are you still alive? +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Followup (Romance)",
         "values": [
           "Instant yakisoba. +0",
           "Morgana. +0",
@@ -573,12 +602,12 @@
         "response": "Response 3",
         "values": [
           "I know. +0",
-          "I don’t mind. +0",
+          "I don't mind it. +0",
           "I like being close. +0"
         ],
         "wo": [
           0,
-          null,
+          0,
           0
         ]
       },

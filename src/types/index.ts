@@ -48,10 +48,12 @@ export interface OutingChoice {
    /** Points WITHOUT one (the "W/O" column). `null` where no source lists it. */
    wo: number | null;
    /**
-    * Points this answer also awards to the *other* Confidants in the scene —
-    * the whole reason group outings are worth planning around.
+    * Points WITH the other Confidant's matching-arcana Persona equipped.
+    * Each participant's arcana bonus is independent.
     */
    also?: Record<string, number>;
+   /** Corresponding other-Confidant points WITHOUT their matching Persona, when documented. */
+   alsoWo?: Record<string, number>;
    /** Branch marker, e.g. "romance only". */
    note?: string;
 }
@@ -110,8 +112,8 @@ export interface NegotiationAnswer {
    timid: string;
    upbeat: string;
    /**
-    * Personality columns whose outcome is carried over from vanilla Persona 5 and
-    * never confirmed for Royal — the source marks these as unverified. ~9% of cells.
+    * Personality columns whose Royal outcome is unverified or has conflicting
+    * source reports. These must remain visibly uncertain in the guide.
     */
    unconfirmed?: Personality[];
 }

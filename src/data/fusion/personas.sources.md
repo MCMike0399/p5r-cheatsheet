@@ -35,7 +35,7 @@ Councillor and Faith arcana, and DLC entries.
 
 232 personas total:
 
-- 9 treasure demons (8 base + Royal DLC treasure demon `Orichalcum`)
+- 9 treasure demons (8 base + Royal-exclusive treasure demon `Orichalcum`; it is not DLC)
 - 25 DLC personas (source flag)
 - 24 special-fusion-only personas (source flag)
 - 22 max/top personas (21 from source flag + `Satanael` explicitly flagged `max` per schema guidance)

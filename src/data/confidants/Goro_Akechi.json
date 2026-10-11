@@ -237,7 +237,7 @@
           "I live there, actually. +0"
         ],
         "wo": [
-          null,
+          0,
           0,
           0
         ]
@@ -327,12 +327,12 @@
         "response": "Followup",
         "values": [
           "You did fine. +2",
-          "You've got a long way to go. +2",
+          "You've still got a long way to go. +2",
           "You were getting cocky. +2"
         ],
         "wo": [
           1,
-          null,
+          1,
           1
         ]
       }
@@ -498,7 +498,7 @@
         "wo": [
           0,
           0,
-          null
+          0
         ]
       },
       {
@@ -558,12 +558,12 @@
         "response": "Response 4",
         "values": [
           "Are you satisfied? +0",
-          "Was that all you got? +0",
+          "Was that all you've got? +0",
           "Do you want to keep going? +0"
         ],
         "wo": [
           0,
-          null,
+          0,
           0
         ]
       },
@@ -571,11 +571,11 @@
         "response": "Response 5",
         "values": [
           "I'd say the same for you. +0",
-          "The feeling mutual. +0"
+          "The feeling's mutual. +0"
         ],
         "wo": [
           0,
-          null
+          0
         ]
       },
       {
@@ -609,7 +609,7 @@
           "Let me think about it. +0"
         ],
         "wo": [
-          null,
+          0,
           0
         ]
       }

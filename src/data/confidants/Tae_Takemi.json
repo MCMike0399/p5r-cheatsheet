@@ -395,7 +395,7 @@
         "wo": [
           0,
           2,
-          null
+          1
         ]
       }
     ]
@@ -424,7 +424,7 @@
         "wo": [
           0,
           0,
-          null
+          1
         ]
       },
       {
@@ -497,7 +497,7 @@
           "It's for you.+3"
         ],
         "wo": [
-          null,
+          3,
           1,
           2
         ]
@@ -547,12 +547,12 @@
       {
         "response": "Response 3",
         "values": [
-          "I wanted to see you. +0",
-          "It was for my exams. +2"
+          "I wanted to see you. +0(ROMANCE)",
+          "It was for my exams. +0(PLATONIC)"
         ],
         "wo": [
           null,
-          1
+          0
         ]
       },
       {
@@ -570,7 +570,7 @@
         ]
       },
       {
-        "response": "Followup",
+        "response": "Followup (Romance)",
         "values": [
           "It's true love. +0",
           "So did you.+2",
@@ -580,6 +580,19 @@
           0,
           1,
           0
+        ]
+      },
+      {
+        "response": "Followup (Friendship)",
+        "values": [
+          "You're welcome. +0",
+          "It was a breeze. +0",
+          "I'm glad we saw it through. +2"
+        ],
+        "wo": [
+          0,
+          0,
+          1
         ]
       }
     ]

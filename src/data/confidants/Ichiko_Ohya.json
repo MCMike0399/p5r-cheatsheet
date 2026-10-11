@@ -267,12 +267,12 @@
       {
         "response": "Followup",
         "values": [
-          "I don't mind.+2",
+          "I don't mind it. +2",
           "As long as I'm compensated. +0",
           "I did the same to you. +0"
         ],
         "wo": [
-          null,
+          1,
           0,
           0
         ]
@@ -467,13 +467,13 @@
         "response": "Response 4",
         "values": [
           "That’s not like you. +3",
-          "You need pursue the truth. +3",
+          "You need to pursue the truth. +3",
           "I’ll go with you. +3"
         ],
         "wo": [
           3,
-          null,
-          null
+          2,
+          2
         ]
       },
       {
@@ -524,7 +524,7 @@
           "I need those articles. +0"
         ],
         "wo": [
-          null,
+          2,
           3,
           0
         ]
@@ -533,7 +533,7 @@
         "response": "Response 4",
         "values": [
           "Of course not. +0",
-          "No way. +0"
+          "Well, about that... +0"
         ],
         "wo": [
           0,
@@ -555,7 +555,7 @@
         ]
       },
       {
-        "response": "Followup",
+        "response": "Followup (Romance)",
         "values": [
           "I wanted to hear your voice.+2",
           "Please don't dump me.+2",
@@ -564,6 +564,19 @@
         "wo": [
           1,
           1,
+          0
+        ]
+      },
+      {
+        "response": "Followup (Friendship)",
+        "values": [
+          "You alright? +2",
+          "You drank too much... +0",
+          "I knowww. *hic* +0"
+        ],
+        "wo": [
+          1,
+          0,
           0
         ]
       }
@@ -609,6 +622,17 @@
       },
       {
         "response": "Response 4",
+        "values": [
+          "About what? +0",
+          "I'm happy to talk. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 5",
         "values": [
           "So you knew all along? +0",
           "It's just a coincidence. +0",

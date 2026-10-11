@@ -380,12 +380,12 @@
       {
         "response": "Response 1",
         "values": [
-          "She's out to control. +0",
+          "She's out of control. +0",
           "No, she's not.+2",
           "Is that what you think?+2"
         ],
         "wo": [
-          null,
+          0,
           1,
           1
         ]

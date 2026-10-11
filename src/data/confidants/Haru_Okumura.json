@@ -3,6 +3,17 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "You don't have to do this. +0",
+          "It sounds like hard work. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
           "Sounds good. +2",
@@ -80,7 +91,7 @@
       {
         "response": "Response 1",
         "values": [
-          "A phantom thief wouldn’t worry. +2",
+          "A phantom thief doesn't worry. +2",
           "They won’t find out.+3",
           "It’ll be OK, I promise.+3"
         ],
@@ -152,7 +163,7 @@
         "values": [
           "I can’t let you do that. +3",
           "Let me cover the bill. +2",
-          "Kthx. +3"
+          "Cheers. +3"
         ],
         "wo": [
           2,
@@ -234,12 +245,12 @@
         "response": "Response 2",
         "values": [
           "Are you really considering it? +0",
-          "You can’t give in. +0",
+          "You can't just give in. +0",
           "There has to be another way. +2"
         ],
         "wo": [
           0,
-          null,
+          0,
           1
         ]
       },
@@ -426,7 +437,7 @@
         "values": [
           "The soil?+3",
           "The planters? +0",
-          "That beetle over there? +0"
+          "This beetle? +0"
         ],
         "wo": [
           2,
@@ -525,7 +536,7 @@
         ]
       },
       {
-        "response": "Followup",
+        "response": "Followup (Romance)",
         "values": [
           "What're you up to? +0",
           "I wanted to hear your voice. +2",
@@ -535,6 +546,19 @@
           0,
           1,
           1
+        ]
+      },
+      {
+        "response": "Followup (Friendship)",
+        "values": [
+          "Thanks. +0",
+          "You sound so happy. +2",
+          "I can't wait to try it. +0"
+        ],
+        "wo": [
+          0,
+          1,
+          0
         ]
       }
     ]

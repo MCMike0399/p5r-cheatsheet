@@ -3,6 +3,63 @@
     "rank": "Rank 1",
     "responses": [
       {
+        "response": "Response 1",
+        "values": [
+          "Fate is not absolute. +0",
+          "Hearts can be changed. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
+          "I didn't make any deals. +0",
+          "I persuaded him. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 3",
+        "values": [
+          "I'm just an ordinary student. +0",
+          "I'm not capable of that stuff. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 4",
+        "values": [
+          "I'm too busy for that. +0",
+          "That sounds annoying. +0",
+          "I get nothing out of this. +0"
+        ],
+        "wo": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 5",
+        "values": [
+          "All right, I guess. +0",
+          "I suppose you do seem useful. +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
         "response": "Followup",
         "values": [
           "I'll be there.+3",
@@ -23,27 +80,27 @@
       {
         "response": "Response 1",
         "values": [
-          "Suggest she gives up. +0",
-          "Change her boss’s heart. +0",
+          "Suggest she gives up. +0(REPEATS QUESTION)",
+          "Change her boss’s heart. +0(REPEATS QUESTION)",
           "Encourage her. +0"
         ],
         "wo": [
-          null,
-          null,
+          0,
+          0,
           0
         ]
       },
       {
         "response": "Response 2",
         "values": [
-          "Hrahhh! +0",
+          "Hrahhh! +0(REPEATS QUESTION)",
           "Overturn your fate! +0",
-          "Fight the power! +0"
+          "Fight the power! +0(REPEATS QUESTION)"
         ],
         "wo": [
-          null,
           0,
-          null
+          0,
+          0
         ]
       },
       {
@@ -78,27 +135,27 @@
       {
         "response": "Response 1",
         "values": [
-          "Go for the money. +0",
+          "Go for the money. +0(REPEATS QUESTION)",
           "Follow his heart. +0",
-          "Chase a promotion. +0"
+          "Chase a promotion. +0(REPEATS QUESTION)"
         ],
         "wo": [
-          null,
           0,
-          null
+          0,
+          0
         ]
       },
       {
         "response": "Response 2",
         "values": [
           "Thieves may steal her away. +0",
-          "Marriage kills individuality. +0",
-          "She'll be sad if you break it off. +0"
+          "Marriage kills individuality. +0(REPEATS QUESTION)",
+          "She'll be sad if you break it off. +0(REPEATS QUESTION)"
         ],
         "wo": [
           0,
-          null,
-          null
+          0,
+          0
         ]
       },
       {
@@ -196,12 +253,12 @@
         "response": "Response 1",
         "values": [
           "You’re such a hard worker. +3",
-          "What about divine power? +0",
+          "What about the divine power? +0",
           "You must have lots of free time. +2"
         ],
         "wo": [
           2,
-          null,
+          0,
           1
         ]
       },
@@ -274,12 +331,12 @@
         "values": [
           "What’s a Maiden of Relief? +0",
           "Who thinks you’re a monster? +0",
-          "You’re just Chihaya to me.+3"
+          "You’re just Chihaya to me. +3(ROMANCE FLAG)"
         ],
         "wo": [
           0,
           0,
-          null
+          3
         ]
       },
       {
@@ -329,7 +386,7 @@
     ]
   },
   {
-    "rank": "Rank 7.5",
+    "rank": "Rank 7.5 (Mementos request)",
     "responses": [
       {
         "response": "Response 1",
@@ -397,11 +454,11 @@
         "response": "Response 3",
         "values": [
           "Why do you ask? +0",
-          "Hell yeah I am.+3"
+          "Hell yeah I am. +3(ROMANCE FLAG)"
         ],
         "wo": [
           0,
-          null
+          3
         ]
       },
       {
@@ -449,16 +506,33 @@
       {
         "response": "Response 3",
         "values": [
-          "I like having my fortune read. +0",
+          "I like having my fortune read. +0(PLATONIC)",
           "So I can be with you. +0(ROMANCE)"
+        ],
+        "wo": [
+          0,
+          0
         ]
       },
       {
-        "response": "Followup",
+        "response": "Followup (Romance)",
         "values": [
           "I wanted to hear your voice too.+2",
           "Oh, you didn't mean it...? +0",
           "..... +0"
+        ],
+        "wo": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Followup (Friendship)",
+        "values": [
+          "I'm planning on it. +2",
+          "If I'm ever in the mood. +0",
+          "I want one of those stones. +0"
         ],
         "wo": [
           1,
@@ -598,7 +672,7 @@
         "response": "Response 5",
         "values": [
           "Thank you.+0",
-          "That’s really reassuring. +0"
+          "That's reassuring. +0"
         ],
         "wo": [
           0,

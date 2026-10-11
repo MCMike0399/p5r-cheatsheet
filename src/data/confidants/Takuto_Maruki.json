@@ -45,6 +45,17 @@
       {
         "response": "Response 1",
         "values": [
+          "That's right. +0",
+          "You too, huh? +0"
+        ],
+        "wo": [
+          0,
+          0
+        ]
+      },
+      {
+        "response": "Response 2",
+        "values": [
           "Didn't have much choice. +0",
           "We made a deal.+2",
           "I'm a little nervous.+2"
@@ -56,20 +67,20 @@
         ]
       },
       {
-        "response": "Response 2",
+        "response": "Response 3",
         "values": [
           "It's in the past. +0",
           "I'm doing okay now. +0",
-          "So much for privacy. +0"
+          "So much for my privacy. +0"
         ],
         "wo": [
           0,
           0,
-          null
+          0
         ]
       },
       {
-        "response": "Response 3",
+        "response": "Response 4",
         "values": [
           "But it sounds right.+3",
           "Yep. +2",
@@ -82,7 +93,7 @@
         ]
       },
       {
-        "response": "Response 4",
+        "response": "Response 5",
         "values": [
           "So... what? +0",
           "I'll need more details. +0",
@@ -95,7 +106,7 @@
         ]
       },
       {
-        "response": "Response 5",
+        "response": "Response 6",
         "values": [
           "Well, okay.+2",
           "Better make it worth it. +0",
@@ -268,12 +279,12 @@
       {
         "response": "Followup",
         "values": [
-          "I'm completely fine.+2",
+          "I feel completely fine. +2",
           "It's part of our deal, so...+2",
           "I'm struggling, to be honest. +0"
         ],
         "wo": [
-          null,
+          1,
           1,
           0
         ]
@@ -432,23 +443,23 @@
         "values": [
           "Calm down. +0",
           "Where's this coming from? +0",
-          "Cognitive pscience? +0"
+          "Cognitive psience? +0"
         ],
         "wo": [
           0,
           0,
-          null
+          0
         ]
       },
       {
         "response": "Followup",
         "values": [
-          "Calm down.+0",
+          "Calm down. +2",
           "What's going on?+2",
           "Heavy breathing? Pervert. +0"
         ],
         "wo": [
-          0,
+          1,
           1,
           0
         ]
@@ -580,22 +591,24 @@
         "response": "Response 6",
         "values": [
           "I sure do. +3",
-          "Let's celebrate. +3"
+          "Let's celebrate. +3",
+          "I don't care who pays. +0"
         ],
         "wo": [
           2,
-          2
+          2,
+          0
         ]
       },
       {
         "response": "Response 7",
         "values": [
-          "She's a girlfriend of yours? +0",
+          "She a girlfriend of yours? +0",
           "Who's Rumi? +0",
           "Should I leave you two to talk? +0"
         ],
         "wo": [
-          null,
+          0,
           0,
           0
         ]
