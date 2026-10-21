@@ -13,7 +13,18 @@ bun run build            # production build to dist/
 bun run bump             # patch-bump the version (also bump:minor, bump:major)
 bun run publish          # bump + build + deploy to GitHub Pages
 bun run publish:same     # redeploy without bumping
+bun run deploy:aws       # build + deploy to S3/CloudFront (burbuja AWS account)
 ```
+
+### AWS hosting
+
+The AWS copy lives in the personal `burbuja` account (`273354640588`): private S3
+bucket `p5r-cheatsheet-273354640588` served only through CloudFront
+`E40RCF0TIF2ZH` (origin access control) at https://d2419ty8q4ay0c.cloudfront.net.
+`scripts/deploy-aws.sh` refuses to run unless the profile (`AWS_DEPLOY_PROFILE`,
+default `burbuja`) resolves to that account. Hashed assets are cached as immutable;
+`index.html`, `sw.js`, `version.json` and the manifest are `no-cache` and invalidated
+on each deploy so the in-app update prompt fires.
 
 No test runner or linter is configured. Type-check with `bunx tsc --noEmit`.
 
