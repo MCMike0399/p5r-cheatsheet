@@ -1,5 +1,6 @@
 import XCTest
 
+@MainActor
 final class NegotiateFusionUITests: XCTestCase {
    func testJatayuKeepsEveryQuestionAndMarksUnconfirmedOutcomes() throws {
       let app = XCUIApplication()
