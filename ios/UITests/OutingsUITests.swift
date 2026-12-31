@@ -41,27 +41,28 @@ final class OutingsUITests: XCTestCase {
 
       chooseKind(app, "All")
 
-      let november = app.descendants(matching: .any)["outing.date.empress-movie-1113"]
-      let january = app.descendants(matching: .any)["outing.date.faith-inokashira-0129"]
+      // The card sets one identifier, and XCTest repeats it on every child. The date badge's own id never appears.
+      let november = app.descendants(matching: .any)["outing.card.empress-movie-1113"]
+      let january = app.descendants(matching: .any)["outing.card.faith-inokashira-0129"]
       let anytime = app.descendants(matching: .any)["outings.anytime"]
       var flings = 0
-      while !january.exists && !november.exists && !anytime.exists && flings < 40 {
+      while !january.exists && !anytime.exists && flings < 40 {
          scroll.swipeUp(velocity: .fast)
          flings += 1
       }
-      var nudges = 0
-      while !january.exists && nudges < 24 {
-         nudge(scroll, up: !anytime.exists)
-         nudges += 1
-      }
       var backs = 0
-      while january.exists && !november.exists && backs < 8 {
+      while !january.exists && backs < 12 {
          nudge(scroll, up: false)
          backs += 1
       }
+      var pulls = 0
+      while january.exists && !november.exists && pulls < 6 {
+         nudge(scroll, up: false)
+         pulls += 1
+      }
       XCTAssertTrue(
          november.exists && january.exists,
-         "January should follow November. flings=\(flings) nudges=\(nudges) backs=\(backs) anytime=\(anytime.exists)"
+         "January should follow November. flings=\(flings) backs=\(backs) pulls=\(pulls) anytime=\(anytime.exists)"
       )
       XCTAssertLessThan(november.frame.minY, january.frame.minY, "January should sit below November")
 
