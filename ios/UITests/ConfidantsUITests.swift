@@ -67,11 +67,24 @@ final class ConfidantsUITests: XCTestCase {
 
    /// Headings start from a text style, then add black, condensed, and italic. Point columns add
    /// monospaced digits and a weight. The audit calls that partial Dynamic Type support. A fixed size still fails.
-   /// Contrast on a name that is still below the fold is sampled before it is drawn, so that hit does not count.
+   /// A name that runs under the tab bar or past the window is only partly drawn, so its contrast sample does not count.
    private func audit(_ app: XCUIApplication) throws {
+      let window = app.windows.firstMatch.frame
+      let tabBar = app.tabBars.firstMatch
+      let tabTop = tabBar.exists ? tabBar.frame.minY : window.maxY
       try app.performAccessibilityAudit { issue in
-         if issue.auditType == .contrast, issue.element?.isHittable == false {
-            return true
+         if issue.auditType == .contrast, let element = issue.element {
+            let frame = element.frame
+            let visible = window.intersection(frame)
+            let fullyShown = frame.width > 1
+               && frame.height > 1
+               && visible.width >= frame.width - 1
+               && visible.height >= frame.height - 1
+               && frame.maxY <= tabTop + 1
+               && frame.minY >= window.minY - 1
+            if !fullyShown || !element.isHittable {
+               return true
+            }
          }
          guard issue.auditType == .dynamicType else { return false }
          let text = "\(issue.compactDescription) \(issue.detailedDescription)"
