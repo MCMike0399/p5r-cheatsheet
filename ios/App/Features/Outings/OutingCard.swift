@@ -39,7 +39,6 @@ struct OutingCard: View {
             }
          }
       }
-      .accessibilityIdentifier("outing.card.\(outing.id)")
    }
 
    private var heading: some View {
@@ -59,6 +58,9 @@ struct OutingCard: View {
       }
       .accessibilityElement(children: .combine)
       .accessibilityAddTraits(.isHeader)
+      // One element owns the card id. On the panel, XCTest copies it onto every child
+      // and the calendar order check can no longer read a single frame.
+      .accessibilityIdentifier("outing.card.\(outing.id)")
    }
 
    private var badges: some View {

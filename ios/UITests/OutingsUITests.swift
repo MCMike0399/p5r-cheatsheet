@@ -7,8 +7,7 @@ final class OutingsUITests: XCTestCase {
       app.launchArguments = ["-p5r.arcanaMatch", "NO"]
       app.launch()
 
-      XCTAssertTrue(app.tabBars.buttons["Outings"].waitForExistence(timeout: 20))
-      app.tabBars.buttons["Outings"].tap()
+      GuideUI.open("Outings", in: app)
 
       let scroll = app.scrollViews["outings.scroll"]
       XCTAssertTrue(scroll.waitForExistence(timeout: 10))

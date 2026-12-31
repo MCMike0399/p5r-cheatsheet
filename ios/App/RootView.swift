@@ -38,14 +38,17 @@ struct RootView: View {
    @State private var searchRequestID = 0
 
    var body: some View {
-      ZStack {
-         Palette.background.ignoresSafeArea()
+      Group {
          if library != nil {
             GuideTabs(tab: $tab)
          } else {
             ProgressView()
          }
       }
+      .frame(maxWidth: .infinity, maxHeight: .infinity)
+      // A sibling that ignores the safe area makes the whole ZStack ignore it, so rows
+      // draw under the navigation bar and the tab bar and fail the contrast audit.
+      .background(Palette.background.ignoresSafeArea())
       .tint(Palette.accentText)
       .environment(\.guideLibrary, library)
       .environment(\.searchRequestID, searchRequestID)

@@ -20,9 +20,6 @@ struct NegotiationsScreen: View {
       .background(Palette.background.ignoresSafeArea())
       .navigationTitle("Negotiate")
       .toolbarTitleDisplayMode(.inline)
-      .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Question, answer, shadow")
-      .autocorrectionDisabled()
-      .textInputAutocapitalization(.never)
       .task(id: query) {
          do {
             try await Task.sleep(for: .milliseconds(150))
@@ -46,6 +43,9 @@ struct NegotiationsScreen: View {
             .foregroundStyle(Palette.text)
             .padding(.horizontal, 16)
             .accessibilityAddTraits(.isHeader)
+
+         GuideSearchField(prompt: "Question, answer, shadow", text: $query)
+            .padding(.horizontal, 16)
 
          filterRow
             .padding(.horizontal, 16)
@@ -176,9 +176,12 @@ private struct ShadowPicker: View {
          .background(Palette.background)
          .navigationTitle("Shadow")
          .toolbarTitleDisplayMode(.inline)
-         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Shadow name")
-         .autocorrectionDisabled()
-         .textInputAutocapitalization(.never)
+         .safeAreaInset(edge: .top, spacing: 0) {
+            GuideSearchField(prompt: "Shadow name", text: $query)
+               .padding(.horizontal, 16)
+               .padding(.vertical, 8)
+               .background(Palette.background)
+         }
       }
       .presentationDragIndicator(.visible)
    }

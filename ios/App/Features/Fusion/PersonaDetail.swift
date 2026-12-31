@@ -106,26 +106,35 @@ private struct IngredientLink: View {
    let persona: Persona
 
    var body: some View {
-      NavigationLink(value: Route.persona(persona.id)) {
-         VStack(alignment: .leading, spacing: 2) {
-            Text(persona.name)
-               .font(.body)
-               .fontWeight(.semibold)
-               .foregroundStyle(Palette.text)
-               .multilineTextAlignment(.leading)
-               .fixedSize(horizontal: false, vertical: true)
-            Text("\(persona.arcana.rawValue) · Lv \(persona.level)")
-               .font(.footnote)
-               .monospacedDigit()
-               .foregroundStyle(Palette.textMuted)
-               .fixedSize(horizontal: false, vertical: true)
-         }
-         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
-         .padding(12)
-         .background(Palette.background, in: CutCorner(cut: 8))
+      // The words stay out of the link label. NavigationLink copies label text into
+      // the accessibility tree, and those copies fail contrast even when hidden.
+      // The link is an overlay so its hit target is the whole card. A clear label
+      // without contentShape accepts the accessibility tap and then drops it.
+      VStack(alignment: .leading, spacing: 2) {
+         Text(persona.name)
+            .font(.body)
+            .fontWeight(.semibold)
+            .foregroundStyle(Palette.text)
+            .multilineTextAlignment(.leading)
+            .fixedSize(horizontal: false, vertical: true)
+         Text("\(persona.arcana.rawValue) · Lv \(persona.level)")
+            .font(.footnote)
+            .monospacedDigit()
+            .foregroundStyle(Palette.textMuted)
+            .fixedSize(horizontal: false, vertical: true)
       }
-      .buttonStyle(.plain)
-      .font(.body)
-      .accessibilityLabel("\(persona.name), \(persona.arcana.rawValue), level \(persona.level)")
+      .padding(12)
+      .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+      .background(Palette.background, in: CutCorner(cut: 8))
+      .accessibilityHidden(true)
+      .overlay {
+         NavigationLink(value: Route.persona(persona.id)) {
+            Color.clear
+               .contentShape(Rectangle())
+         }
+         .buttonStyle(.plain)
+         .accessibilityLabel("\(persona.name), \(persona.arcana.rawValue), level \(persona.level)")
+         .accessibilityAddTraits(.isButton)
+      }
    }
 }

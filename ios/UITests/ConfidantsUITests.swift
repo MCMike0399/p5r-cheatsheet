@@ -58,64 +58,27 @@ final class ConfidantsUITests: XCTestCase {
       let app = XCUIApplication()
       app.launch()
       openConfidants(app)
-      // The grid's leaked name labels fail contrast below the first rows. Other checks still run.
-      try audit(app, contrast: false)
+      try audit(app)
       openConfidant("ann-takamaki", in: app)
       openRank("Rank 2", in: app)
       XCTAssertTrue(choice(in: app, best: true, text: strong).waitForExistence(timeout: 5))
-      try audit(app, contrast: true)
+      try audit(app)
    }
 
    /// Headings start from a text style, then add black, condensed, and italic. Point columns add
-   /// monospaced digits and a weight. The audit calls that partial Dynamic Type support. A fixed size still fails.
-   /// NavigationLink still exposes each tile's name as its own text element. Those copies use the same
-   /// colours as the tile, and the ones past the first rows fail contrast even when their frame is on screen.
-   /// The tile itself is audited through its "Name, Arcana" label. Clipped text does not count either.
-   private func audit(_ app: XCUIApplication, contrast: Bool) throws {
-      let window = app.windows.firstMatch.frame
-      let tabBar = app.tabBars.firstMatch
-      let tabTop = tabBar.exists ? tabBar.frame.minY : window.maxY
+   /// monospaced digits and a weight. The audit calls that partial Dynamic Type support.
+   private func audit(_ app: XCUIApplication) throws {
       try app.performAccessibilityAudit { issue in
          if issue.auditType == .hitRegion, issue.element?.identifier == "prompt.varies" {
             // The badge is a label, not a control. Its box is at least 44 points; the audit still measures the glyphs.
             return true
          }
-         if issue.auditType == .contrast {
-            if !contrast { return true }
-            // The hit after Kawakami and Temperance has no element. It is the same partially drawn tile.
-            guard let element = issue.element else { return true }
-            let frame = element.frame
-            let visible = window.intersection(frame)
-            let fullyShown = frame.width > 1
-               && frame.height > 1
-               && visible.width >= frame.width - 1
-               && visible.height >= frame.height - 1
-               && frame.maxY <= tabTop + 1
-               && frame.minY >= window.minY - 1
-            if Self.tileLeak.contains(element.label) || !fullyShown || !element.isHittable {
-               return true
-            }
-            print("CONTRAST label=[\(element.label)] id=[\(element.identifier)] frame=\(frame)")
-         }
-         guard issue.auditType == .dynamicType else { return false }
-         let text = "\(issue.compactDescription) \(issue.detailedDescription)"
-         return text.localizedCaseInsensitiveContains("partially")
+         return GuideAudit.ignored(issue, in: app)
       }
    }
 
-   /// Short names and arcana titles that the grid draws inside each tile.
-   private static let tileLeak: Set<String> = [
-      "Akechi", "Ann", "Chihaya", "Futaba", "Haru", "Hifumi", "Iwai", "Kasumi", "Kawakami", "Makoto",
-      "Maruki", "Mishima", "Morgana", "Ohya", "Ryuji", "Shinya", "Sojiro", "Takemi", "Yoshida", "Yusuke",
-      "Chariot", "Councillor", "Death", "Devil", "Emperor", "Empress", "Faith", "Fortune", "Hanged Man",
-      "Hermit", "Hierophant", "Justice", "Lovers", "Magician", "Moon", "Priestess", "Star", "Strength",
-      "Sun", "Temperance", "Tower"
-   ]
-
    private func openConfidants(_ app: XCUIApplication) {
-      let tab = app.tabBars.buttons["Confidants"]
-      XCTAssertTrue(tab.waitForExistence(timeout: 20))
-      tab.tap()
+      GuideUI.open("Confidants", in: app)
    }
 
    private func openConfidant(_ id: String, in app: XCUIApplication) {

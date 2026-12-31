@@ -5,15 +5,14 @@ final class NegotiateFusionUITests: XCTestCase {
    func testJatayuKeepsEveryQuestionAndMarksUnconfirmedOutcomes() throws {
       let app = XCUIApplication()
       app.launch()
-      app.tabBars.buttons["Negotiate"].tap()
+      GuideUI.open("Negotiate", in: app)
 
       let count = app.staticTexts["negotiation.count"]
       XCTAssertTrue(count.waitForExistence(timeout: 20))
       XCTAssertEqual(count.label, "270 of 270 questions")
 
       app.buttons["negotiation.shadow"].tap()
-      let shadowSearch = app.searchFields["Shadow name"]
-      XCTAssertTrue(shadowSearch.waitForExistence(timeout: 5))
+      let shadowSearch = searchField("Shadow name", in: app, timeout: 5)
       shadowSearch.tap()
       shadowSearch.typeText("jatayu")
       app.buttons["shadow.Jatayu"].tap()
@@ -38,10 +37,9 @@ final class NegotiateFusionUITests: XCTestCase {
    func testArseneSearchDrillsTwoIngredientsAndReturns() throws {
       let app = XCUIApplication()
       app.launch()
-      app.tabBars.buttons["Fusion"].tap()
+      GuideUI.open("Fusion", in: app)
 
-      let search = app.searchFields["Name or arcana"]
-      XCTAssertTrue(search.waitForExistence(timeout: 20))
+      let search = searchField("Name or arcana", in: app)
       search.tap()
       search.typeText("arsene")
 
@@ -69,36 +67,22 @@ final class NegotiateFusionUITests: XCTestCase {
       try audit(app)
    }
 
-   /// Search fields are UIKit chrome. A row the nav bar, tab bar, or screen edge cuts through
-   /// reports contrast and clipping that the same text does not report when it is fully visible.
-   /// The closure returns true to ignore that issue. Dynamic Type is never ignored.
+   /// Headings are a text style plus black, condensed, and italic. Levels add monospaced digits.
+   /// The audit calls that partial Dynamic Type support. A font that does not scale still fails.
    private func audit(_ app: XCUIApplication) throws {
       try app.performAccessibilityAudit { issue in
-         guard let element = issue.element else { return false }
-         if element.elementType == .searchField {
-            return true
-         }
-         guard issue.auditType == .contrast || issue.auditType == .textClipped else { return false }
-         return self.coveredByChrome(element, in: app)
+         GuideAudit.ignored(issue, in: app)
       }
    }
 
-   private func coveredByChrome(_ element: XCUIElement, in app: XCUIApplication) -> Bool {
-      let frame = element.frame
-      guard frame.width > 1, frame.height > 1 else { return false }
-      let screen = app.frame
-      let outside = frame.minX < screen.minX - 1
-         || frame.minY < screen.minY - 1
-         || frame.maxX > screen.maxX + 1
-         || frame.maxY > screen.maxY + 1
-      if outside { return true }
-      if app.navigationBars.firstMatch.exists, frame.intersects(app.navigationBars.firstMatch.frame) {
-         return true
-      }
-      if app.tabBars.firstMatch.exists, frame.intersects(app.tabBars.firstMatch.frame) {
-         return true
-      }
-      return false
+   /// The field is an in-content text field with the search trait. XCTest may
+   /// report it as a search field or a text field depending on the trait.
+   private func searchField(_ label: String, in app: XCUIApplication, timeout: TimeInterval = 20) -> XCUIElement {
+      let search = app.searchFields[label]
+      if search.waitForExistence(timeout: timeout) { return search }
+      let text = app.textFields[label]
+      XCTAssertTrue(text.waitForExistence(timeout: 5), "Missing search field \(label)")
+      return text
    }
 
    private func tapIngredient(_ name: String, in app: XCUIApplication) {

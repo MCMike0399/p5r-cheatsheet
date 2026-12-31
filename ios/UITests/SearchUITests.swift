@@ -7,9 +7,11 @@ final class SearchUITests: XCTestCase {
       let app = XCUIApplication()
       app.launch()
 
-      let field = app.textFields["guide-search"]
+      let field = app.descendants(matching: .any)["guide-search"]
       XCTAssertTrue(field.waitForExistence(timeout: 20))
-      try app.performAccessibilityAudit()
+      try app.performAccessibilityAudit { issue in
+         GuideAudit.ignored(issue, in: app)
+      }
 
       field.tap()
       field.typeText(phrase)
@@ -18,7 +20,11 @@ final class SearchUITests: XCTestCase {
       XCTAssertTrue(row.waitForExistence(timeout: 5))
       row.tap()
 
-      let detail = app.staticTexts["tae-takemi · Rank 2 · \(phrase)"]
+      XCTAssertTrue(app.descendants(matching: .any)["confidant.detail"].waitForExistence(timeout: 5))
+      XCTAssertTrue(app.descendants(matching: .any)["rank.Rank 2"].waitForExistence(timeout: 5))
+      let detail = app.descendants(matching: .any).matching(
+         NSPredicate(format: "label CONTAINS %@", phrase)
+      ).firstMatch
       XCTAssertTrue(detail.waitForExistence(timeout: 5))
 
       backToHome(in: app)

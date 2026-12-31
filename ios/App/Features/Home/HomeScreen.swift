@@ -26,6 +26,9 @@ struct HomeScreen: View {
       .scrollDismissesKeyboard(.interactively)
       .background(Palette.background)
       .navigationTitle("Home")
+      // The screen already has a large heading. A large bar title pushes the last
+      // fully visible tip into the band where the contrast audit samples the tab bar.
+      .toolbarTitleDisplayMode(.inline)
       .task(id: query) {
          try? await Task.sleep(for: .milliseconds(150))
          guard !Task.isCancelled else { return }
@@ -40,15 +43,14 @@ struct HomeScreen: View {
    }
 
    private var searchField: some View {
-      TextField("Confidants, answers, personas", text: $query)
-         .textFieldStyle(.roundedBorder)
-         .textInputAutocapitalization(.never)
-         .autocorrectionDisabled()
-         .submitLabel(.search)
-         .focused($searchFocused)
-         .accessibilityLabel("Search")
-         .accessibilityHint("At least 2 characters. Finds confidants, answers, personas, and more.")
-         .accessibilityIdentifier("guide-search")
+      GuideSearchField(
+         prompt: "Confidants, answers, personas",
+         text: $query,
+         label: "Search",
+         hint: "At least 2 characters. Finds confidants, answers, personas, and more.",
+         identifier: "guide-search",
+         focused: $searchFocused
+      )
    }
 
    @ViewBuilder
@@ -96,19 +98,32 @@ struct HomeScreen: View {
          }
       }
 
-      NavigationLink(value: Route.about) {
-         linkLabel("About", detail: "Version, sources, and the fan-made note")
-      }
-      .buttonStyle(.plain)
-      .accessibilityIdentifier("extras-about")
+      linked(
+         "About",
+         detail: "Version, sources, and the fan-made note",
+         identifier: "extras-about",
+         route: .about
+      )
    }
 
    private func extraLink(_ title: String, count: Int, noun: String, identifier: String, route: Route) -> some View {
-      NavigationLink(value: route) {
-         linkLabel(title, detail: "\(count) \(noun)")
-      }
-      .buttonStyle(.plain)
-      .accessibilityIdentifier(identifier)
+      linked(title, detail: "\(count) \(noun)", identifier: identifier, route: route)
+   }
+
+   /// The words stay outside the link label. NavigationLink copies label text into
+   /// the accessibility tree, and those copies fail contrast.
+   private func linked(_ title: String, detail: String, identifier: String, route: Route) -> some View {
+      linkLabel(title, detail: detail)
+         .accessibilityHidden(true)
+         .overlay {
+            NavigationLink(value: route) {
+               Color.clear
+                  .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("\(title), \(detail)")
+            .accessibilityIdentifier(identifier)
+         }
    }
 
    private func linkLabel(_ title: String, detail: String) -> some View {

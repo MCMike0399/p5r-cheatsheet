@@ -31,18 +31,26 @@ struct ConfidantsScreen: View {
          )
          let confidants = library?.guide.confidants ?? []
          ScrollView {
-            VStack(spacing: spacing) {
+            // Off-screen rows were still accessibility nodes. The contrast audit
+            // then failed them with no element to point at.
+            LazyVStack(spacing: spacing) {
                ForEach(rows(confidants, count: count)) { row in
                   HStack(alignment: .top, spacing: spacing) {
                      ForEach(row.confidants) { confidant in
-                        NavigationLink(value: Route.confidant(confidant.id, rank: nil, query: nil)) {
-                           ConfidantTile(confidant: confidant)
-                        }
-                        .buttonStyle(.plain)
-                        .frame(maxWidth: .infinity, alignment: .top)
-                        .accessibilityElement(children: .ignore)
-                        .accessibilityLabel("\(confidant.name), \(confidant.arcana.rawValue)")
-                        .accessibilityIdentifier("confidant.\(confidant.id.rawValue)")
+                        // The tile stays out of the link label. NavigationLink copies
+                        // that text into the accessibility tree, and the copies fail contrast.
+                        ConfidantTile(confidant: confidant)
+                           .accessibilityHidden(true)
+                           .overlay {
+                              NavigationLink(value: Route.confidant(confidant.id, rank: nil, query: nil)) {
+                                 Color.clear
+                                    .contentShape(Rectangle())
+                              }
+                              .buttonStyle(.plain)
+                              .accessibilityLabel("\(confidant.name), \(confidant.arcana.rawValue)")
+                              .accessibilityIdentifier("confidant.\(confidant.id.rawValue)")
+                           }
+                           .frame(maxWidth: .infinity, alignment: .top)
                      }
                      ForEach(0..<max(0, count - row.confidants.count), id: \.self) { _ in
                         Color.clear

@@ -18,9 +18,6 @@ struct FusionScreen: View {
       .background(Palette.background.ignoresSafeArea())
       .navigationTitle("Fusion")
       .toolbarTitleDisplayMode(.inline)
-      .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Name or arcana")
-      .autocorrectionDisabled()
-      .textInputAutocapitalization(.never)
       .task(id: query) {
          do {
             try await Task.sleep(for: .milliseconds(150))
@@ -43,6 +40,9 @@ struct FusionScreen: View {
             .foregroundStyle(Palette.text)
             .padding(.horizontal, 16)
             .accessibilityAddTraits(.isHeader)
+
+         GuideSearchField(prompt: "Name or arcana", text: $query)
+            .padding(.horizontal, 16)
 
          arcanaMenu
             .padding(.horizontal, 16)
