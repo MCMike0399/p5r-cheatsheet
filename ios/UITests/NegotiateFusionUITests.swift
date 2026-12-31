@@ -78,7 +78,7 @@ final class NegotiateFusionUITests: XCTestCase {
             return true
          }
          guard issue.auditType == .contrast || issue.auditType == .textClipped else { return false }
-         return coveredByChrome(element, in: app)
+         return self.coveredByChrome(element, in: app)
       }
    }
 
