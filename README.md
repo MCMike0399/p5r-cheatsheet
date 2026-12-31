@@ -70,6 +70,10 @@ newer build appears — which matters because this is a PWA people leave install
 phone for weeks. `bun run publish` bumps the patch version automatically, so every
 deploy is something clients can notice.
 
+## iOS app
+
+A native SwiftUI version is in `ios/`. It reads an export of this repo's data, so edits still land in `src/data`. Regenerate with `bun run ios:data` and see `ios/README.md` for the Mac build. The web app above is unchanged.
+
 ## Installing on iPhone
 
 The app is a PWA, so it gets a real home-screen icon and runs without browser chrome.

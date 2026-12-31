@@ -16,7 +16,8 @@
       "deploy": "gh-pages -d dist",
       "publish": "bun run bump && bun run predeploy && bun run deploy",
       "publish:same": "bun run predeploy && bun run deploy",
-      "deploy:aws": "bun run build && ./scripts/deploy-aws.sh"
+      "deploy:aws": "bun run build && ./scripts/deploy-aws.sh",
+      "ios:data": "bun run scripts/export-ios-data.ts"
    },
    "dependencies": {
       "bun-plugin-tailwind": "^0.0.14",

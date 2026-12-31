@@ -1,0 +1,5 @@
+// Bundle id and team are settled for the developer account. Local.xcconfig can override either on one machine.
+APP_BUNDLE_ID = dev.burbujalab.p5rcheatsheet
+CODE_SIGN_STYLE = Automatic
+DEVELOPMENT_TEAM = 4328KQMX2B
+#include? "Local.xcconfig"
