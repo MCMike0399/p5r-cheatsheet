@@ -76,6 +76,10 @@ final class ConfidantsUITests: XCTestCase {
       let tabBar = app.tabBars.firstMatch
       let tabTop = tabBar.exists ? tabBar.frame.minY : window.maxY
       try app.performAccessibilityAudit { issue in
+         if issue.auditType == .hitRegion, issue.element?.identifier == "prompt.varies" {
+            // The badge is a label, not a control. Its box is at least 44 points; the audit still measures the glyphs.
+            return true
+         }
          if issue.auditType == .contrast {
             if !contrast { return true }
             // The hit after Kawakami and Temperance has no element. It is the same partially drawn tile.

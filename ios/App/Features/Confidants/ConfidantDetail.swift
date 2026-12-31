@@ -207,7 +207,10 @@ private struct VariesBadge: View {
       }
       .font(.caption)
       .foregroundStyle(Palette.caution)
+      .padding(.horizontal, 8)
+      .padding(.vertical, 14)
       .frame(minWidth: 44, minHeight: 44)
+      .contentShape(Rectangle())
       .accessibilityElement(children: .ignore)
       .accessibilityLabel("Varies")
       .accessibilityIdentifier("prompt.varies")
