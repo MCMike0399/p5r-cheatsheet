@@ -7,6 +7,9 @@ public struct GuideLibrary: Sendable {
    /// Each number is an index into `guide.personas`.
    public let recipes: [[[Int]]]
 
+   /// Folded once when the library loads.
+   public let searchIndex: SearchIndex
+
    private let confidantsByID: [Confidant.ID: Confidant]
    private let outingsByConfidant: [Confidant.ID: [Outing]]
    private let personaIndexByName: [String: Int]
@@ -69,6 +72,7 @@ public struct GuideLibrary: Sendable {
       return GuideLibrary(
          guide: guide,
          recipes: fusion.recipes,
+         searchIndex: SearchIndex(guide: guide),
          confidantsByID: confidantsByID,
          outingsByConfidant: outingsByConfidant,
          personaIndexByName: personaIndexByName
@@ -78,12 +82,14 @@ public struct GuideLibrary: Sendable {
    private init(
       guide: Guide,
       recipes: [[[Int]]],
+      searchIndex: SearchIndex,
       confidantsByID: [Confidant.ID: Confidant],
       outingsByConfidant: [Confidant.ID: [Outing]],
       personaIndexByName: [String: Int]
    ) {
       self.guide = guide
       self.recipes = recipes
+      self.searchIndex = searchIndex
       self.confidantsByID = confidantsByID
       self.outingsByConfidant = outingsByConfidant
       self.personaIndexByName = personaIndexByName

@@ -6,31 +6,211 @@ struct HomeScreen: View {
    @Environment(\.searchRequestID) private var searchRequestID
    @FocusState private var searchFocused: Bool
    @State private var query = ""
+   @State private var debounced = ""
+   @State private var expanded: Set<SearchCategory> = []
+
+   private let previewLimit = 5
 
    var body: some View {
       ScrollView {
-         VStack(alignment: .leading, spacing: 16) {
-            TextField("Search", text: $query)
-               .textFieldStyle(.roundedBorder)
-               .focused($searchFocused)
-               .accessibilityLabel("Search")
-            PlaceholderScreen(
-               title: "Home",
-               detail: counted(library?.guide.confidants.count, "confidants")
-            )
-            .frame(minHeight: 160)
-            NavigationLink("Crosswords", value: Route.crosswords(query: nil))
-            NavigationLink("Darts", value: Route.darts)
-            NavigationLink("Justine & Caroline", value: Route.twinOutings)
-            NavigationLink("Jazz Club", value: Route.jazzClub)
-            NavigationLink("About", value: Route.about)
+         VStack(alignment: .leading, spacing: 20) {
+            searchField
+            if SearchIndex.foldedQuery(debounced) != nil {
+               results(library?.searchIndex.search(debounced) ?? [])
+            } else if let library {
+               home(library)
+            }
          }
          .padding()
       }
+      .scrollDismissesKeyboard(.interactively)
       .background(Palette.background)
       .navigationTitle("Home")
+      .task(id: query) {
+         try? await Task.sleep(for: .milliseconds(150))
+         guard !Task.isCancelled else { return }
+         debounced = query
+      }
+      .onChange(of: debounced) { _, _ in
+         expanded = []
+      }
       .onChange(of: searchRequestID) { _, _ in
          searchFocused = true
+      }
+   }
+
+   private var searchField: some View {
+      TextField("Confidants, answers, personas", text: $query)
+         .textFieldStyle(.roundedBorder)
+         .textInputAutocapitalization(.never)
+         .autocorrectionDisabled()
+         .submitLabel(.search)
+         .focused($searchFocused)
+         .accessibilityLabel("Search")
+         .accessibilityHint("At least 2 characters. Finds confidants, answers, personas, and more.")
+         .accessibilityIdentifier("guide-search")
+   }
+
+   @ViewBuilder
+   private func home(_ library: GuideLibrary) -> some View {
+      VStack(alignment: .leading, spacing: 8) {
+         Text("P5R Cheatsheet")
+            .font(GuideFont.heading(.largeTitle))
+            .textCase(.uppercase)
+            .foregroundStyle(Palette.text)
+            .accessibilityAddTraits(.isHeader)
+         Text("Phantom Thieves field guide")
+            .font(.subheadline)
+            .foregroundStyle(Palette.textMuted)
+      }
+
+      SectionHeading(title: "Extras")
+      extraLink(
+         "Crosswords",
+         count: library.guide.crosswords.count,
+         noun: "answers",
+         identifier: "extras-crosswords",
+         route: .crosswords(query: nil)
+      )
+      extraLink(
+         "Darts",
+         count: library.guide.darts.count,
+         noun: "lines",
+         identifier: "extras-darts",
+         route: .darts
+      )
+      extraLink(
+         "Justine & Caroline",
+         count: library.guide.twinOutings.count,
+         noun: "outings",
+         identifier: "extras-twins",
+         route: .twinOutings
+      )
+
+      SectionHeading(title: "Quick tips")
+      Panel {
+         VStack(alignment: .leading, spacing: 10) {
+            tip("The best answer is worth 3 points with a matching Persona.")
+            tip("2 points is a decent answer.")
+            tip("Search starts at 2 characters and ignores accents, so arsene finds Arsène.")
+         }
+      }
+
+      NavigationLink(value: Route.about) {
+         linkLabel("About", detail: "Version, sources, and the fan-made note")
+      }
+      .buttonStyle(.plain)
+      .accessibilityIdentifier("extras-about")
+   }
+
+   private func extraLink(_ title: String, count: Int, noun: String, identifier: String, route: Route) -> some View {
+      NavigationLink(value: route) {
+         linkLabel(title, detail: "\(count) \(noun)")
+      }
+      .buttonStyle(.plain)
+      .accessibilityIdentifier(identifier)
+   }
+
+   private func linkLabel(_ title: String, detail: String) -> some View {
+      Panel {
+         VStack(alignment: .leading, spacing: 4) {
+            Text(title)
+               .font(.headline)
+               .foregroundStyle(Palette.text)
+            Text(detail)
+               .font(.subheadline)
+               .foregroundStyle(Palette.textMuted)
+         }
+         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+      }
+      .accessibilityElement(children: .combine)
+      .accessibilityLabel("\(title), \(detail)")
+   }
+
+   private func tip(_ text: String) -> some View {
+      Text(text)
+         .font(.subheadline)
+         .foregroundStyle(Palette.text)
+         .frame(maxWidth: .infinity, alignment: .leading)
+   }
+
+   @ViewBuilder
+   private func results(_ groups: [SearchGroup]) -> some View {
+      SectionHeading(title: "Search results")
+      if groups.isEmpty {
+         Text("No results")
+            .font(.title3)
+            .foregroundStyle(Palette.text)
+         Text("Try a name, a shadow, or an answer.")
+            .font(.subheadline)
+            .foregroundStyle(Palette.textMuted)
+      } else {
+         ForEach(groups) { group in
+            resultGroup(group)
+         }
+      }
+   }
+
+   private func resultGroup(_ group: SearchGroup) -> some View {
+      let showAll = expanded.contains(group.category)
+      let visible = showAll ? group.hits : Array(group.hits.prefix(previewLimit))
+      return VStack(alignment: .leading, spacing: 8) {
+         SectionHeading(title: group.category.heading, count: group.hits.count)
+         ForEach(visible) { hit in
+            NavigationLink(value: route(for: hit)) {
+               resultRow(hit)
+            }
+            .buttonStyle(.plain)
+         }
+         if group.hits.count > previewLimit, !showAll {
+            Button("Show all \(group.hits.count)") {
+               expanded.insert(group.category)
+            }
+            .font(.body.weight(.semibold))
+            .foregroundStyle(Palette.accentText)
+            .frame(minHeight: 44)
+         }
+      }
+   }
+
+   private func resultRow(_ hit: SearchHit) -> some View {
+      VStack(alignment: .leading, spacing: 2) {
+         HighlightedText(hit.title, query: debounced)
+            .font(.body.weight(.semibold))
+         if showsLine(hit) {
+            HighlightedText(hit.line, query: debounced)
+               .font(.subheadline)
+         }
+      }
+      .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+      .padding(.vertical, 4)
+      .accessibilityElement(children: .combine)
+      .accessibilityLabel(showsLine(hit) ? "\(hit.title). \(hit.line)" : hit.title)
+      .accessibilityIdentifier("search-hit-\(hit.id)")
+   }
+
+   private func showsLine(_ hit: SearchHit) -> Bool {
+      hit.line != hit.title && !hit.title.contains(hit.line)
+   }
+
+   private func route(for hit: SearchHit) -> Route {
+      switch hit.destination {
+      case .confidant(let id, let rank):
+         .confidant(id, rank: rank, query: debounced)
+      case .outing(let id):
+         .outing(id, query: debounced)
+      case .negotiation(let id):
+         .negotiation(id, query: debounced)
+      case .persona(let name):
+         .persona(name)
+      case .crosswords:
+         .crosswords(query: debounced)
+      case .darts:
+         .darts
+      case .twinOutings:
+         .twinOutings
+      case .jazzClub:
+         .jazzClub
       }
    }
 }
