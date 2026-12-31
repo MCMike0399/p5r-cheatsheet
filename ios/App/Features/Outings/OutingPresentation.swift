@@ -124,25 +124,8 @@ struct OutingBadge: View {
       .background(tint.opacity(0.16), in: CutCorner(cut: 8))
       .accessibilityElement(children: .combine)
       .accessibilityLabel(title)
-      .modifier(OutingBadgeAccess(hint: hint, identifier: identifier))
-   }
-}
-
-/// Applies a hint or identifier only when the badge has one, so other badges stay unlabeled.
-private struct OutingBadgeAccess: ViewModifier {
-   let hint: String?
-   let identifier: String?
-
-   func body(content: Content) -> some View {
-      if let hint, let identifier {
-         content.accessibilityHint(hint).accessibilityIdentifier(identifier)
-      } else if let hint {
-         content.accessibilityHint(hint)
-      } else if let identifier {
-         content.accessibilityIdentifier(identifier)
-      } else {
-         content
-      }
+      .accessibilityIdentifier(identifier ?? "")
+      .accessibilityHint(hint ?? "")
    }
 }
 

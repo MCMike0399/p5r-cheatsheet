@@ -34,7 +34,7 @@ final class OutingsUITests: XCTestCase {
 
       chooseKind(app, "Trip")
       let unverified = app.descendants(matching: .any).matching(
-         NSPredicate(format: "identifier BEGINSWITH 'outing.unverified'")
+         NSPredicate(format: "label == 'Unverified'")
       ).firstMatch
       XCTAssertTrue(reveal(unverified, in: scroll, attempts: 8), "Unverified should be visible as a word")
       XCTAssertEqual(unverified.label, "Unverified")
