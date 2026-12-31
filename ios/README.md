@@ -35,11 +35,13 @@ xcodebuild test -project P5RGuide.xcodeproj -scheme P5RGuide \
    -destination 'platform=iOS Simulator,name=iPhone 17'
 ```
 
+That scheme builds the app and runs the GuideKit unit tests. The five-tab launch test is the `P5RGuideUI` scheme.
+
 `P5RGuide.xcodeproj` and `App/Info.plist` are generated. Do not commit them.
 
 GuideKit has no UI. From the repo root, `swift test --package-path ios/GuideKit` runs its tests. On Linux the same command works inside the Swift 6 toolchain.
 
-GitHub Actions (`.github/workflows/ios.yml`) runs `xcodegen`, a simulator build, and the tests on `macos-26` when `ios/` or the exporter changes.
+GitHub Actions (`.github/workflows/ios.yml`) runs the required `mac` job on pull requests and on pushes to `main`: `xcodegen`, a simulator build, and the GuideKit tests. A separate `launch` job boots a simulator, runs `P5RGuideUI` once and retries once, and is allowed to fail. A new push cancels the run it replaces.
 
 ## Seams for the feature slices
 

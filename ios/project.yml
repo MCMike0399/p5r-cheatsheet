@@ -67,14 +67,21 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).uitests
         GENERATE_INFOPLIST_FILE: true
 schemes:
+  # Required check: build the app and run GuideKit. The launch test is P5RGuideUI.
   P5RGuide:
     build:
       targets:
         P5RGuide: all
-        P5RGuideUITests: [test]
     test:
       targets:
         - package: GuideKit/GuideKitTests
-        - P5RGuideUITests
     archive:
       config: Release
+  P5RGuideUI:
+    build:
+      targets:
+        P5RGuide: [test]
+        P5RGuideUITests: [test]
+    test:
+      targets:
+        - P5RGuideUITests
