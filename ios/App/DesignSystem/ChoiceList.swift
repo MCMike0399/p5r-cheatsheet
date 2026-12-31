@@ -55,6 +55,12 @@ struct ChoiceList: View {
                .foregroundStyle(Palette.good)
                .accessibilityHidden(true)
          }
+         if let number = choice.number {
+            Text("\(number).")
+               .font(.body.monospacedDigit())
+               .foregroundStyle(Palette.textMuted)
+               .accessibilityHidden(true)
+         }
          HighlightedText(choice.text, query: query)
             .font(.body)
             .foregroundStyle(Palette.text)
@@ -101,11 +107,8 @@ struct ChoiceList: View {
 
    private func guestLine(_ guest: GuestPayout) -> String {
       let name = guestName(guest.confidant)
-      if arcanaMatch {
-         return "Also gives \(name) \(signed(guest.withMatch))"
-      }
-      if let without = guest.withoutMatch {
-         return "Also gives \(name) \(signed(without))"
+      if let points = guest.shownPoints(arcanaMatch: arcanaMatch) {
+         return "Also gives \(name) \(signed(points))"
       }
       return "Also gives \(name) ?"
    }
@@ -132,11 +135,10 @@ struct ChoiceList: View {
       if let tag = choice.tag { parts.append(tag + ".") }
       for guest in choice.guests ?? [] {
          let name = guestName(guest.confidant)
-         if !arcanaMatch, guest.withoutMatch == nil {
-            parts.append("Also gives \(name), points unknown.")
-         } else {
-            let points = arcanaMatch ? guest.withMatch : (guest.withoutMatch ?? guest.withMatch)
+         if let points = guest.shownPoints(arcanaMatch: arcanaMatch) {
             parts.append("Also gives \(name) \(points) points.")
+         } else {
+            parts.append("Also gives \(name) ? Points unknown.")
          }
       }
       return parts.joined(separator: " ")
