@@ -86,7 +86,8 @@ struct OutingCard: View {
                title: "Unverified",
                systemImage: "exclamationmark.triangle",
                tint: Palette.caution,
-               hint: "No source corroborates this record."
+               hint: "No source corroborates this record.",
+               identifier: "outing.unverified.\(outing.id)"
             )
          }
       }
