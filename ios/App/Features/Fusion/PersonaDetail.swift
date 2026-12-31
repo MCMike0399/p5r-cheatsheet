@@ -38,7 +38,8 @@ struct PersonaDetail: View {
                   .accessibilityLabel(persona.name)
                   .accessibilityAddTraits(.isHeader)
                Text("\(persona.arcana.rawValue) · Lv \(persona.level)")
-                  .font(.title3.monospacedDigit())
+                  .font(.title3)
+                  .monospacedDigit()
                   .foregroundStyle(Palette.textMuted)
                Text(line.text)
                   .font(.body)
@@ -88,8 +89,12 @@ private struct RecipeRow: View {
       ForEach(ingredients.indices, id: \.self) { index in
          if index > 0 {
             Text("+")
-               .font(.title3.weight(.bold))
+               .font(.title3)
+               .fontWeight(.bold)
                .foregroundStyle(Palette.accentText)
+               .padding(.horizontal, 4)
+               .fixedSize()
+               .layoutPriority(1)
                .accessibilityLabel("plus")
          }
          IngredientLink(persona: ingredients[index])
@@ -104,18 +109,23 @@ private struct IngredientLink: View {
       NavigationLink(value: Route.persona(persona.id)) {
          VStack(alignment: .leading, spacing: 2) {
             Text(persona.name)
-               .font(.body.weight(.semibold))
+               .font(.body)
+               .fontWeight(.semibold)
                .foregroundStyle(Palette.text)
                .multilineTextAlignment(.leading)
+               .fixedSize(horizontal: false, vertical: true)
             Text("\(persona.arcana.rawValue) · Lv \(persona.level)")
-               .font(.footnote.monospacedDigit())
+               .font(.footnote)
+               .monospacedDigit()
                .foregroundStyle(Palette.textMuted)
+               .fixedSize(horizontal: false, vertical: true)
          }
          .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
-         .padding(8)
+         .padding(12)
          .background(Palette.background, in: CutCorner(cut: 8))
       }
       .buttonStyle(.plain)
+      .font(.body)
       .accessibilityLabel("\(persona.name), \(persona.arcana.rawValue), level \(persona.level)")
    }
 }

@@ -48,7 +48,8 @@ struct FusionScreen: View {
             .padding(.horizontal, 16)
 
          Text("\(shown.count) of \(personas.count) personas")
-            .font(.subheadline.monospacedDigit())
+            .font(.subheadline)
+            .monospacedDigit()
             .foregroundStyle(Palette.textMuted)
             .padding(.horizontal, 16)
             .accessibilityIdentifier("fusion.count")
@@ -115,10 +116,12 @@ private struct PersonaRow: View {
       HStack(alignment: .firstTextBaseline, spacing: 12) {
          VStack(alignment: .leading, spacing: 2) {
             HighlightedText(persona.name, query: query)
-               .font(.body.weight(.semibold))
+               .font(.body)
+               .fontWeight(.semibold)
                .foregroundStyle(Palette.text)
             Text("\(persona.arcana.rawValue) · Lv \(persona.level)")
-               .font(.subheadline.monospacedDigit())
+               .font(.subheadline)
+               .monospacedDigit()
                .foregroundStyle(Palette.textMuted)
          }
          .frame(maxWidth: .infinity, alignment: .leading)
@@ -148,7 +151,8 @@ private struct FilterMenuLabel: View {
          }
          Spacer(minLength: 8)
          Image(systemName: "chevron.down")
-            .font(.footnote.weight(.semibold))
+            .font(.footnote)
+            .fontWeight(.semibold)
             .foregroundStyle(Palette.accentText)
             .accessibilityHidden(true)
       }

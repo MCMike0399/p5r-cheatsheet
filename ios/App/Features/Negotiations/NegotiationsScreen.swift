@@ -51,7 +51,8 @@ struct NegotiationsScreen: View {
             .padding(.horizontal, 16)
 
          Text("\(shown.count) of \(negotiations.count) questions")
-            .font(.subheadline.monospacedDigit())
+            .font(.subheadline)
+            .monospacedDigit()
             .foregroundStyle(Palette.textMuted)
             .padding(.horizontal, 16)
             .accessibilityIdentifier("negotiation.count")
@@ -229,7 +230,8 @@ private struct FilterMenuLabel: View {
          }
          Spacer(minLength: 8)
          Image(systemName: "chevron.down")
-            .font(.footnote.weight(.semibold))
+            .font(.footnote)
+            .fontWeight(.semibold)
             .foregroundStyle(Palette.accentText)
             .accessibilityHidden(true)
       }

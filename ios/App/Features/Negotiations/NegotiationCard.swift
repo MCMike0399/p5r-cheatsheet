@@ -135,7 +135,8 @@ private struct OutcomeCell: View {
                   .foregroundStyle(Palette.caution)
             }
          }
-         .font(.title2.weight(.bold))
+         .font(.title2)
+         .fontWeight(.bold)
          .foregroundStyle(color(outcome))
       } else {
          HStack(alignment: .firstTextBaseline, spacing: 6) {
@@ -147,7 +148,8 @@ private struct OutcomeCell: View {
                   .foregroundStyle(Palette.caution)
             }
          }
-         .font(prominent ? .title2.weight(.bold) : .subheadline.weight(.semibold))
+         .font(prominent ? .title2 : .subheadline)
+         .fontWeight(prominent ? .bold : .semibold)
          .foregroundStyle(color(outcome))
       }
    }
