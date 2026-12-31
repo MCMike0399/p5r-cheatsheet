@@ -83,7 +83,7 @@ struct ConfidantDetail: View {
                scroll(proxy, to: ConfidantDetail.outingsID)
             } label: {
                Label("\(outingCount) outings", systemImage: "calendar")
-                  .font(.subheadline.weight(.semibold))
+                  .font(.subheadline)
                   .foregroundStyle(Palette.guest)
                   .padding(.horizontal, 12)
                   .frame(minHeight: 44)
@@ -121,7 +121,7 @@ struct ConfidantDetail: View {
                   .multilineTextAlignment(.leading)
                   .frame(maxWidth: .infinity, alignment: .leading)
                Image(systemName: open ? "chevron.down" : "chevron.right")
-                  .font(.body.weight(.semibold))
+                  .font(.body)
                   .foregroundStyle(Palette.accentText)
                   .accessibilityHidden(true)
             }
@@ -131,6 +131,7 @@ struct ConfidantDetail: View {
             .contentShape(Rectangle())
          }
          .buttonStyle(.plain)
+         .accessibilityElement(children: .ignore)
          .accessibilityLabel(rank.title)
          .accessibilityValue(open ? "Expanded" : "Collapsed")
          .accessibilityHint(
@@ -204,7 +205,7 @@ private struct VariesBadge: View {
          Text("Varies")
             .textCase(.uppercase)
       }
-      .font(.caption.weight(.bold))
+      .font(.caption)
       .foregroundStyle(Palette.caution)
       .accessibilityElement(children: .ignore)
       .accessibilityLabel("Varies")

@@ -23,14 +23,33 @@ struct ConfidantsScreen: View {
    private var grid: some View {
       GeometryReader { proxy in
          let inset = CGFloat(ConfidantFacts.gridHorizontalInset)
+         let spacing = CGFloat(ConfidantFacts.gridSpacing)
          let width = max(0, proxy.size.width - inset * 2)
+         let count = ConfidantFacts.columnCount(
+            contentWidth: Double(width),
+            accessibilitySize: dynamicTypeSize.isAccessibilitySize
+         )
+         let confidants = library?.guide.confidants ?? []
          ScrollView {
-            LazyVGrid(columns: columns(for: width), spacing: CGFloat(ConfidantFacts.gridSpacing)) {
-               ForEach(library?.guide.confidants ?? []) { confidant in
-                  NavigationLink(value: Route.confidant(confidant.id, rank: nil, query: nil)) {
-                     ConfidantTile(confidant: confidant)
+            VStack(spacing: spacing) {
+               ForEach(rows(confidants, count: count)) { row in
+                  HStack(alignment: .top, spacing: spacing) {
+                     ForEach(row.confidants) { confidant in
+                        NavigationLink(value: Route.confidant(confidant.id, rank: nil, query: nil)) {
+                           ConfidantTile(confidant: confidant)
+                        }
+                        .buttonStyle(.plain)
+                        .frame(maxWidth: .infinity, alignment: .top)
+                        .accessibilityElement(children: .ignore)
+                        .accessibilityLabel("\(confidant.name), \(confidant.arcana.rawValue)")
+                        .accessibilityIdentifier("confidant.\(confidant.id.rawValue)")
+                     }
+                     ForEach(0..<max(0, count - row.confidants.count), id: \.self) { _ in
+                        Color.clear
+                           .frame(maxWidth: .infinity)
+                           .accessibilityHidden(true)
+                     }
                   }
-                  .buttonStyle(.plain)
                }
             }
             .padding(inset)
@@ -38,14 +57,23 @@ struct ConfidantsScreen: View {
       }
    }
 
-   private func columns(for width: CGFloat) -> [GridItem] {
-      let count = ConfidantFacts.columnCount(
-         contentWidth: Double(width),
-         accessibilitySize: dynamicTypeSize.isAccessibilitySize
-      )
-      let spacing = CGFloat(ConfidantFacts.gridSpacing)
-      return Array(repeating: GridItem(.flexible(), spacing: spacing), count: count)
+   private func rows(_ confidants: [Confidant], count: Int) -> [ConfidantRow] {
+      let size = max(count, 1)
+      var index = 0
+      var rows: [ConfidantRow] = []
+      while index < confidants.count {
+         let end = min(index + size, confidants.count)
+         let slice = Array(confidants[index..<end])
+         rows.append(ConfidantRow(id: slice[0].id.rawValue, confidants: slice))
+         index = end
+      }
+      return rows
    }
+}
+
+private struct ConfidantRow: Identifiable {
+   let id: String
+   let confidants: [Confidant]
 }
 
 private struct ConfidantTile: View {
@@ -60,7 +88,7 @@ private struct ConfidantTile: View {
             .frame(minWidth: 44, minHeight: 44)
             .background(Palette.accentFill, in: CutCorner(cut: 12))
          Text(confidant.shortName)
-            .font(.subheadline.weight(.semibold))
+            .font(.subheadline)
             .foregroundStyle(Palette.text)
             .multilineTextAlignment(.center)
             .fixedSize(horizontal: false, vertical: true)
@@ -74,9 +102,6 @@ private struct ConfidantTile: View {
       .padding(10)
       .background(Palette.panel, in: CutCorner())
       .contentShape(Rectangle())
-      .accessibilityElement(children: .ignore)
-      .accessibilityLabel("\(confidant.name), \(confidant.arcana.rawValue)")
-      .accessibilityIdentifier("confidant.\(confidant.id.rawValue)")
    }
 }
 
