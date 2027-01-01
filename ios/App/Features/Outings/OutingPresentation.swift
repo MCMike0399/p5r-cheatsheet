@@ -108,6 +108,8 @@ struct OutingBadge: View {
    var identifier: String?
    var query: String?
 
+   @Environment(\.colorScheme) private var colorScheme
+
    var body: some View {
       HStack(spacing: 4) {
          if let systemImage {
@@ -121,7 +123,7 @@ struct OutingBadge: View {
       .foregroundStyle(tint)
       .padding(.horizontal, 8)
       .padding(.vertical, 4)
-      .background(tint.opacity(0.16), in: CutCorner(cut: 8))
+      .background(tint.opacity(AccentWash.amount(colorScheme)), in: CutCorner(cut: 8))
       .accessibilityElement(children: .combine)
       .accessibilityLabel(title)
       .accessibilityIdentifier(identifier ?? "")

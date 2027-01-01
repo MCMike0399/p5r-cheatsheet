@@ -1,7 +1,7 @@
 import SwiftUI
 import GuideKit
 
-enum AppTab: Hashable {
+enum AppTab: String, Hashable {
    case home, confidants, outings, negotiate, fusion
 }
 
@@ -34,7 +34,7 @@ extension EnvironmentValues {
 
 struct RootView: View {
    @State private var library: GuideLibrary?
-   @State private var tab: AppTab = .home
+   @SceneStorage("p5r.selectedTab") private var tab: AppTab = .home
    @State private var searchRequestID = 0
 
    var body: some View {
