@@ -75,6 +75,26 @@ final class OutingsUITests: XCTestCase {
       XCTAssertFalse(fixed.label.contains("55"), fixed.label)
    }
 
+   func testAccessibilityAuditOnTheCalendarAndJazz() throws {
+      let app = XCUIApplication()
+      app.launch()
+      GuideUI.open("Outings", in: app)
+      XCTAssertTrue(app.scrollViews["outings.scroll"].waitForExistence(timeout: 12))
+      try app.performAccessibilityAudit { issue in
+         GuideAudit.ignored(issue, in: app)
+      }
+
+      let matches = app.buttons.matching(NSPredicate(format: "label == %@", "Jazz Club")).allElementsBoundByIndex
+      XCTAssertFalse(matches.isEmpty, "Jazz Club control should be on the Outings screen")
+      let jazz = matches.first { $0.isHittable } ?? matches[0]
+      XCTAssertTrue(jazz.waitForExistence(timeout: 5))
+      jazz.tap()
+      XCTAssertTrue(app.navigationBars["Jazz Club"].waitForExistence(timeout: 5))
+      try app.performAccessibilityAudit { issue in
+         GuideAudit.ignored(issue, in: app)
+      }
+   }
+
    /// `exists` returns immediately. `isHittable` on a row the lazy list has not built yet retries for seconds,
    /// which burned the whole launch job before the calendar ever reached November.
    @discardableResult

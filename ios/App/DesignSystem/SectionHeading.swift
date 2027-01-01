@@ -9,6 +9,7 @@ struct SectionHeading: View {
          SlantedBar()
             .fill(Palette.accentFill)
             .frame(width: 8)
+            .accessibilityHidden(true)
          Text(title)
             .font(GuideFont.heading(.title3))
             .textCase(.uppercase)

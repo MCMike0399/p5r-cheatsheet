@@ -2,6 +2,13 @@ import XCTest
 
 @MainActor
 final class NegotiateFusionUITests: XCTestCase {
+   override func tearDown() {
+      // A missing-element tap raises an Objective-C exception, which skips a
+      // Swift defer. Landscape must not leak into the next test class.
+      XCUIDevice.shared.orientation = .portrait
+      super.tearDown()
+   }
+
    func testJatayuKeepsEveryQuestionAndMarksUnconfirmedOutcomes() throws {
       let app = XCUIApplication()
       app.launch()
@@ -32,6 +39,38 @@ final class NegotiateFusionUITests: XCTestCase {
       }
 
       try audit(app)
+   }
+
+   func testNegotiateLandscapeScrollsTheFiltersAway() throws {
+      XCUIDevice.shared.orientation = .landscapeLeft
+      defer { XCUIDevice.shared.orientation = .portrait }
+      let app = XCUIApplication()
+      app.launch()
+      GuideUI.open("Negotiate", in: app)
+
+      let count = app.staticTexts["negotiation.count"]
+      XCTAssertTrue(count.waitForExistence(timeout: 20))
+      XCTAssertEqual(count.label, "270 of 270 questions")
+      XCTAssertGreaterThan(app.frame.width, app.frame.height, "Negotiate should be in landscape")
+      try audit(app)
+      let top = count.frame.minY
+      // The centre of a landscape phone is the search field, and a drag that
+      // starts past the bottom edge rotates the simulator back to portrait.
+      // Start just above the tab bar, on a question, and flick upward.
+      // Auditing after that flick walks every row the list has built and times out.
+      let height = app.frame.height
+      // iPad landscape has a sidebar, not a tab bar. Start just above the
+      // bottom edge either way, on a question rather than the search field.
+      let band = app.tabBars.firstMatch.exists
+         ? app.tabBars.firstMatch.frame.minY - 36
+         : height - 80
+      let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: band / height))
+      let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.18))
+      start.press(forDuration: 0.01, thenDragTo: end, withVelocity: .fast, thenHoldForDuration: 0)
+      XCTAssertGreaterThan(app.frame.width, app.frame.height, "The drag should leave the phone in landscape")
+      if count.exists {
+         XCTAssertLessThan(count.frame.minY, top, "Filters should scroll with the questions in landscape")
+      }
    }
 
    func testArseneSearchDrillsTwoIngredientsAndReturns() throws {
@@ -78,11 +117,18 @@ final class NegotiateFusionUITests: XCTestCase {
    /// The field is an in-content text field with the search trait. XCTest may
    /// report it as a search field or a text field depending on the trait.
    private func searchField(_ label: String, in app: XCUIApplication, timeout: TimeInterval = 20) -> XCUIElement {
-      let search = app.searchFields[label]
-      if search.waitForExistence(timeout: timeout) { return search }
-      let text = app.textFields[label]
-      XCTAssertTrue(text.waitForExistence(timeout: 5), "Missing search field \(label)")
-      return text
+      // iPad reports the same UITextField as a search field and a text field,
+      // so a typed query misses it. The label is on the field itself.
+      let field = app.descendants(matching: .any).matching(
+         NSPredicate(
+            format: "label == %@ AND (elementType == %d OR elementType == %d)",
+            label,
+            XCUIElement.ElementType.searchField.rawValue,
+            XCUIElement.ElementType.textField.rawValue
+         )
+      ).firstMatch
+      XCTAssertTrue(field.waitForExistence(timeout: timeout), "Missing search field \(label)")
+      return field
    }
 
    private func tapIngredient(_ name: String, in app: XCUIApplication) {
