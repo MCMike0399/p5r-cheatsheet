@@ -10,6 +10,7 @@ struct ConfidantDetail: View {
    @Environment(\.accessibilityReduceMotion) private var reduceMotion
    @AppStorage(GuideSettings.arcanaMatchKey) private var arcanaMatch = true
    @State private var openRanks: Set<String>
+   @State private var didJumpToRank = false
 
    init(id: Confidant.ID, rank: Rank.ID?, query: String?) {
       self.id = id
@@ -56,12 +57,19 @@ struct ConfidantDetail: View {
                }
             }
             .padding(16)
+            .readableColumn()
          }
          .task(id: rank) {
-            guard let open = ConfidantFacts.initiallyOpenRankID(in: confidant, requested: rank) else { return }
+            guard !didJumpToRank else { return }
+            guard let open = ConfidantFacts.initiallyOpenRankID(in: confidant, requested: rank) else {
+               didJumpToRank = true
+               return
+            }
             openRanks.insert(open)
             try? await Task.sleep(for: .milliseconds(50))
+            guard !Task.isCancelled else { return }
             scroll(proxy, to: open)
+            didJumpToRank = true
          }
       }
    }
@@ -139,7 +147,7 @@ struct ConfidantDetail: View {
                ? "Includes an answer that changes with the matching Persona toggle."
                : "Shows every answer in this rank."
          )
-         .accessibilityAddTraits(.isHeader)
+         .accessibilityAddTraits([.isButton, .isHeader])
          .accessibilityIdentifier("rank.\(rank.id)")
 
          if open {
@@ -208,7 +216,6 @@ private struct VariesBadge: View {
       .font(.caption)
       .foregroundStyle(Palette.caution)
       .padding(.horizontal, 8)
-      .padding(.vertical, 14)
       .frame(minWidth: 44, minHeight: 44)
       .contentShape(Rectangle())
       .accessibilityElement(children: .ignore)

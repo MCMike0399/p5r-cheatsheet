@@ -99,9 +99,9 @@ struct ChoiceList: View {
    }
 
    private func alternate(_ choice: Choice) -> Int? {
+      let shown = arcanaMatch ? choice.withMatch : choice.withoutMatch
       let other = arcanaMatch ? choice.withoutMatch : choice.withMatch
-      let wanted = arcanaMatch ? choice.withMatch : choice.withoutMatch
-      guard wanted != nil else { return nil }
+      guard let shown, let other, other != shown else { return nil }
       return other
    }
 
@@ -152,7 +152,9 @@ struct ChoiceList: View {
    }
 
    private func signed(_ points: Int) -> String {
-      points > 0 ? "+\(points)" : "\(points)"
+      if points > 0 { return "+\(points)" }
+      if points == 0 { return "+0" }
+      return "\(points)"
    }
 
    private func pointColor(_ points: Int) -> Color {

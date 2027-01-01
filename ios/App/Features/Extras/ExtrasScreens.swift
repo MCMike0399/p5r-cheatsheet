@@ -14,6 +14,7 @@ struct CrosswordsScreen: View {
       let shown = filtered(items)
       ScrollView {
          VStack(alignment: .leading, spacing: 12) {
+            GuideSearchField(prompt: "Clue or answer", text: $filter)
             Text("\(items.count) answers, in puzzle order. The number is the same whichever day you solve them.")
                .font(.subheadline)
                .foregroundStyle(Palette.textMuted)
@@ -35,7 +36,6 @@ struct CrosswordsScreen: View {
       }
       .background(Palette.background)
       .navigationTitle("Crosswords")
-      .searchable(text: $filter, prompt: "Clue or answer")
    }
 
    private func filtered(_ items: [Crossword]) -> [Crossword] {
@@ -58,7 +58,7 @@ struct CrosswordsScreen: View {
          }
          .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
       }
-      .accessibilityElement(children: .combine)
+      .accessibilityElement(children: .ignore)
       .accessibilityLabel("Number \(item.number). Answer \(item.answer). \(item.clue)")
    }
 }
@@ -158,10 +158,11 @@ struct AboutScreen: View {
             Text(versionLabel(version: version, build: build))
                .font(.body.monospacedDigit())
                .foregroundStyle(Palette.text)
-               .accessibilityLabel("Version \(version), build \(build)")
+               .fixedSize(horizontal: false, vertical: true)
+               .frame(maxWidth: .infinity, alignment: .leading)
 
             SectionHeading(title: "Sources")
-            Text("Facts are compiled from the sources below. The wiki’s terms, and the two repositories with no licence file, still need a check before this guide is offered outside internal testing.")
+            Text("Facts are compiled from the sources below.")
                .font(.subheadline)
                .foregroundStyle(Palette.textMuted)
             ForEach(AboutSource.all) { source in
@@ -170,12 +171,19 @@ struct AboutScreen: View {
                      Text(source.name)
                         .font(.body.weight(.semibold))
                         .foregroundStyle(Palette.accentText)
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                      Text(source.detail)
                         .font(.subheadline)
                         .foregroundStyle(Palette.text)
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                   }
                   .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                }
+               .buttonStyle(.plain)
             }
          }
          .padding()

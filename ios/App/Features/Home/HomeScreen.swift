@@ -22,6 +22,7 @@ struct HomeScreen: View {
             }
          }
          .padding()
+         .readableColumn()
       }
       .scrollDismissesKeyboard(.interactively)
       .background(Palette.background)
@@ -92,7 +93,7 @@ struct HomeScreen: View {
       SectionHeading(title: "Quick tips")
       Panel {
          VStack(alignment: .leading, spacing: 10) {
-            tip("The best answer is worth 3 points with a matching Persona.")
+            tip("+3 is the highest an answer can score. The star marks the best one.")
             tip("2 points is a decent answer.")
             tip("Search starts at 2 characters and ignores accents, so arsene finds Arsène.")
          }
@@ -192,9 +193,11 @@ struct HomeScreen: View {
       VStack(alignment: .leading, spacing: 2) {
          HighlightedText(hit.title, query: debounced)
             .font(.body.weight(.semibold))
+            .foregroundStyle(Palette.text)
          if showsLine(hit) {
             HighlightedText(hit.line, query: debounced)
                .font(.subheadline)
+               .foregroundStyle(Palette.textMuted)
          }
       }
       .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
