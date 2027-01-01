@@ -104,6 +104,10 @@ shared tab list in `components/layout/tabs.ts` — add a tab there, not in each 
 
 Provenance and corrections: `docs/audits/`.
 
+## iOS app
+
+A SwiftUI app lives under `ios/`. `src/data` is still the only place facts are edited. `bun run ios:data` exports that data into `ios/GuideKit`; `bun run ios:data --check` exits 1 when the committed JSON is stale. The exporter fails on a record it does not understand. Recipe order for the graph and the export is `src/fusion/sortRecipes.ts` (fewest ingredients, then lowest combined level). The Xcode project is generated from `ios/project.yml` and is not committed. Build steps and the settled bundle id are in `ios/README.md`. The screen split is in `ios/DESIGN.md`.
+
 ## Formatting
 
 Prettier with **3-space tabs** and **130 char print width** (see `.prettierrc`). Path alias `@/*` maps to `./src/*`.
