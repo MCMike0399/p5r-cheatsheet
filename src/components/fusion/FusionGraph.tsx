@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useData } from "../../context/DataContext";
+import { sortRecipes } from "../../fusion/sortRecipes";
 import { Panel } from "../ui/Panel";
 import type { Obtainability, Recipe } from "../../types/fusion";
 
@@ -40,12 +41,8 @@ export const FusionGraph = ({ rootName }: FusionGraphProps) => {
 
    const allRecipes = fusion.recipesFor(currentName);
    const isLeaf = allRecipes.length === 0;
-   // Easiest first (fewest ingredients, then lowest combined level); cap the list so a
-   // persona with 100+ recipes (e.g. Hecatoncheires) stays instant to render.
-   const recipeCost = (r: Recipe) => r.ingredients.reduce((s, n) => s + (fusion.getPersona(n)?.level ?? 0), 0);
-   const recipes = [...allRecipes]
-      .sort((a, b) => a.ingredients.length - b.ingredients.length || recipeCost(a) - recipeCost(b))
-      .slice(0, RECIPE_CAP);
+   // Cap the list so a persona with 100+ recipes (e.g. Hecatoncheires) stays instant to render.
+   const recipes = sortRecipes(allRecipes, (name) => fusion.getPersona(name)?.level ?? 0).slice(0, RECIPE_CAP);
 
    const pushNode = (name: string) => {
       if (name === currentName) return;

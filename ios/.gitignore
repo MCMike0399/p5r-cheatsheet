@@ -1,0 +1,7 @@
+*.xcodeproj
+App/Info.plist
+Config/Local.xcconfig
+build/
+.build/
+GuideKit/.build/
+**/.swiftpm/
