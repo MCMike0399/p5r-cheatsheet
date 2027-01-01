@@ -5,14 +5,20 @@ on:
     paths:
       - "ios/**"
       - "scripts/export-ios-data.ts"
-      - "src/fusion/sortRecipes.ts"
+      - "src/data/**"
+      - "src/utils/**"
+      - "src/fusion/**"
+      - "package.json"
       - ".github/workflows/ios.yml"
   push:
     branches: [main]
     paths:
       - "ios/**"
       - "scripts/export-ios-data.ts"
-      - "src/fusion/sortRecipes.ts"
+      - "src/data/**"
+      - "src/utils/**"
+      - "src/fusion/**"
+      - "package.json"
       - ".github/workflows/ios.yml"
 
 # One run per PR or branch. A new push cancels the run it replaces.
@@ -21,6 +27,18 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Check the exported iOS data
+        run: |
+          bun install --frozen-lockfile
+          bun run ios:data --check
+
   mac:
     runs-on: macos-26
     steps:

@@ -41,7 +41,7 @@ That scheme builds the app and runs the GuideKit unit tests. The five-tab launch
 
 GuideKit has no UI. From the repo root, `swift test --package-path ios/GuideKit` runs its tests. On Linux the same command works inside the Swift 6 toolchain.
 
-GitHub Actions (`.github/workflows/ios.yml`) runs the required `mac` job on pull requests and on pushes to `main`: `xcodegen`, a simulator build, and the GuideKit tests. A separate `launch` job boots a simulator, runs `P5RGuideUI` once and retries once, and is allowed to fail. A new push cancels the run it replaces.
+GitHub Actions (`.github/workflows/ios.yml`) runs two required jobs on pull requests and on pushes to `main`: `mac` (`xcodegen`, a simulator build, and the GuideKit tests) and `data` (Linux, `bun run ios:data --check`). The workflow also runs when `src/data`, `src/utils`, `src/fusion`, or `package.json` changes. A separate `launch` job boots a simulator, runs `P5RGuideUI` once and retries once, and is allowed to fail. A new push cancels the run it replaces.
 
 ## Seams for the feature slices
 
