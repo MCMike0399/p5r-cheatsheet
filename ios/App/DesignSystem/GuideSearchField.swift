@@ -16,27 +16,58 @@ struct GuideSearchField: View {
    var identifier: String?
    var focused: FocusState<Bool>.Binding?
 
+   @FocusState private var internalFocused: Bool
+
    var body: some View {
-      ZStack(alignment: .leading) {
-         if text.isEmpty {
-            Text(prompt)
-               .font(.body)
-               .foregroundStyle(Palette.textMuted)
-               .fixedSize(horizontal: false, vertical: true)
-               .allowsHitTesting(false)
-               .accessibilityHidden(true)
+      HStack(spacing: 0) {
+         ZStack(alignment: .leading) {
+            if text.isEmpty {
+               Text(prompt)
+                  .font(.body)
+                  .foregroundStyle(Palette.textMuted)
+                  .fixedSize(horizontal: false, vertical: true)
+                  .allowsHitTesting(false)
+                  .accessibilityHidden(true)
+            }
+            field
          }
-         field
+         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+         if !text.isEmpty {
+            Button(action: clear) {
+               Image(systemName: "xmark.circle.fill")
+                  .font(.body)
+                  .foregroundStyle(Palette.textMuted)
+                  .frame(width: 44, height: 44)
+                  .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Clear search")
+         }
       }
-      .padding(.horizontal, 16)
-      .padding(.vertical, 14)
+      .padding(.leading, 16)
+      .padding(.trailing, text.isEmpty ? 16 : 0)
       .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+      .contentShape(Rectangle())
+      .onTapGesture(perform: focus)
       .background(Palette.panel, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
       .overlay {
          RoundedRectangle(cornerRadius: 10, style: .continuous)
             .strokeBorder(Palette.textMuted.opacity(0.55), lineWidth: 1)
             .allowsHitTesting(false)
+            .accessibilityHidden(true)
       }
+   }
+
+   private func focus() {
+      if let focused {
+         focused.wrappedValue = true
+      } else {
+         internalFocused = true
+      }
+   }
+
+   private func clear() {
+      text = ""
    }
 
    private var field: some View {
@@ -45,7 +76,6 @@ struct GuideSearchField: View {
          .textInputAutocapitalization(.never)
          .autocorrectionDisabled()
          .submitLabel(.search)
-         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
          .accessibilityLabel(label ?? prompt)
          .modifier(OptionalAccessibilityHint(hint: hint))
          .modifier(OptionalAccessibilityIdentifier(identifier: identifier))
@@ -58,6 +88,7 @@ struct GuideSearchField: View {
             .focused(focused)
       } else {
          TextField("", text: $text)
+            .focused($internalFocused)
       }
    }
 }
