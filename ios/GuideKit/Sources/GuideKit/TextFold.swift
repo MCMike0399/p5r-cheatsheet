@@ -27,6 +27,8 @@ public enum TextFold {
       return FoldedText(folded: folded, origins: origins)
    }
 
+   private static let locale = Locale(identifier: "en_US_POSIX")
+
    private static func foldCharacter(_ character: Character) -> String {
       switch character {
       case "\u{2026}":
@@ -37,8 +39,8 @@ public enum TextFold {
          return "\""
       default:
          return String(character)
-            .folding(options: .diacriticInsensitive, locale: Locale(identifier: "en_US_POSIX"))
-            .lowercased(with: Locale(identifier: "en_US_POSIX"))
+            .folding(options: .diacriticInsensitive, locale: locale)
+            .lowercased(with: locale)
       }
    }
 }

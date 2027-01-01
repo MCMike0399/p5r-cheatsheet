@@ -253,12 +253,33 @@ public struct Negotiation: Decodable, Identifiable, Hashable, Sendable {
    public let question: String
    public let shadows: [String]
    public let answers: [Answer]
+   /// Folded once in `init`, so a filter redraw does not fold the catalogue again.
+   let foldedQuestion: String
+   let foldedShadows: [String]
+   let foldedAnswers: [String]
 
    public init(id: String, question: String, shadows: [String], answers: [Answer]) {
       self.id = id
       self.question = question
       self.shadows = shadows
       self.answers = answers
+      foldedQuestion = TextFold.fold(question)
+      foldedShadows = shadows.map(TextFold.fold)
+      foldedAnswers = answers.map { TextFold.fold($0.text) }
+   }
+
+   public init(from decoder: any Decoder) throws {
+      let container = try decoder.container(keyedBy: CodingKeys.self)
+      try self.init(
+         id: container.decode(String.self, forKey: .id),
+         question: container.decode(String.self, forKey: .question),
+         shadows: container.decode([String].self, forKey: .shadows),
+         answers: container.decode([Answer].self, forKey: .answers)
+      )
+   }
+
+   private enum CodingKeys: String, CodingKey {
+      case id, question, shadows, answers
    }
 }
 
@@ -341,12 +362,31 @@ public struct Persona: Decodable, Identifiable, Hashable, Sendable {
    public let arcana: Arcana
    public let level: Int
    public let obtain: Obtain
+   /// Folded once in `init`, so a filter redraw does not fold the compendium again.
+   let foldedName: String
+   let foldedArcana: String
 
    public init(name: String, arcana: Arcana, level: Int, obtain: Obtain) {
       self.name = name
       self.arcana = arcana
       self.level = level
       self.obtain = obtain
+      foldedName = TextFold.fold(name)
+      foldedArcana = TextFold.fold(arcana.rawValue)
+   }
+
+   public init(from decoder: any Decoder) throws {
+      let container = try decoder.container(keyedBy: CodingKeys.self)
+      try self.init(
+         name: container.decode(String.self, forKey: .name),
+         arcana: container.decode(Arcana.self, forKey: .arcana),
+         level: container.decode(Int.self, forKey: .level),
+         obtain: container.decode(Obtain.self, forKey: .obtain)
+      )
+   }
+
+   private enum CodingKeys: String, CodingKey {
+      case name, arcana, level, obtain
    }
 }
 

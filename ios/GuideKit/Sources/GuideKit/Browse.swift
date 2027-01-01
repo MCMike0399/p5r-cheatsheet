@@ -28,9 +28,9 @@ public enum NegotiationBrowse {
       return negotiations.filter { negotiation in
          if let shadow, !negotiation.shadows.contains(shadow) { return false }
          guard let needle else { return true }
-         if TextFold.fold(negotiation.question).contains(needle) { return true }
-         if negotiation.shadows.contains(where: { TextFold.fold($0).contains(needle) }) { return true }
-         return negotiation.answers.contains { TextFold.fold($0.text).contains(needle) }
+         if negotiation.foldedQuestion.contains(needle) { return true }
+         if negotiation.foldedShadows.contains(where: { $0.contains(needle) }) { return true }
+         return negotiation.foldedAnswers.contains { $0.contains(needle) }
       }
    }
 }
@@ -42,7 +42,7 @@ public enum FusionBrowse {
       return personas.filter { persona in
          if let arcana, persona.arcana != arcana { return false }
          guard let needle else { return true }
-         return TextFold.fold(persona.name).contains(needle) || TextFold.fold(persona.arcana.rawValue).contains(needle)
+         return persona.foldedName.contains(needle) || persona.foldedArcana.contains(needle)
       }
       .sorted { lhs, rhs in
          if lhs.level != rhs.level { return lhs.level < rhs.level }
