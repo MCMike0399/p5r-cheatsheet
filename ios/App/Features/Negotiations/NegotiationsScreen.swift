@@ -36,36 +36,21 @@ struct NegotiationsScreen: View {
       let shown = NegotiationBrowse.matching(negotiations, shadow: shadow, query: debouncedQuery)
       let highlight = FoldedQuery.needle(debouncedQuery) == nil ? nil : debouncedQuery
 
-      return VStack(alignment: .leading, spacing: 12) {
-         Text("Negotiate")
-            .font(GuideFont.heading(.largeTitle))
-            .textCase(.uppercase)
-            .foregroundStyle(Palette.text)
-            .padding(.horizontal, 16)
-            .accessibilityAddTraits(.isHeader)
-
-         GuideSearchField(prompt: "Question, answer, shadow", text: $query)
-            .padding(.horizontal, 16)
-
-         filterRow
-            .padding(.horizontal, 16)
-
-         Text("\(shown.count) of \(negotiations.count) questions")
-            .font(.subheadline)
-            .monospacedDigit()
-            .foregroundStyle(Palette.textMuted)
-            .padding(.horizontal, 16)
-            .accessibilityIdentifier("negotiation.count")
-
-         questionList(shown, highlight: highlight)
-      }
-      .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-      .sheet(isPresented: $showingShadows) {
-         ShadowPicker(shadows: shadows, selection: $shadow)
-      }
+      return questionList(shown, total: negotiations.count, highlight: highlight)
+         .readableColumn()
+         .sheet(isPresented: $showingShadows) {
+            ShadowPicker(shadows: shadows, selection: $shadow)
+         }
    }
 
    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+   @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+
+   /// Two columns on a regular-width iPad, matching the PWA's wide grid. The largest
+   /// text sizes stay one column so the personality filters and cards do not overlap.
+   private var usesTwoColumns: Bool {
+      horizontalSizeClass == .regular && !dynamicTypeSize.isAccessibilitySize
+   }
 
    @ViewBuilder private var filterRow: some View {
       if dynamicTypeSize.isAccessibilitySize {
@@ -74,9 +59,9 @@ struct NegotiationsScreen: View {
             shadowMenu
          }
       } else {
-         HStack(spacing: 8) {
-            personalityMenu
-            shadowMenu
+         HStack(alignment: .top, spacing: 8) {
+            personalityMenu.frame(maxWidth: .infinity, alignment: .leading)
+            shadowMenu.frame(maxWidth: .infinity, alignment: .leading)
          }
       }
    }
@@ -108,25 +93,90 @@ struct NegotiationsScreen: View {
       .accessibilityValue(shadow ?? "All")
    }
 
-   @ViewBuilder
-   private func questionList(_ shown: [Negotiation], highlight: String?) -> some View {
-      if shown.isEmpty {
-         Text("No questions match.")
-            .font(.body)
+   private func questionList(_ shown: [Negotiation], total: Int, highlight: String?) -> some View {
+      List {
+         Text("Negotiate")
+            .font(GuideFont.heading(.largeTitle))
+            .textCase(.uppercase)
+            .foregroundStyle(Palette.text)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityAddTraits(.isHeader)
+            .chromeRow()
+
+         GuideSearchField(prompt: "Question, answer, shadow", text: $query)
+            .chromeRow()
+
+         filterRow
+            .chromeRow()
+
+         Text("\(shown.count) of \(total) questions")
+            .font(.subheadline)
+            .monospacedDigit()
             .foregroundStyle(Palette.textMuted)
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-      } else {
-         List(shown) { negotiation in
-            NegotiationCard(negotiation: negotiation, personality: personality, query: highlight)
-               .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
-               .listRowBackground(Color.clear)
-               .listRowSeparator(.hidden)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityIdentifier("negotiation.count")
+            .chromeRow()
+
+         if shown.isEmpty {
+            Text("No questions match.")
+               .font(.body)
+               .foregroundStyle(Palette.textMuted)
+               .frame(maxWidth: .infinity, alignment: .leading)
+               .chromeRow()
+         } else if usesTwoColumns {
+            ForEach(questionPairs(shown)) { pair in
+               HStack(alignment: .top, spacing: 12) {
+                  NegotiationCard(negotiation: pair.leading, personality: personality, query: highlight)
+                  if let trailing = pair.trailing {
+                     NegotiationCard(negotiation: trailing, personality: personality, query: highlight)
+                  } else {
+                     Color.clear.frame(maxWidth: .infinity)
+                  }
+               }
+               .chromeRow()
+            }
+         } else {
+            ForEach(shown) { negotiation in
+               NegotiationCard(negotiation: negotiation, personality: personality, query: highlight)
+                  .chromeRow()
+            }
          }
-         .listStyle(.plain)
-         .scrollContentBackground(.hidden)
-         .background(Palette.background)
-         .frame(maxWidth: .infinity, maxHeight: .infinity)
       }
+      .listStyle(.plain)
+      .scrollContentBackground(.hidden)
+      .background(Palette.background)
+      .frame(maxWidth: .infinity, maxHeight: .infinity)
+   }
+
+   private func questionPairs(_ shown: [Negotiation]) -> [QuestionPair] {
+      stride(from: 0, to: shown.count, by: 2).map { index in
+         QuestionPair(
+            id: shown[index].id,
+            leading: shown[index],
+            trailing: index + 1 < shown.count ? shown[index + 1] : nil
+         )
+      }
+   }
+}
+
+private struct QuestionPair: Identifiable {
+   let id: String
+   let leading: Negotiation
+   let trailing: Negotiation?
+}
+
+private struct ChromeRow: ViewModifier {
+   func body(content: Content) -> some View {
+      content
+         .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+         .listRowBackground(Palette.background)
+         .listRowSeparator(.hidden)
+   }
+}
+
+private extension View {
+   func chromeRow() -> some View {
+      modifier(ChromeRow())
    }
 }
 
@@ -226,10 +276,12 @@ private struct FilterMenuLabel: View {
             Text(title)
                .font(.caption)
                .foregroundStyle(Palette.textMuted)
+               .fixedSize(horizontal: false, vertical: true)
             Text(value)
                .font(.body)
                .foregroundStyle(Palette.text)
                .multilineTextAlignment(.leading)
+               .fixedSize(horizontal: false, vertical: true)
          }
          Spacer(minLength: 8)
          Image(systemName: "chevron.down")
@@ -239,6 +291,7 @@ private struct FilterMenuLabel: View {
             .accessibilityHidden(true)
       }
       .padding(.horizontal, 12)
+      .padding(.vertical, 8)
       .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
       .background(Palette.panel, in: CutCorner(cut: 8))
    }

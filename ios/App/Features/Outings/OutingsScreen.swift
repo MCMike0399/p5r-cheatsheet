@@ -41,6 +41,7 @@ struct OutingsScreen: View {
          }
          .frame(maxHeight: .infinity)
       }
+      .readableColumn()
       .background(Palette.background.ignoresSafeArea())
       .navigationTitle(page == .jazz ? "Jazz Club" : "Outings")
       .navigationBarTitleDisplayMode(.inline)

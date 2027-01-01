@@ -33,30 +33,8 @@ struct FusionScreen: View {
       let shown = FusionBrowse.matching(personas, arcana: arcana, query: debouncedQuery)
       let highlight = FoldedQuery.needle(debouncedQuery) == nil ? nil : debouncedQuery
 
-      return VStack(alignment: .leading, spacing: 12) {
-         Text("Fusion")
-            .font(GuideFont.heading(.largeTitle))
-            .textCase(.uppercase)
-            .foregroundStyle(Palette.text)
-            .padding(.horizontal, 16)
-            .accessibilityAddTraits(.isHeader)
-
-         GuideSearchField(prompt: "Name or arcana", text: $query)
-            .padding(.horizontal, 16)
-
-         arcanaMenu
-            .padding(.horizontal, 16)
-
-         Text("\(shown.count) of \(personas.count) personas")
-            .font(.subheadline)
-            .monospacedDigit()
-            .foregroundStyle(Palette.textMuted)
-            .padding(.horizontal, 16)
-            .accessibilityIdentifier("fusion.count")
-
-         personaList(shown, highlight: highlight)
-      }
-      .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+      return personaList(shown, total: personas.count, highlight: highlight)
+         .readableColumn()
    }
 
    private var arcanaMenu: some View {
@@ -74,29 +52,51 @@ struct FusionScreen: View {
       .accessibilityValue(arcana?.rawValue ?? "All")
    }
 
-   @ViewBuilder
-   private func personaList(_ shown: [Persona], highlight: String?) -> some View {
-      if shown.isEmpty {
-         Text("No personas match.")
-            .font(.body)
+   private func personaList(_ shown: [Persona], total: Int, highlight: String?) -> some View {
+      List {
+         Text("Fusion")
+            .font(GuideFont.heading(.largeTitle))
+            .textCase(.uppercase)
+            .foregroundStyle(Palette.text)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityAddTraits(.isHeader)
+            .chromeRow()
+
+         GuideSearchField(prompt: "Name or arcana", text: $query)
+            .chromeRow()
+
+         arcanaMenu
+            .chromeRow()
+
+         Text("\(shown.count) of \(total) personas")
+            .font(.subheadline)
+            .monospacedDigit()
             .foregroundStyle(Palette.textMuted)
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-      } else {
-         List(shown) { persona in
-            NavigationLink(value: Route.persona(persona.id)) {
-               PersonaRow(persona: persona, query: highlight)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityIdentifier("fusion.count")
+            .chromeRow()
+
+         if shown.isEmpty {
+            Text("No personas match.")
+               .font(.body)
+               .foregroundStyle(Palette.textMuted)
+               .frame(maxWidth: .infinity, alignment: .leading)
+               .chromeRow()
+         } else {
+            ForEach(shown) { persona in
+               NavigationLink(value: Route.persona(persona.id)) {
+                  PersonaRow(persona: persona, query: highlight)
+               }
+               .buttonStyle(.plain)
+               .accessibilityLabel(personaLabel(persona))
+               .chromeRow()
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel(personaLabel(persona))
-            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
-            .listRowBackground(Color.clear)
-            .listRowSeparator(.hidden)
          }
-         .listStyle(.plain)
-         .scrollContentBackground(.hidden)
-         .background(Palette.background)
-         .frame(maxWidth: .infinity, maxHeight: .infinity)
       }
+      .listStyle(.plain)
+      .scrollContentBackground(.hidden)
+      .background(Palette.background)
+      .frame(maxWidth: .infinity, maxHeight: .infinity)
    }
 
    private func personaLabel(_ persona: Persona) -> String {
@@ -132,6 +132,21 @@ private struct PersonaRow: View {
       .frame(minHeight: 44)
       .padding(12)
       .background(Palette.panel, in: CutCorner())
+   }
+}
+
+private struct ChromeRow: ViewModifier {
+   func body(content: Content) -> some View {
+      content
+         .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+         .listRowBackground(Palette.background)
+         .listRowSeparator(.hidden)
+   }
+}
+
+private extension View {
+   func chromeRow() -> some View {
+      modifier(ChromeRow())
    }
 }
 

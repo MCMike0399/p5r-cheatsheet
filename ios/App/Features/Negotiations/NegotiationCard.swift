@@ -53,7 +53,6 @@ private struct AnswerBlock: View {
    let query: String?
 
    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
-   @Environment(\.horizontalSizeClass) private var horizontalSizeClass
 
    var body: some View {
       VStack(alignment: .leading, spacing: 8) {
@@ -72,11 +71,9 @@ private struct AnswerBlock: View {
          VStack(alignment: .leading, spacing: 8) {
             allCells
          }
-      } else if horizontalSizeClass == .regular {
-         HStack(alignment: .top, spacing: 8) {
-            allCells
-         }
       } else {
+         // Two columns of outcomes, including on iPad. A row of four clips
+         // "Irritable" once the question list itself is two columns wide.
          LazyVGrid(
             columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)],
             alignment: .leading,
@@ -108,6 +105,7 @@ private struct OutcomeCell: View {
             .font(.caption)
             .foregroundStyle(Palette.textMuted)
             .textCase(.uppercase)
+            .fixedSize(horizontal: false, vertical: true)
          marks(reading.outcome, unconfirmed: reading.isUnconfirmed)
          if reading.isUnconfirmed {
             Text("Unverified for Royal")
@@ -143,6 +141,7 @@ private struct OutcomeCell: View {
             Text(symbol(outcome))
             Text(word(outcome))
                .textCase(.uppercase)
+               .fixedSize(horizontal: false, vertical: true)
             if unconfirmed {
                Text("?")
                   .foregroundStyle(Palette.caution)
