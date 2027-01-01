@@ -53,6 +53,12 @@ final class SearchTests: XCTestCase {
       XCTAssertTrue(hits.contains { $0.id == "rank:ann-takamaki:Rank 9" })
    }
 
+   /// PWA `filteredOutings`: Kasumi hosts 6, and "Ann Takamaki" matches 14, including guest scenes.
+   func testHostedOutingsMatchThePWA() {
+      XCTAssertEqual(index.search("Kasumi").first { $0.category == .outings }?.hits.count, 6)
+      XCTAssertEqual(index.search("Ann Takamaki").first { $0.category == .outings }?.hits.count, 14)
+   }
+
    func testDatesCrosswordsDartsTwinsAndJazzAreIndexed() {
       XCTAssertTrue(index.search("5/9").flatMap(\.hits).contains { $0.id == "outing:lovers-study-0509" })
       XCTAssertTrue(index.search("semesters").flatMap(\.hits).contains { $0.id == "crossword:1" })

@@ -102,6 +102,7 @@ public struct SearchIndex: Sendable {
       for outing in guide.outings {
          var fields: [Field] = []
          Self.searchAppend(outing.title, to: &fields, title: true)
+         Self.searchAppend(names[outing.confidant], to: &fields)
          Self.searchAppend(outing.location, to: &fields)
          Self.searchAppend(Self.searchDateText(outing.date), to: &fields)
          if outing.invitedOn != outing.date {
