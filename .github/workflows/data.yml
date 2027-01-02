@@ -19,6 +19,8 @@ jobs:
         run: |
           bun install --frozen-lockfile
           bunx tsc --noEmit
+          bun run scripts/validate-schema.ts
           bun run validate
           python3 scripts/validate-negotiations.py
           bun run ios:data --check
+          bun test
