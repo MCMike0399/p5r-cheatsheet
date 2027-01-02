@@ -30,7 +30,8 @@ enum GuideUI {
    }
 
    private static func namedTabs(_ name: String, in app: XCUIApplication) -> XCUIElementQuery {
-      let types = "(elementType == \(XCUIElement.ElementType.button.rawValue) OR elementType == \(XCUIElement.ElementType.cell.rawValue))"
+      let types =
+         "(elementType == \(XCUIElement.ElementType.button.rawValue) OR elementType == \(XCUIElement.ElementType.cell.rawValue))"
       return app.descendants(matching: .any).matching(
          NSPredicate(format: "\(types) AND label == %@", name)
       )

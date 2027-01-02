@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct CrosswordsScreen: View {
    @Environment(\.guideLibrary) private var library
@@ -149,9 +149,11 @@ struct AboutScreen: View {
       ScrollView {
          VStack(alignment: .leading, spacing: 16) {
             Panel {
-               Text("This is an unofficial fan guide. It is not made by, or connected with, Atlus or Sega. Persona 5 Royal and its characters are their property. Dialogue is quoted so you can match the menu during a conversation.")
-                  .font(.body)
-                  .foregroundStyle(Palette.text)
+               Text(
+                  "This is an unofficial fan guide. It is not made by, or connected with, Atlus or Sega. Persona 5 Royal and its characters are their property. Dialogue is quoted so you can match the menu during a conversation."
+               )
+               .font(.body)
+               .foregroundStyle(Palette.text)
             }
 
             SectionHeading(title: "Version")

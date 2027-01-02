@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct NegotiationCard: View {
    let negotiation: Negotiation

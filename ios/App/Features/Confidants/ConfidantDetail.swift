@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct ConfidantDetail: View {
    let id: Confidant.ID
@@ -180,10 +180,12 @@ struct ConfidantDetail: View {
    private func outingsSection(_ outings: [Outing]) -> some View {
       VStack(alignment: .leading, spacing: 10) {
          SectionHeading(title: "Outings & Events", count: outings.count)
-         Text("Hangout spots, SNS invitations and trips — separate from rank-up conversations, and the fastest points in the game when several Confidants show up at once.")
-            .font(.footnote)
-            .foregroundStyle(Palette.textMuted)
-            .fixedSize(horizontal: false, vertical: true)
+         Text(
+            "Hangout spots, SNS invitations and trips — separate from rank-up conversations, and the fastest points in the game when several Confidants show up at once."
+         )
+         .font(.footnote)
+         .foregroundStyle(Palette.textMuted)
+         .fixedSize(horizontal: false, vertical: true)
          ForEach(outings) { outing in
             OutingCard(outing: outing, query: query, showsConfidant: false)
          }
@@ -253,7 +255,9 @@ private struct ConfidantLegend: View {
       .font(.footnote)
       .foregroundStyle(Palette.text)
       .accessibilityElement(children: .ignore)
-      .accessibilityLabel("Legend. A star marks the best answer. Plus 3, plus 2, and plus 0 are points gained. Varies means the best answer depends on the matching Persona toggle.")
+      .accessibilityLabel(
+         "Legend. A star marks the best answer. Plus 3, plus 2, and plus 0 are points gained. Varies means the best answer depends on the matching Persona toggle."
+      )
    }
 }
 

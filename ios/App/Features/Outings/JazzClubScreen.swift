@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct JazzClubScreen: View {
    @Environment(\.guideLibrary) private var library
@@ -31,10 +31,12 @@ struct JazzClubDetails: View {
    var body: some View {
       VStack(alignment: .leading, spacing: 16) {
          SectionHeading(title: "Jazz Club")
-         Text("Kichijoji, night, from Justice (Akechi) Rank 4. Whoever you bring keeps the bonus permanently and carries it into New Game+. Skills learned here can be relearned at the Kanda church confessional.")
-            .font(.subheadline)
-            .foregroundStyle(Palette.textMuted)
-            .fixedSize(horizontal: false, vertical: true)
+         Text(
+            "Kichijoji, night, from Justice (Akechi) Rank 4. Whoever you bring keeps the bonus permanently and carries it into New Game+. Skills learned here can be relearned at the Kanda church confessional."
+         )
+         .font(.subheadline)
+         .foregroundStyle(Palette.textMuted)
+         .fixedSize(horizontal: false, vertical: true)
 
          if let jazz {
             Panel {
