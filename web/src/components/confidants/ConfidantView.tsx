@@ -55,8 +55,7 @@ export const ConfidantView = ({ confidant, onBack, highlightQuery }: ConfidantVi
                <Star className="w-3 h-3 text-green-400 fill-green-400" /> best answer
             </span>
             <span>
-               <span className="text-green-400 font-bold">+3</span> /{" "}
-               <span className="text-yellow-400 font-bold">+2</span> /{" "}
+               <span className="text-green-400 font-bold">+3</span> / <span className="text-yellow-400 font-bold">+2</span> /{" "}
                <span className="text-p5-muted font-bold">+0</span> points gained
             </span>
             <span className="text-amber-300">“Varies” = best answer depends on the toggle above</span>
@@ -72,17 +71,12 @@ export const ConfidantView = ({ confidant, onBack, highlightQuery }: ConfidantVi
             <section className="mt-6 scroll-mt-16" id={`outings-${confidant.id}`}>
                <SectionHeading count={outings.length}>Outings &amp; Events</SectionHeading>
                <p className="text-xs text-p5-muted mb-2">
-                  Hangout spots, SNS invitations and trips — separate from rank-up conversations, and the fastest
-                  points in the game when several Confidants show up at once.
+                  Hangout spots, SNS invitations and trips — separate from rank-up conversations, and the fastest points in the
+                  game when several Confidants show up at once.
                </p>
                <div className="space-y-2">
                   {outings.map((outing) => (
-                     <OutingCard
-                        key={outing.id}
-                        outing={outing}
-                        arcanaMatch={arcanaMatch}
-                        highlightQuery={highlightQuery}
-                     />
+                     <OutingCard key={outing.id} outing={outing} arcanaMatch={arcanaMatch} highlightQuery={highlightQuery} />
                   ))}
                </div>
             </section>

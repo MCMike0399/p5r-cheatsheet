@@ -10,8 +10,8 @@ import { Panel } from "../ui/Panel";
 export const JazzClub = () => (
    <div className="space-y-3">
       <p className="text-sm text-p5-muted">
-         Kichijoji, night, from Justice (Akechi) Rank 4. Whoever you bring keeps the bonus permanently and carries it
-         into New Game+; skills learned here can be relearned at the Kanda church confessional.
+         Kichijoji, night, from Justice (Akechi) Rank 4. Whoever you bring keeps the bonus permanently and carries it into New
+         Game+; skills learned here can be relearned at the Kanda church confessional.
       </p>
 
       <Panel className="p-3">

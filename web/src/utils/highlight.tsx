@@ -22,7 +22,7 @@ export const HighlightText = ({ text, query }: HighlightTextProps): ReactNode =>
                </mark>
             ) : (
                part
-            )
+            ),
          )}
       </>
    );

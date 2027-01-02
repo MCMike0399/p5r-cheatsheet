@@ -113,7 +113,9 @@ export const FusionGraph = ({ rootName }: FusionGraphProps) => {
 
          {/* Recipes that produce the current node */}
          {isLeaf ? (
-            <div className="text-p5-muted text-sm italic">Obtain this persona directly — it cannot be fused from other personas.</div>
+            <div className="text-p5-muted text-sm italic">
+               Obtain this persona directly — it cannot be fused from other personas.
+            </div>
          ) : (
             <div className="space-y-3">
                {recipes.map((recipe, i) => (

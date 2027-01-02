@@ -14,7 +14,7 @@ export const NegotiationsListView = ({ negotiations, highlightQuery }: Negotiati
 
    const shadows = useMemo(
       () => [...new Set(negotiations.flatMap((negotiation) => negotiation.shadows ?? []))].sort(),
-      [negotiations]
+      [negotiations],
    );
 
    const filteredNegotiations = useMemo(
@@ -23,10 +23,10 @@ export const NegotiationsListView = ({ negotiations, highlightQuery }: Negotiati
             if (activeShadow !== "all" && !negotiation.shadows?.includes(activeShadow)) return false;
             if (activeFilter === "all") return true;
             return negotiation.answers.some((answer) =>
-               answer[activeFilter as keyof NegotiationAnswer]?.toString().includes("GOOD")
+               answer[activeFilter as keyof NegotiationAnswer]?.toString().includes("GOOD"),
             );
          }),
-      [negotiations, activeFilter, activeShadow]
+      [negotiations, activeFilter, activeShadow],
    );
 
    return (

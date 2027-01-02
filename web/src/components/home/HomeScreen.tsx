@@ -56,9 +56,7 @@ export const HomeScreen = ({ setActiveTab, focusSearch, dataCounts }: HomeScreen
                   >
                      <Icon className="w-6 h-6 text-p5-red mb-3" />
                      <p className="text-p5-white font-semibold text-sm">{label}</p>
-                     <p className="text-p5-muted text-xs mt-1">
-                        {typeof count === "number" ? `${count} entries` : "—"}
-                     </p>
+                     <p className="text-p5-muted text-xs mt-1">{typeof count === "number" ? `${count} entries` : "—"}</p>
                   </button>
                );
             })}
@@ -70,15 +68,21 @@ export const HomeScreen = ({ setActiveTab, focusSearch, dataCounts }: HomeScreen
             <ul className="space-y-2 text-sm text-p5-muted">
                <li className="flex items-start gap-2">
                   <span className="inline-block w-2 h-2 mt-1.5 rounded-full bg-green-500 shrink-0" />
-                  <span><span className="text-green-400 font-medium">Green (+3)</span> = best confidant response</span>
+                  <span>
+                     <span className="text-green-400 font-medium">Green (+3)</span> = best confidant response
+                  </span>
                </li>
                <li className="flex items-start gap-2">
                   <span className="inline-block w-2 h-2 mt-1.5 rounded-full bg-yellow-500 shrink-0" />
-                  <span><span className="text-yellow-400 font-medium">Yellow (+2)</span> = decent response</span>
+                  <span>
+                     <span className="text-yellow-400 font-medium">Yellow (+2)</span> = decent response
+                  </span>
                </li>
                <li className="flex items-start gap-2">
                   <span className="inline-block w-2 h-2 mt-1.5 rounded-full bg-p5-red shrink-0" />
-                  <span>Search works with just <span className="text-p5-red font-medium">2 characters</span></span>
+                  <span>
+                     Search works with just <span className="text-p5-red font-medium">2 characters</span>
+                  </span>
                </li>
             </ul>
          </div>

@@ -15,12 +15,7 @@ interface PanelProps {
  */
 export const Panel = ({ children, className = "", angular = true, accent = true }: PanelProps) => (
    <div
-      className={[
-         "bg-p5-panel",
-         accent ? "border-l-2 border-p5-red" : "",
-         angular ? "clip-angular" : "rounded-md",
-         className,
-      ]
+      className={["bg-p5-panel", accent ? "border-l-2 border-p5-red" : "", angular ? "clip-angular" : "rounded-md", className]
          .filter(Boolean)
          .join(" ")}
    >

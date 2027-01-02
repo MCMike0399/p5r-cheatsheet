@@ -19,23 +19,11 @@ const outcomeChipClass = (value: string): string => {
 const isUnconfirmed = (answer: NegotiationAnswer, personality: Personality): boolean =>
    answer.unconfirmed?.includes(personality) ?? false;
 
-const OutcomeChip = ({
-   value,
-   label,
-   unconfirmed,
-}: {
-   value: string;
-   label?: string;
-   unconfirmed: boolean;
-}) => (
+const OutcomeChip = ({ value, label, unconfirmed }: { value: string; label?: string; unconfirmed: boolean }) => (
    <div
-      title={
-         unconfirmed
-            ? "Uncertain for Royal — unverified or conflicting source reports; may not match in-game"
-            : undefined
-      }
+      title={unconfirmed ? "Uncertain for Royal — unverified or conflicting source reports; may not match in-game" : undefined}
       className={`inline-flex w-full min-w-[3.5rem] flex-col items-center justify-center px-2 py-1 rounded border ${outcomeChipClass(
-         value
+         value,
       )} ${unconfirmed ? "border-dashed opacity-60" : ""}`}
    >
       {label && <span className="text-[10px] uppercase tracking-wider text-p5-muted mb-0.5">{label}</span>}
@@ -53,8 +41,7 @@ export const NegotiationView = ({ negotiation, highlightQuery }: NegotiationView
       <div className="bg-p5-panel clip-angular border-l-2 border-p5-red p-4 mb-4">
          <div className="bg-p5-ink clip-angular-sm p-3 mb-3">
             <h3 className="p5-heading text-p5-white leading-snug">
-               <span className="text-p5-red">//</span>{" "}
-               <HighlightText text={negotiation.question} query={highlightQuery} />
+               <span className="text-p5-red">//</span> <HighlightText text={negotiation.question} query={highlightQuery} />
             </h3>
          </div>
 
@@ -79,10 +66,7 @@ export const NegotiationView = ({ negotiation, highlightQuery }: NegotiationView
                   <tr>
                      <th className="p-3 text-left p5-heading text-xs text-p5-muted uppercase">Answer</th>
                      {personalities.map((personality) => (
-                        <th
-                           key={personality}
-                           className="p-3 text-center p5-heading text-xs text-p5-muted uppercase w-20"
-                        >
+                        <th key={personality} className="p-3 text-center p5-heading text-xs text-p5-muted uppercase w-20">
                            {personality}
                         </th>
                      ))}
@@ -96,10 +80,7 @@ export const NegotiationView = ({ negotiation, highlightQuery }: NegotiationView
                         </td>
                         {personalities.map((personality) => (
                            <td key={personality} className="p-3 text-center">
-                              <OutcomeChip
-                                 value={answer[personality]}
-                                 unconfirmed={isUnconfirmed(answer, personality)}
-                              />
+                              <OutcomeChip value={answer[personality]} unconfirmed={isUnconfirmed(answer, personality)} />
                            </td>
                         ))}
                      </tr>
@@ -131,8 +112,8 @@ export const NegotiationView = ({ negotiation, highlightQuery }: NegotiationView
 
          {hasUnconfirmed && (
             <p className="mt-3 text-[11px] text-p5-muted">
-               <span className="text-amber-300 font-bold">?</span> = unverified or conflicting Royal reports — treat
-               these as a best guess.
+               <span className="text-amber-300 font-bold">?</span> = unverified or conflicting Royal reports — treat these as a
+               best guess.
             </p>
          )}
       </div>

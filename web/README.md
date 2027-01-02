@@ -33,9 +33,11 @@ The version in the root `package.json` is baked into each build and written to `
 
 ## PWA assets
 
-Everything in `web/public/` is copied verbatim into `web/dist/` by `build.ts`, which then injects the manifest link, iOS meta tags, and service-worker registration into the built `index.html`. They stay out of `web/src/index.html` so Bun does not content-hash them. The manifest, service worker, and icons need stable URLs.
+`web/public/` holds the manifest, the icons, and `privacy.html`. `build.ts` copies those into `web/dist/` and injects the manifest link, iOS meta tags, and service-worker registration into the built `index.html`. They stay out of `web/src/index.html` so Bun does not content-hash them. The manifest and icons need stable URLs.
 
-All paths are relative because the site is served from a GitHub Pages subpath. `build.ts` stamps a fresh build id into `sw.js` each build so a deploy invalidates the previous cache.
+The service worker source is `web/src/sw.ts`. The build bundles it to `dist/sw.js` and stamps a fresh build id so a deploy invalidates the previous cache. It saves only a successful response for the app's own URL as the offline copy, and during install it also stores the script and stylesheet that document names. The first visit downloads those files before the worker is in control, so they have to be fetched again up front or a later offline open is a blank page. `version.json` is never stored.
+
+All paths are relative because the site is served from a GitHub Pages subpath.
 
 To change the icon, edit `web/public/icons/icon.svg` (and `icon-maskable.svg`, which keeps its artwork inside the maskable safe zone) and re-rasterize:
 
@@ -47,4 +49,8 @@ sips -z 180 180 icon-512.png --out apple-touch-icon.png
 
 ## AWS hosting
 
-The AWS copy lives in the personal `burbuja` account (`273354640588`): private S3 bucket `p5r-cheatsheet-273354640588` served only through CloudFront `E40RCF0TIF2ZH` (origin access control) at https://d2419ty8q4ay0c.cloudfront.net. `scripts/deploy-aws.sh` refuses to run unless the profile (`AWS_DEPLOY_PROFILE`, default `burbuja`) resolves to that account. Hashed assets are cached as immutable. `index.html`, `sw.js`, `version.json`, and the manifest are `no-cache` and invalidated on each deploy so the in-app update prompt fires.
+The AWS copy lives in the personal `burbuja` account (`273354640588`): private S3 bucket `p5r-cheatsheet-273354640588` served only through CloudFront `E40RCF0TIF2ZH` (origin access control) at https://d2419ty8q4ay0c.cloudfront.net. `scripts/deploy-aws.sh` accepts environment credentials or a profile (`AWS_DEPLOY_PROFILE`, default `burbuja`) and refuses to run unless they resolve to that account. Hashed assets are cached as immutable. Icons are cached for one day, because their names are not hashed. `index.html`, `privacy.html`, `sw.js`, `version.json`, and the manifest are `no-cache`. `version.json` is uploaded last, then stale keys are deleted, then those URLs are invalidated.
+
+## Deploys
+
+Pull requests upload `web/dist` as the `web-dist` artifact. A pull request from this repo also deploys a preview, outside the production hosts, when the `preview` environment has its AWS variables. Forks get the artifact only. Production deploys of GitHub Pages and S3 + CloudFront run from `.github/workflows/deploy-web.yml` and wait for the `production` environment. `bun run deploy:aws` still uploads from a machine that has the profile.
