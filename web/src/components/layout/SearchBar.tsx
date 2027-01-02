@@ -11,12 +11,14 @@ interface SearchBarProps {
 export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
    ({ searchText, onSearchChange, onClear, resultCounts }, ref) => {
       const chips = resultCounts
-         ? ([
-              ["Confidants", resultCounts.confidants],
-              ["Outings", resultCounts.outings],
-              ["Negotiations", resultCounts.negotiations],
-              ["Crosswords", resultCounts.crosswords],
-           ] as const).filter(([, count]) => count > 0)
+         ? (
+              [
+                 ["Confidants", resultCounts.confidants],
+                 ["Outings", resultCounts.outings],
+                 ["Negotiations", resultCounts.negotiations],
+                 ["Crosswords", resultCounts.crosswords],
+              ] as const
+           ).filter(([, count]) => count > 0)
          : [];
 
       return (
@@ -50,10 +52,7 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
             {chips.length > 0 && (
                <div className="flex flex-wrap gap-2 mt-1.5 px-1 text-xs">
                   {chips.map(([label, count]) => (
-                     <span
-                        key={label}
-                        className="px-2 py-0.5 bg-p5-panel text-p5-white border-l-2 border-p5-red clip-angular-sm"
-                     >
+                     <span key={label} className="px-2 py-0.5 bg-p5-panel text-p5-white border-l-2 border-p5-red clip-angular-sm">
                         {label} ({count})
                      </span>
                   ))}
@@ -61,7 +60,7 @@ export const SearchBar = forwardRef<HTMLInputElement, SearchBarProps>(
             )}
          </div>
       );
-   }
+   },
 );
 
 SearchBar.displayName = "SearchBar";

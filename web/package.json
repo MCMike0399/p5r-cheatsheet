@@ -5,7 +5,8 @@
    "scripts": {
       "dev": "bun --hot src/index.tsx",
       "start": "NODE_ENV=production bun src/index.tsx",
-      "build": "bun run build.ts"
+      "build": "bun run build.ts",
+      "smoke": "bun scripts/smoke.ts"
    },
    "dependencies": {
       "@p5r/guide": "workspace:*",
@@ -18,6 +19,8 @@
    "devDependencies": {
       "@types/bun": "latest",
       "@types/react": "^19",
-      "@types/react-dom": "^19"
+      "@types/react-dom": "^19",
+      "playwright": "^1.66.1",
+      "prettier": "^3.10.3"
    }
 }

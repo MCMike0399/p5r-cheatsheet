@@ -47,9 +47,7 @@ export const PersonaSearch = ({ onSelect }: PersonaSearchProps) => {
    }, [debouncedText, fusion, queryReady, selectedArcana]);
 
    const toggleArcana = useCallback((arcana: Arcana) => {
-      setSelectedArcana((prev) =>
-         prev.includes(arcana) ? prev.filter((a) => a !== arcana) : [...prev, arcana]
-      );
+      setSelectedArcana((prev) => (prev.includes(arcana) ? prev.filter((a) => a !== arcana) : [...prev, arcana]));
    }, []);
 
    const clearFilters = useCallback(() => {
@@ -63,7 +61,7 @@ export const PersonaSearch = ({ onSelect }: PersonaSearchProps) => {
          setSearchText("");
          setSelectedArcana([]);
       },
-      [onSelect, setSearchText]
+      [onSelect, setSearchText],
    );
 
    const total = fusion.allPersonas().length;
@@ -74,10 +72,7 @@ export const PersonaSearch = ({ onSelect }: PersonaSearchProps) => {
          <div className="flex items-center justify-between">
             <h2 className="p5-heading text-p5-white text-lg">Persona Search</h2>
             {hasFilters && (
-               <button
-                  onClick={clearFilters}
-                  className="text-xs text-p5-muted hover:text-p5-red transition-colors"
-               >
+               <button onClick={clearFilters} className="text-xs text-p5-muted hover:text-p5-red transition-colors">
                   Clear
                </button>
             )}
@@ -115,7 +110,9 @@ export const PersonaSearch = ({ onSelect }: PersonaSearchProps) => {
          {(queryReady || selectedArcana.length > 0) && (
             <Panel angular accent={false} className="overflow-hidden">
                <div className="px-3 py-2 text-xs text-p5-muted border-b border-p5-black">
-                  {results.length === RESULT_CAP ? `${RESULT_CAP}+ results` : `${results.length} result${results.length === 1 ? "" : "s"}`}
+                  {results.length === RESULT_CAP
+                     ? `${RESULT_CAP}+ results`
+                     : `${results.length} result${results.length === 1 ? "" : "s"}`}
                </div>
                <div className="max-h-72 overflow-y-auto">
                   {results.length === 0 ? (

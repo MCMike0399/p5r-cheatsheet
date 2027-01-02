@@ -18,13 +18,7 @@ const tagClass = (tag: string): string => {
    return "bg-p5-black/40 text-p5-muted border-p5-muted/25";
 };
 
-export const ConfidantResponse = ({
-   response,
-   isOpen,
-   toggleResponse,
-   highlightQuery,
-   arcanaMatch,
-}: ConfidantResponseProps) => {
+export const ConfidantResponse = ({ response, isOpen, toggleResponse, highlightQuery, arcanaMatch }: ConfidantResponseProps) => {
    const choices = parseResponse(response);
    const best = bestIndices(choices, arcanaMatch);
    const diverges = bestDiffers(choices);
@@ -51,11 +45,7 @@ export const ConfidantResponse = ({
             </span>
             <span className="flex items-center gap-2 shrink-0">
                <span className="text-[11px] text-p5-muted tabular-nums">{choices.length}</span>
-               {isOpen ? (
-                  <ChevronUp className="w-5 h-5 text-p5-muted" />
-               ) : (
-                  <ChevronDown className="w-5 h-5 text-p5-muted" />
-               )}
+               {isOpen ? <ChevronUp className="w-5 h-5 text-p5-muted" /> : <ChevronDown className="w-5 h-5 text-p5-muted" />}
             </span>
          </button>
 
@@ -85,7 +75,7 @@ export const ConfidantResponse = ({
                            {choice.tag && (
                               <span
                                  className={`ml-2 px-1.5 py-0.5 rounded border text-[10px] font-bold uppercase tracking-wide ${tagClass(
-                                    choice.tag
+                                    choice.tag,
                                  )}`}
                               >
                                  {choice.tag}
