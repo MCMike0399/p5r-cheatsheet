@@ -5,7 +5,7 @@ import { useCallback, useEffect, useState } from "react";
  * same key (a window event keeps sibling components in sync). Falls back to
  * plain state when storage is unavailable, e.g. Safari private browsing.
  */
-export const usePersistedState = <T,>(key: string, initial: T): [T, (value: T) => void] => {
+export const usePersistedState = <T>(key: string, initial: T): [T, (value: T) => void] => {
    const [value, setValue] = useState<T>(() => {
       try {
          const stored = localStorage.getItem(key);
@@ -34,7 +34,7 @@ export const usePersistedState = <T,>(key: string, initial: T): [T, (value: T) =
          }
          window.dispatchEvent(new CustomEvent("p5r:persisted", { detail: { key, value: next } }));
       },
-      [key]
+      [key],
    );
 
    return [value, update];

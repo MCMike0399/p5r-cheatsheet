@@ -14,15 +14,7 @@ interface OutingCardProps {
    showConfidant?: boolean;
 }
 
-const Chip = ({
-   children,
-   className = "",
-   title,
-}: {
-   children: ReactNode;
-   className?: string;
-   title?: string;
-}) => (
+const Chip = ({ children, className = "", title }: { children: ReactNode; className?: string; title?: string }) => (
    <span title={title} className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-sm border text-[11px] ${className}`}>
       {children}
    </span>

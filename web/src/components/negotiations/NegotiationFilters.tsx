@@ -47,9 +47,7 @@ export const NegotiationFilters = ({
                      onClick={() => setActiveFilter(id)}
                      className={[
                         "px-4 py-2 min-h-10 text-sm font-medium clip-angular-sm transition-opacity duration-150",
-                        isActive
-                           ? "bg-p5-red text-p5-white"
-                           : "bg-p5-ink text-p5-muted hover:text-p5-white hover:opacity-80",
+                        isActive ? "bg-p5-red text-p5-white" : "bg-p5-ink text-p5-muted hover:text-p5-white hover:opacity-80",
                      ].join(" ")}
                   >
                      {label}

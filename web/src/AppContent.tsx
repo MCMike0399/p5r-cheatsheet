@@ -138,10 +138,7 @@ export const AppContent = () => {
       // Search results
       if (isSearching) {
          const noResults =
-            confResults.length === 0 &&
-            negResults.length === 0 &&
-            crossResults.length === 0 &&
-            outingResults.length === 0;
+            confResults.length === 0 && negResults.length === 0 && crossResults.length === 0 && outingResults.length === 0;
 
          return (
             <div className="p-3">
@@ -257,8 +254,8 @@ export const AppContent = () => {
                      <section>
                         <SectionHeading count={darts.length}>Darts Encouragement</SectionHeading>
                         <p className="text-sm text-p5-muted mb-2">
-                           Best responses during Round 4 of the darts minigame at Penguin Sniper (Kichijoji). Akechi
-                           never asks — he only plays 701.
+                           Best responses during Round 4 of the darts minigame at Penguin Sniper (Kichijoji). Akechi never asks —
+                           he only plays 701.
                         </p>
                         <DartsList items={darts} />
                      </section>

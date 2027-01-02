@@ -18,15 +18,7 @@ const VIEWS: { id: View; label: string }[] = [
    { id: "jazz", label: "Jazz Club" },
 ];
 
-const Pill = ({
-   active,
-   onClick,
-   children,
-}: {
-   active: boolean;
-   onClick: () => void;
-   children: ReactNode;
-}) => (
+const Pill = ({ active, onClick, children }: { active: boolean; onClick: () => void; children: ReactNode }) => (
    <button
       onClick={onClick}
       aria-pressed={active}
@@ -46,7 +38,7 @@ export const OutingsScreen = () => {
 
    const shown = useMemo(
       () => (kinds.size === 0 ? outings : outings.filter((outing) => kinds.has(outing.kind))),
-      [outings, kinds]
+      [outings, kinds],
    );
 
    const dated = useMemo(() => shown.filter((outing) => outing.date).sort(byDate), [shown]);
@@ -79,15 +71,13 @@ export const OutingsScreen = () => {
             <p className="flex items-start gap-2 text-sm text-p5-muted">
                <Info className="w-4 h-4 shrink-0 mt-0.5 text-p5-red" />
                <span>
-                  Reply to an invitation <strong className="text-p5-white">immediately</strong> and that event's points
-                  are multiplied by 1.2. Entering the Metaverse on the invite day usually cancels the text, and the
-                  women stop inviting you once a platonic bond reaches Rank 9.
+                  Reply to an invitation <strong className="text-p5-white">immediately</strong> and that event's points are
+                  multiplied by 1.2. Entering the Metaverse on the invite day usually cancels the text, and the women stop
+                  inviting you once a platonic bond reaches Rank 9.
                </span>
             </p>
             <p className="mt-2 pl-6 text-xs text-p5-muted">
-               <span className="px-1.5 py-0.5 mr-1 rounded-sm border border-p5-muted/25 bg-p5-black/40">
-                  Best answers only
-               </span>
+               <span className="px-1.5 py-0.5 mr-1 rounded-sm border border-p5-muted/25 bg-p5-black/40">Best answers only</span>
                means the sources record just the scoring lines — every option not listed is worth 0.
             </p>
          </Panel>

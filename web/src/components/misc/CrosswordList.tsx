@@ -17,10 +17,7 @@ export const CrosswordList = ({ highlightQuery, items }: CrosswordListProps) => 
    // so the number is how you find your place in-game.
    const rows = data
       .map((item, index) => ({ item, number: items ? crosswordData.indexOf(item) + 1 : index + 1 }))
-      .filter(
-         ({ item }) =>
-            !query || item.clue.toLowerCase().includes(query) || item.answer.toLowerCase().includes(query)
-      );
+      .filter(({ item }) => !query || item.clue.toLowerCase().includes(query) || item.answer.toLowerCase().includes(query));
 
    return (
       <div className="p5-rise">

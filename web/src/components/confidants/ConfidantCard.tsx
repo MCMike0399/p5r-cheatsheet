@@ -22,7 +22,7 @@ export const ConfidantCard = ({ confidant, onClick, isSelected }: ConfidantCardP
          <div className="flex flex-col items-center">
             <div
                className={`w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold text-white border-2 border-p5-white/10 shadow-md ${getBgColor(
-                  confidant.id
+                  confidant.id,
                )}`}
             >
                {confidant.icon ? (

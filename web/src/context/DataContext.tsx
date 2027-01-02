@@ -85,13 +85,12 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
                answer.gloomy.toLowerCase().includes(searchTextLower) ||
                answer.irritable.toLowerCase().includes(searchTextLower) ||
                answer.timid.toLowerCase().includes(searchTextLower) ||
-               answer.upbeat.toLowerCase().includes(searchTextLower)
+               answer.upbeat.toLowerCase().includes(searchTextLower),
          );
       });
    };
 
-   const outingsFor = (confidantName: string): Outing[] =>
-      outings.filter((outing) => outing.confidant === confidantName);
+   const outingsFor = (confidantName: string): Outing[] => outings.filter((outing) => outing.confidant === confidantName);
 
    const filteredOutings = (searchText: string): Outing[] => {
       if (!searchText || searchText.length < SEARCH_MIN) return [];
@@ -103,9 +102,7 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
          if (hit(outing.confidant) || hit(outing.title) || hit(outing.location) || hit(outing.gift)) return true;
          if (outing.date === searchText || hit(outing.note)) return true;
          if (outing.with?.some(hit) || outing.rewards?.some(hit) || outing.requires?.some(hit)) return true;
-         return outing.prompts.some(
-            (prompt) => hit(prompt.prompt) || prompt.choices.some((choice) => hit(choice.text))
-         );
+         return outing.prompts.some((prompt) => hit(prompt.prompt) || prompt.choices.some((choice) => hit(choice.text)));
       });
    };
 
@@ -115,7 +112,7 @@ export const DataProvider = ({ children }: { children: ReactNode }) => {
       const searchTextLower = searchText.toLowerCase();
 
       return crosswordData.filter(
-         (item) => item.clue.toLowerCase().includes(searchTextLower) || item.answer.toLowerCase().includes(searchTextLower)
+         (item) => item.clue.toLowerCase().includes(searchTextLower) || item.answer.toLowerCase().includes(searchTextLower),
       );
    };
 
