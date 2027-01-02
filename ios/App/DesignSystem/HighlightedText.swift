@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct HighlightedText: View {
    let text: String

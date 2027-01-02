@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct RouteView: View {
    let route: Route

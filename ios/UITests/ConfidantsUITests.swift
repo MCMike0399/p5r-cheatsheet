@@ -143,10 +143,12 @@ final class ConfidantsUITests: XCTestCase {
    }
 
    private func choice(in app: XCUIApplication, best: Bool, text: String) -> XCUIElement {
-      let format = best
+      let format =
+         best
          ? "label BEGINSWITH %@ AND label CONTAINS %@"
          : "label CONTAINS %@ AND NOT (label BEGINSWITH %@)"
-      let predicate = best
+      let predicate =
+         best
          ? NSPredicate(format: format, "Best answer.", text)
          : NSPredicate(format: format, text, "Best answer.")
       return app.descendants(matching: .any).matching(predicate).firstMatch

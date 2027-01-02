@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 /// One prompt's answers: star, points, tag, and guest payouts.
 struct ChoiceList: View {
@@ -198,21 +198,25 @@ private struct ChoiceListSamples: View {
    }
 
    private var varyingPrompt: Prompt {
-      Prompt(title: "Response 1", choices: [
-         Choice(text: "I think so.", withMatch: 3, withoutMatch: 0),
-         Choice(text: "Maybe later.", withMatch: 1, withoutMatch: 2),
-      ])
+      Prompt(
+         title: "Response 1",
+         choices: [
+            Choice(text: "I think so.", withMatch: 3, withoutMatch: 0),
+            Choice(text: "Maybe later.", withMatch: 1, withoutMatch: 2),
+         ])
    }
 
    private var guestPrompt: Prompt {
-      Prompt(title: "Response 2", choices: [
-         Choice(
-            text: "You're amazing, doc.",
-            withMatch: 2,
-            withoutMatch: nil,
-            guests: [GuestPayout(confidant: Confidant.ID(rawValue: "tae-takemi"), withMatch: 2, withoutMatch: nil)]
-         ),
-         Choice(text: "No thanks.", withMatch: nil, withoutMatch: nil),
-      ])
+      Prompt(
+         title: "Response 2",
+         choices: [
+            Choice(
+               text: "You're amazing, doc.",
+               withMatch: 2,
+               withoutMatch: nil,
+               guests: [GuestPayout(confidant: Confidant.ID(rawValue: "tae-takemi"), withMatch: 2, withoutMatch: nil)]
+            ),
+            Choice(text: "No thanks.", withMatch: nil, withoutMatch: nil),
+         ])
    }
 }

@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct CrosswordsScreen: View {
    @Environment(\.guideLibrary) private var library
@@ -149,9 +149,11 @@ struct AboutScreen: View {
       ScrollView {
          VStack(alignment: .leading, spacing: 16) {
             Panel {
-               Text("This is an unofficial fan guide. It is not made by, or connected with, Atlus or Sega. Persona 5 Royal and its characters are their property. Dialogue is quoted so you can match the menu during a conversation.")
-                  .font(.body)
-                  .foregroundStyle(Palette.text)
+               Text(
+                  "This is an unofficial fan guide. It is not made by, or connected with, Atlus or Sega. Persona 5 Royal and its characters are their property. Dialogue is quoted so you can match the menu during a conversation."
+               )
+               .font(.body)
+               .foregroundStyle(Palette.text)
             }
 
             SectionHeading(title: "Version")
@@ -160,6 +162,15 @@ struct AboutScreen: View {
                .foregroundStyle(Palette.text)
                .fixedSize(horizontal: false, vertical: true)
                .frame(maxWidth: .infinity, alignment: .leading)
+
+            SectionHeading(title: "Privacy")
+            Link(destination: URL(string: "https://mcmike0399.github.io/p5r-cheatsheet/privacy.html")!) {
+               Text("Privacy policy")
+                  .font(.body.weight(.semibold))
+                  .foregroundStyle(Palette.accentText)
+                  .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+            }
+            .buttonStyle(.plain)
 
             SectionHeading(title: "Sources")
             Text("Facts are compiled from the sources below.")

@@ -1,4 +1,5 @@
 import XCTest
+
 @testable import GuideKit
 
 final class BrowseTests: XCTestCase {
@@ -32,7 +33,7 @@ final class BrowseTests: XCTestCase {
          question: "Are you ready?",
          shadows: ["Pixie"],
          answers: [
-            Negotiation.Answer(text: "I am.", gloomy: .good, irritable: .bad, timid: .ok, upbeat: .unknown),
+            Negotiation.Answer(text: "I am.", gloomy: .good, irritable: .bad, timid: .ok, upbeat: .unknown)
          ]
       )
       XCTAssertEqual(NegotiationBrowse.matching([sample], shadow: nil, query: "ready").map(\.id), ["sample"])
