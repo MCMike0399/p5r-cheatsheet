@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct OutingCard: View {
    let outing: Outing

@@ -6,20 +6,20 @@ import PackageDescription
 let package = Package(
    name: "GuideKit",
    products: [
-      .library(name: "GuideKit", targets: ["GuideKit"]),
+      .library(name: "GuideKit", targets: ["GuideKit"])
    ],
    targets: [
       .target(
          name: "GuideKit",
          resources: [
-            .process("Resources"),
+            .process("Resources")
          ]
       ),
       .testTarget(
          name: "GuideKitTests",
          dependencies: ["GuideKit"],
          resources: [
-            .process("Fixtures"),
+            .process("Fixtures")
          ]
       ),
    ]

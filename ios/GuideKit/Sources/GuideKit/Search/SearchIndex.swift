@@ -311,5 +311,3 @@ public struct SearchGroup: Identifiable, Hashable, Sendable {
    public let category: SearchCategory
    public let hits: [SearchHit]
 }
-
-

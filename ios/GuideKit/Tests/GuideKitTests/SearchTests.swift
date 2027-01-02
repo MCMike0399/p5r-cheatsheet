@@ -1,4 +1,5 @@
 import XCTest
+
 @testable import GuideKit
 
 final class SearchTests: XCTestCase {
@@ -116,9 +117,9 @@ final class SearchTests: XCTestCase {
                         choice("She’s so strong.", nil),
                         choice("Wait…", nil),
                      ]
-                  ),
+                  )
                ]
-            ),
+            )
          ]
       )
       let ryuji = Confidant(
@@ -130,7 +131,7 @@ final class SearchTests: XCTestCase {
             Rank(
                title: "Rank 1",
                prompts: [Prompt(title: "Response 3", choices: [choice("For real", nil)])]
-            ),
+            )
          ]
       )
       let makoto = Confidant(
@@ -142,7 +143,7 @@ final class SearchTests: XCTestCase {
             Rank(
                title: "Rank 1",
                prompts: [Prompt(title: "Response 3", choices: [choice("Ryuji again", nil)])]
-            ),
+            )
          ]
       )
       return Guide(
@@ -161,9 +162,9 @@ final class SearchTests: XCTestCase {
                      irritable: .bad,
                      timid: .ok,
                      upbeat: .unknown
-                  ),
+                  )
                ]
-            ),
+            )
          ],
          crosswords: [],
          darts: [],

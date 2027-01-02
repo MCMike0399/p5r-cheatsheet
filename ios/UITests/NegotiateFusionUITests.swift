@@ -61,7 +61,8 @@ final class NegotiateFusionUITests: XCTestCase {
       let height = app.frame.height
       // iPad landscape has a sidebar, not a tab bar. Start just above the
       // bottom edge either way, on a question rather than the search field.
-      let band = app.tabBars.firstMatch.exists
+      let band =
+         app.tabBars.firstMatch.exists
          ? app.tabBars.firstMatch.frame.minY - 36
          : height - 80
       let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: band / height))

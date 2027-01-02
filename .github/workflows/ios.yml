@@ -2,39 +2,90 @@ name: iOS
 
 on:
   workflow_call:
+  schedule:
+    # Nightly iPad UI run. GitHub only schedules the file on the default branch.
+    - cron: "0 9 * * *"
 
 permissions:
   contents: read
 
 jobs:
-  # Build and GuideKit unit tests. The UI job is added in the iOS CI slice.
-  # macos-26 is the image this check already passes on. The xcode-27 image is
-  # a later decision, kept off this job until its queue time is known.
-  ios-build:
-    name: iOS build and unit tests
-    runs-on: macos-26
+  versions:
+    name: iOS version
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Select Xcode
+      - name: Check marketing version against package.json
+        run: ios/scripts/release-guard.sh ci
+
+  guidekit:
+    name: GuideKit tests
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ios/GuideKit/.build
+          key: guidekit-${{ runner.os }}-${{ hashFiles('ios/GuideKit/Package.swift', 'ios/GuideKit/Sources/**/*.swift', 'ios/GuideKit/Tests/**/*.swift') }}
+          restore-keys: |
+            guidekit-${{ runner.os }}-
+
+      - name: Test GuideKit on Linux
         run: |
-          if [ -d /Applications/Xcode_26.6.app ]; then
-            sudo xcode-select -s /Applications/Xcode_26.6.app
-          fi
+          docker run --rm \
+            -u "$(id -u):$(id -g)" \
+            -e HOME=/tmp \
+            -v "$PWD":/work \
+            -w /work \
+            swift:6.2@sha256:0c3cb5ee1d26d362bed002529027e9eda5389bd67319a2bb0734ede78be6e122 \
+            swift test --package-path ios/GuideKit
+
+  swift-format:
+    name: swift format
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Lint Swift
+        run: |
+          docker run --rm \
+            -u "$(id -u):$(id -g)" \
+            -e HOME=/tmp \
+            -v "$PWD":/work \
+            -w /work \
+            swift:6.2@sha256:0c3cb5ee1d26d362bed002529027e9eda5389bd67319a2bb0734ede78be6e122 \
+            swift format lint --strict --recursive --configuration /work/ios/.swift-format /work/ios
+
+  ios-build:
+    name: iOS build and unit tests
+    if: github.event_name != 'schedule'
+    runs-on: xcode-27
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Select Xcode 27
+        run: |
           xcodebuild -version
           major=$(xcodebuild -version | awk 'NR==1 { split($2, v, "."); print v[1] }')
-          if [ "$major" -lt 26 ]; then
-            echo "Xcode 26 or later is required"
+          if [ "$major" -lt 27 ]; then
+            echo "Xcode 27 or later is required"
             exit 1
           fi
 
       - name: Install XcodeGen
-        run: HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+        run: ios/scripts/install-xcodegen.sh
 
       - name: Generate, build, and run unit tests
         working-directory: ios
         run: |
           xcodegen generate
+          rm -rf build/unit.xcresult
           devices=$(xcrun simctl list devices available)
           device=$(printf '%s\n' "$devices" | grep -E 'iPhone' | head -1 | sed -E 's/^[[:space:]]+//; s/ \([0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}\).*$//' || true)
           if [ -z "$device" ]; then
@@ -47,5 +98,133 @@ jobs:
             -project P5RGuide.xcodeproj \
             -scheme P5RGuide \
             -destination "platform=iOS Simulator,name=${device}" \
+            -resultBundlePath "$PWD/build/unit.xcresult" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO
+
+      - name: Upload the test result
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ios-unit-xcresult
+          path: ios/build/unit.xcresult
+          if-no-files-found: ignore
+
+  # Not required until it has passed ten times in a row on main. A failure here
+  # stays visible and does not fail the workflow.
+  ios-ui:
+    name: iOS UI (${{ matrix.name }})
+    if: github.event_name != 'schedule'
+    runs-on: xcode-27
+    continue-on-error: true
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: confidants-negotiate-launch
+            only: -only-testing:P5RGuideUITests/ConfidantsUITests -only-testing:P5RGuideUITests/NegotiateFusionUITests -only-testing:P5RGuideUITests/ScaffoldLaunchTests
+          - name: outings-search
+            only: -only-testing:P5RGuideUITests/OutingsUITests -only-testing:P5RGuideUITests/SearchUITests
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Select Xcode 27
+        run: |
+          xcodebuild -version
+          major=$(xcodebuild -version | awk 'NR==1 { split($2, v, "."); print v[1] }')
+          if [ "$major" -lt 27 ]; then
+            echo "Xcode 27 or later is required"
+            exit 1
+          fi
+
+      - name: Install XcodeGen
+        run: ios/scripts/install-xcodegen.sh
+
+      - name: Run one shard of UI tests
+        id: tests
+        working-directory: ios
+        continue-on-error: true
+        env:
+          ONLY: ${{ matrix.only }}
+        run: |
+          xcodegen generate
+          rm -rf "build/ui-${{ matrix.name }}.xcresult"
+          devices=$(xcrun simctl list devices available)
+          device=$(printf '%s\n' "$devices" | grep -E 'iPhone' | head -1 | sed -E 's/^[[:space:]]+//; s/ \([0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}\).*$//' || true)
+          if [ -z "$device" ]; then
+            echo "No available iPhone simulator"
+            printf '%s\n' "$devices"
+            exit 1
+          fi
+          echo "UI shard ${{ matrix.name }} on $device"
+          # ONLY is a list of -only-testing flags from the matrix.
+          # shellcheck disable=SC2086
+          xcodebuild test \
+            -project P5RGuide.xcodeproj \
+            -scheme P5RGuideUI \
+            -destination "platform=iOS Simulator,name=${device}" \
+            -resultBundlePath "$PWD/build/ui-${{ matrix.name }}.xcresult" \
+            $ONLY \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO
+
+      - name: Upload the test result
+        if: steps.tests.outcome == 'failure'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ios-ui-${{ matrix.name }}-xcresult
+          path: ios/build/ui-${{ matrix.name }}.xcresult
+          if-no-files-found: ignore
+
+  ios-ui-ipad:
+    name: iOS UI on iPad
+    if: github.event_name == 'schedule' && github.repository == 'MCMike0399/p5r-cheatsheet'
+    runs-on: xcode-27
+    continue-on-error: true
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Select Xcode 27
+        run: |
+          xcodebuild -version
+          major=$(xcodebuild -version | awk 'NR==1 { split($2, v, "."); print v[1] }')
+          if [ "$major" -lt 27 ]; then
+            echo "Xcode 27 or later is required"
+            exit 1
+          fi
+
+      - name: Install XcodeGen
+        run: ios/scripts/install-xcodegen.sh
+
+      - name: Run the UI tests on an iPad
+        id: tests
+        working-directory: ios
+        continue-on-error: true
+        run: |
+          xcodegen generate
+          rm -rf build/ui-ipad.xcresult
+          devices=$(xcrun simctl list devices available)
+          device=$(printf '%s\n' "$devices" | grep -E 'iPad' | head -1 | sed -E 's/^[[:space:]]+//; s/ \([0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}\).*$//' || true)
+          if [ -z "$device" ]; then
+            echo "No available iPad simulator"
+            printf '%s\n' "$devices"
+            exit 1
+          fi
+          echo "UI tests on $device"
+          xcodebuild test \
+            -project P5RGuide.xcodeproj \
+            -scheme P5RGuideUI \
+            -destination "platform=iOS Simulator,name=${device}" \
+            -resultBundlePath "$PWD/build/ui-ipad.xcresult" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO
+
+      - name: Upload the test result
+        if: steps.tests.outcome == 'failure'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ios-ui-ipad-xcresult
+          path: ios/build/ui-ipad.xcresult
+          if-no-files-found: ignore

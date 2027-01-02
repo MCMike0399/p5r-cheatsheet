@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct ConfidantPreviewHost<Content: View>: View {
    @State private var library: GuideLibrary
