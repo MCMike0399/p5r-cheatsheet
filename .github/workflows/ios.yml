@@ -17,8 +17,11 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Check marketing version against package.json
-        run: ios/scripts/release-guard.sh ci
+      - name: Check the marketing version and the release plan
+        run: |
+          ios/scripts/release-guard.sh ci
+          ios/scripts/release-guard.test.sh
+          scripts/release.test.sh
 
   guidekit:
     name: GuideKit tests

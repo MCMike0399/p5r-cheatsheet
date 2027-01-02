@@ -1,12 +1,12 @@
 # P5R Cheatsheet
 
-A native iOS guide for Persona 5 Royal: confidant answers, outings, shadow negotiation, persona fusion, and the minigames. It works offline. The PWA is a second client of the same facts.
+A native iOS guide for Persona 5 Royal: confidant answers, outings, shadow negotiation, persona fusion, and the minigames. It works offline.
 
 ![Home, light](ios/Screenshots/home-light.png)
 
 ## Build the iOS app
 
-Install Xcode 26 or later and an iOS simulator, then `brew install xcodegen`.
+Install Xcode 27 or later and an iOS simulator, then `brew install xcodegen` (2.45.1 or later; CI pins 2.49.1).
 
 ```bash
 cd ios
@@ -23,12 +23,12 @@ Facts live in [`data/`](data/). Edit them there. Do not edit `ios/GuideKit/**/Re
 
 ```bash
 bun install
+bun run check             # types, schemas, cross-file rules, export, and guide tests
 bun run ios:data          # write the GuideKit JSON
 bun run ios:data --check  # exit 1 when that JSON is stale
-bun run validate          # cross-file rules
 ```
 
-The exporter fails on a record it does not understand. Recipe order is `guide/src/fusion/sortRecipes.ts` (fewest ingredients, then lowest combined level).
+`bun run check` is the data half of CI. It needs Bun 1.5.0. The exporter fails on a record it does not understand. Recipe order is `guide/src/fusion/sortRecipes.ts` (fewest ingredients, then lowest combined level).
 
 **Confidant points depend on the equipped Persona.** Every dialogue choice has points with a matching-arcana Persona and points without. The best answer changes in about 4% of prompts. The confidant screen has a toggle for this. Prompts where the two disagree are badged **Varies**.
 
@@ -44,23 +44,14 @@ Provenance: [`docs/audits/2026-08-data-refresh.md`](docs/audits/2026-08-data-ref
 
 ## Releases
 
-The root `package.json` version is the PWA version (`1.1.2`). The iOS marketing version is `1.0.0` in `ios/Config/Version.xcconfig` until the shared release. `bun run bump` writes both.
-
-These commands still build and ship the PWA. They do not upload an iOS build.
+The iOS marketing version is `MARKETING_VERSION` in [`ios/Config/Version.xcconfig`](ios/Config/Version.xcconfig). `1.2.0` is the first version TestFlight will accept from this workflow. `package.json` is only the Bun workspace for the data checks.
 
 ```bash
-bun run build            # PWA production build to web/dist/
-bun run publish          # bump, build, and deploy to GitHub Pages
-bun run publish:same     # redeploy without bumping
-bun run deploy:aws       # build and deploy to S3/CloudFront
+bun run release:prepare minor   # bump the xcconfig and open a CHANGELOG section
 ```
 
-`bunx tsc --noEmit` type-checks the guide, the PWA, and the scripts.
+Replace the placeholder line in `CHANGELOG.md` before merging. The section is What to Test, and it has to be non-empty and under 4,000 characters.
 
-## PWA
+On `main`, after CI passes, [`.github/workflows/release.yml`](.github/workflows/release.yml) tags `vX.Y.Z` and opens the GitHub Release when that tag does not exist. It then calls the TestFlight upload. Miguel approves the `testflight` environment. The internal group is `interno`. A merge that does not change the version tags nothing. If the tag was created and the upload did not start, dispatch [`.github/workflows/deploy-testflight.yml`](.github/workflows/deploy-testflight.yml) with destination `upload` and that tag. Do not dispatch it from a tag ref until the `testflight` environment allows the tag pattern `v*`. The automatic release runs on `main`, which that environment already allows.
 
-Install steps, updates, icons, and the AWS host are in [`web/README.md`](web/README.md).
-
-```bash
-bun dev                  # hot-reload dev server
-```
+[`scripts/branch-protection.sh`](scripts/branch-protection.sh) prints the rulesets. It changes the repository only when Miguel runs it with `--apply`.

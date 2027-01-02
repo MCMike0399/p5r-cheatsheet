@@ -39,13 +39,11 @@ mkdir -p "$work/ios/Config"
 
 write_versions() {
    dir="$1"
-   pkg="$2"
-   mkt="$3"
-   notes="$4"
-   printf '{"version":"%s"}\n' "$pkg" >"$dir/package.json"
+   mkt="$2"
+   notes="$3"
    printf 'MARKETING_VERSION = %s\n' "$mkt" >"$dir/ios/Config/Version.xcconfig"
    if [ -n "$notes" ]; then
-      printf '## %s\n\n%s\n' "$pkg" "$notes" >"$dir/CHANGELOG.md"
+      printf '## %s\n\n%s\n' "$mkt" "$notes" >"$dir/CHANGELOG.md"
    else
       rm -f "$dir/CHANGELOG.md"
    fi
@@ -56,18 +54,14 @@ commit() {
    git -C "$work" commit -q -m "$1"
 }
 
-write_versions "$work" 1.1.2 1.0.0 ""
-commit "pre-shared"
-ROOT="$work" "$guard" ci
-
-write_versions "$work" 1.2.0 1.0.0 ""
-commit "mismatch"
+write_versions "$work" 1.0.0 ""
+commit "old"
 if ROOT="$work" "$guard" ci >/dev/null 2>&1; then
-   fail "ci accepted a mismatch"
+   fail "ci accepted a version below 1.2.0"
 fi
 
-write_versions "$work" 1.2.0 1.2.0 "First shared release for testers."
-commit "shared"
+write_versions "$work" 1.2.0 "First iOS release for testers."
+commit "release"
 ROOT="$work" "$guard" ci
 git -C "$work" tag v1.2.0
 
@@ -89,7 +83,7 @@ if run_upload workflow_dispatch refs/heads/main "" >/dev/null 2>&1; then
 fi
 
 git -C "$work" checkout -q -b side
-write_versions "$work" 1.3.0 1.3.0 "Side release."
+write_versions "$work" 1.3.0 "Side release."
 commit "side"
 git -C "$work" tag v1.3.0
 if run_upload workflow_dispatch refs/heads/side v1.3.0 >/dev/null 2>&1; then
@@ -97,7 +91,7 @@ if run_upload workflow_dispatch refs/heads/side v1.3.0 >/dev/null 2>&1; then
 fi
 
 git -C "$work" checkout -q main
-write_versions "$work" 1.4.0 1.2.0 "Mismatch on main."
+write_versions "$work" 1.2.0 "Mismatch on main."
 commit "mismatch on main"
 git -C "$work" tag v1.4.0
 if run_upload workflow_dispatch refs/heads/main v1.4.0 >/dev/null 2>&1; then

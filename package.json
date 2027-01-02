@@ -1,26 +1,17 @@
 {
    "name": "p5r-cheatsheet",
-   "version": "1.1.2",
    "private": true,
    "type": "module",
-   "workspaces": ["guide", "web"],
+   "packageManager": "bun@1.5.0",
+   "workspaces": ["guide"],
    "scripts": {
-      "dev": "bun --cwd web dev",
-      "start": "bun --cwd web start",
-      "build": "bun --cwd web build",
-      "bump": "bun run scripts/bump-version.ts patch",
-      "bump:minor": "bun run scripts/bump-version.ts minor",
-      "bump:major": "bun run scripts/bump-version.ts major",
-      "predeploy": "bun run build",
-      "deploy": "gh-pages -d web/dist",
-      "publish": "bun run bump && bun run predeploy && bun run deploy",
-      "publish:same": "bun run predeploy && bun run deploy",
-      "deploy:aws": "bun run build && ./scripts/deploy-aws.sh",
       "ios:data": "bun run scripts/export-ios-data.ts",
-      "validate": "bun run scripts/validate-data.ts"
+      "validate": "bun run scripts/validate-data.ts",
+      "validate:schema": "bun run scripts/validate-schema.ts",
+      "check": "bunx tsc --noEmit && bun run validate:schema && bun run validate && python3 scripts/validate-negotiations.py && bun run ios:data --check && bun test",
+      "release:prepare": "bun run scripts/bump-version.ts"
    },
    "devDependencies": {
-      "@types/bun": "latest",
-      "gh-pages": "^6.3.0"
+      "@types/bun": "1.5.0"
    }
 }

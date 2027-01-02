@@ -19,7 +19,6 @@ jobs:
     outputs:
       data: ${{ steps.filter.outputs.data }}
       ios: ${{ steps.filter.outputs.ios }}
-      web: ${{ steps.filter.outputs.web }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -35,34 +34,26 @@ jobs:
           fi
           data=false
           ios=false
-          web=false
           if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ]; then
             data=true
             ios=true
-            web=true
           else
             while IFS= read -r file; do
               case "$file" in
-                data/*|guide/*|scripts/export-ios-data.ts|scripts/validate-data.ts|scripts/validate-negotiations.py|package.json|bun.lock|.github/workflows/data.yml|.github/workflows/ci.yml)
+                data/*|guide/*|scripts/export-ios-data.ts|scripts/validate-data.ts|scripts/validate-negotiations.py|scripts/validate-schema.ts|package.json|bun.lock|tsconfig.json|.github/workflows/data.yml|.github/workflows/ci.yml)
                   data=true
                   ;;
               esac
               case "$file" in
-                ios/*|.github/workflows/ios.yml|.github/workflows/ci.yml)
+                ios/*|CHANGELOG.md|scripts/bump-version.ts|scripts/release.sh|scripts/release.test.sh|.github/workflows/ios.yml|.github/workflows/ci.yml|.github/workflows/deploy-testflight.yml|.github/workflows/retry-unstarted.yml|.github/workflows/release.yml)
                   ios=true
-                  ;;
-              esac
-              case "$file" in
-                web/*|scripts/deploy-aws.sh|scripts/bump-version.ts|package.json|bun.lock|.github/workflows/web.yml|.github/workflows/ci.yml)
-                  web=true
                   ;;
               esac
             done < <(git diff --name-only "$base" HEAD)
           fi
           echo "data=$data" >> "$GITHUB_OUTPUT"
           echo "ios=$ios" >> "$GITHUB_OUTPUT"
-          echo "web=$web" >> "$GITHUB_OUTPUT"
-          echo "data=$data ios=$ios web=$web"
+          echo "data=$data ios=$ios"
 
   data:
     needs: changes
@@ -74,15 +65,10 @@ jobs:
     if: needs.changes.outputs.ios == 'true'
     uses: ./.github/workflows/ios.yml
 
-  web:
-    needs: changes
-    if: needs.changes.outputs.web == 'true'
-    uses: ./.github/workflows/web.yml
-
-  # Slice 5's ruleset should require the check named "CI / required".
+  # The ruleset context is the check run name "required".
   required:
     name: required
-    needs: [changes, data, ios, web]
+    needs: [changes, data, ios]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -91,10 +77,8 @@ jobs:
           CHANGES: ${{ needs.changes.result }}
           DATA_NEEDED: ${{ needs.changes.outputs.data }}
           IOS_NEEDED: ${{ needs.changes.outputs.ios }}
-          WEB_NEEDED: ${{ needs.changes.outputs.web }}
           DATA: ${{ needs.data.result }}
           IOS: ${{ needs.ios.result }}
-          WEB: ${{ needs.web.result }}
         run: |
           set -euo pipefail
           fail=0
@@ -124,5 +108,4 @@ jobs:
           }
           check data "$DATA_NEEDED" "$DATA"
           check ios "$IOS_NEEDED" "$IOS"
-          check web "$WEB_NEEDED" "$WEB"
           exit "$fail"

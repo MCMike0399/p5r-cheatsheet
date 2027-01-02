@@ -1,9 +1,10 @@
 # iOS-first architecture and delivery
 
-Status: proposed, 2027-01-02. Nothing here is implemented. Based on `main` at `806e9fa`.
+> **PWA sections superseded on 2027-01-01.** Miguel decided this repository is iOS only. Text below that describes the PWA, `web/`, GitHub Pages, S3, CloudFront, previews, a shared web version, or a web deploy is historical. The iOS app, `data/`, TestFlight, and the release rules remain. Live Pages, S3, and CloudFront were not changed by that decision.
 
-The iOS app becomes the main product of this repo. The PWA stays, as a second client of the same game data. Both ship
-from one release, and Miguel approves every production step.
+Status: proposed, 2027-01-02, then narrowed. Based on `main` at `806e9fa`. The original proposal follows.
+
+The iOS app becomes the main product of this repo. The original proposal kept the PWA as a second client of the same game data, with both shipping from one release. That PWA half is superseded. Miguel still approves every TestFlight upload.
 
 | Topic | Choice |
 | --- | --- |
@@ -13,8 +14,8 @@ from one release, and Miguel approves every production step.
 | TestFlight upload | A self-hosted runner in DiveMac's GUI session, using Xcode's signed-in account and the login keychain. **No App Store Connect API key.** |
 | Where that runner is registered | A small **private** repo, because this repo is public ([section 4](#4-testflight-delivery)) |
 | TestFlight administration | Miguel's AppleDeveloperAccount bot, on the App Store Connect website |
-| PWA deploys | GitHub Pages and S3 + CloudFront, from one build, each behind an approval |
-| Version | One `x.y.z` for both apps. The first shared version is `1.2.0`. |
+| PWA deploys | Superseded. GitHub Pages and S3 + CloudFront were the original hosts. They are not part of this repo's release. |
+| Version | Superseded as a shared number. `1.2.0` is the iOS marketing version in `ios/Config/Version.xcconfig` only. |
 
 **Contents:** [1 Layout](#1-repo-layout) · [2 Data](#2-data-pipeline) · [3 iOS CI](#3-ios-ci) ·
 [4 TestFlight](#4-testflight-delivery) · [5 External testing](#5-before-external-testing) · [6 PWA](#6-pwa-ci-and-deploys) ·
@@ -22,6 +23,8 @@ from one release, and Miguel approves every production step.
 [9 Decisions](#9-decisions-for-miguel) · [10 Evidence](#10-evidence)
 
 ## 1. Repo layout
+
+**The `web/` tree in this section is superseded.** `guide/` and `data/` stayed. The PWA did not.
 
 ```
 ios/                 the app (main product)
@@ -387,6 +390,8 @@ content objection is more likely.
 
 ## 6. PWA CI and deploys
 
+**Superseded.** The web app, its workflows, and its deploy scripts were removed. This section is the original proposal.
+
 ### Pull request checks
 
 | Check | Notes |
@@ -445,6 +450,8 @@ update prompt. Keep the rule anyway, since a visible version is useful for suppo
 
 ### Release flow
 
+**The web deploys in the original text below are superseded.** The current flow is iOS only: `bun run release:prepare` bumps `ios/Config/Version.xcconfig`, and `release.yml` tags `vX.Y.Z` and calls TestFlight. There is no Pages or S3 job.
+
 ```bash
 bun run release:prepare minor     # on a branch: bumps both versions, opens a CHANGELOG section to fill in
 ```
@@ -452,8 +459,8 @@ bun run release:prepare minor     # on a branch: bumps both versions, opens a CH
 That becomes a normal pull request. When it merges and CI passes, `release.yml` sees a version without a tag, creates `vX.Y.Z` and the GitHub
 Release, and starts the three approval-gated deploys. Merges that don't change the version release nothing.
 
-- Both apps always get the same version. `1.2.0` is the first shared one, above iOS `1.0.0` and PWA `1.1.2`.
-- Miguel approves each target separately and can skip one. Skipping TestFlight for a web-only fix leaves a gap in the iOS versions, which is fine.
+- Both apps always get the same version. `1.2.0` is the first shared one, above iOS `1.0.0` and PWA `1.1.2`. **Superseded:** `1.2.0` is the iOS version only.
+- Miguel approves each target separately and can skip one. Skipping TestFlight for a web-only fix leaves a gap in the iOS versions, which is fine. **Superseded:** the only release target is TestFlight.
 - If one target fails, rerun only that job. The others aren't affected.
 
 | Tool | Decision |
@@ -559,6 +566,8 @@ flowchart LR
 
 ### Slice 3: PWA checks and deploys
 
+**Superseded.** The PWA was removed after this slice. Do not treat its jobs as required checks.
+
 - **Owns:** `web/**`, `scripts/deploy-aws.sh`, `web.yml`, `deploy-web.yml`.
 - **Does:** the service worker fix first, then checks, tests, formatting, the privacy page, previews, and production jobs.
 - **Done when:** the offline copy survives visiting another page on the same site, and each PR has a downloadable build. If Miguel chose hosted previews,
@@ -576,7 +585,7 @@ flowchart LR
 - **Owns:** `release.yml`, `ci.yml`, root `package.json`, `scripts/bump-version.ts` and the release scripts, `CHANGELOG.md`, `dependabot.yml`, README, CLAUDE.md.
 - **Does:** the release flow, rulesets and repo settings, then ships `1.2.0` as the real test.
 - **Done when:** both sites serve `1.2.0`, an installed PWA offers the update, and the new build is ready in TestFlight for `interno`. Then it removes the
-  old publish commands.
+  old publish commands. **Superseded:** the web half of this done-when is not a goal. `1.2.0` is the iOS version, and the PWA scripts are already gone. TestFlight for `interno` still waits for Miguel to approve a run. The ruleset script is `scripts/branch-protection.sh` and is not applied by the pull request.
 
 **Shared files.** Slices 2, 3 and 4 don't edit root `package.json`, `ci.yml`, README or CLAUDE.md. They list needed changes in their PR, and slice 5 applies them.
 If a slice needs a new dependency, it goes in its own workspace's `package.json`. `bun.lock` is then the one file slices 2 and 3 may both

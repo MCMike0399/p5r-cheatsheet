@@ -2,15 +2,15 @@
 # Decide whether a build may be exported or uploaded.
 #
 # Upload accepts only a vX.Y.Z tag whose commit is on main of
-# MCMike0399/p5r-cheatsheet, and only when package.json, Version.xcconfig,
-# and that tag name are the same version, at least 1.2.0.
+# MCMike0399/p5r-cheatsheet, and only when Version.xcconfig is that same
+# version and at least 1.2.0. The marketing version is the iOS version.
+# package.json is not a version source.
 # A branch, a tag that is not on main, and a mismatched version are refused.
 #
 # Export is the signing proof. workflow_dispatch may build the branch it was
 # started from. It still refuses pull_request and pull_request_target.
 #
-# ci allows the pre-shared pair (package 1.1.2, iOS 1.0.0) until slice 5 sets
-# both versions to 1.2.0. Any other mismatch fails.
+# ci, export, and upload all refuse a marketing version below 1.2.0.
 set -euo pipefail
 
 ROOT="${ROOT:-$(cd "$(dirname "$0")/../.." && pwd)}"
@@ -24,10 +24,6 @@ read_repo_file() {
    else
       cat "$ROOT/$path"
    fi
-}
-
-package_version() {
-   read_repo_file "$1" package.json | python3 -c 'import json,sys; print(json.load(sys.stdin)["version"])'
 }
 
 marketing_version() {
@@ -50,31 +46,20 @@ sys.exit(0 if tuple(parts[:3]) >= (1, 2, 0) else 1)
 check_versions() {
    mode="$1"
    rev="${2:-}"
-   pkg=$(package_version "$rev")
    mkt=$(marketing_version "$rev")
-   if [ -z "$mkt" ]; then
-      echo "Version.xcconfig has no MARKETING_VERSION" >&2
+   if ! printf '%s' "$mkt" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
+      echo "Version.xcconfig has no plain MARKETING_VERSION" >&2
       return 1
    fi
-   if [ "$pkg" = "$mkt" ]; then
-      if [ "$mode" = "upload" ]; then
-         if ! version_at_least_120 "$pkg"; then
-            echo "version $pkg is below the first shared version 1.2.0" >&2
-            return 1
-         fi
-      fi
-      printf '%s\n' "$mkt"
-      return 0
+   if ! version_at_least_120 "$mkt"; then
+      echo "version $mkt is below 1.2.0" >&2
+      return 1
    fi
-   if [ "$mode" = "ci" ] || [ "$mode" = "export" ]; then
-      if [ "$pkg" = "1.1.2" ] && [ "$mkt" = "1.0.0" ]; then
-         echo "pre-shared pair package 1.1.2 and iOS 1.0.0 is allowed until both become 1.2.0" >&2
-         printf '%s\n' "$mkt"
-         return 0
-      fi
+   if [ "$mode" != "ci" ] && [ "$mode" != "export" ] && [ "$mode" != "upload" ]; then
+      echo "unknown version check $mode" >&2
+      return 1
    fi
-   echo "version mismatch: package.json $pkg, Version.xcconfig $mkt" >&2
-   return 1
+   printf '%s\n' "$mkt"
 }
 
 require_repo() {
@@ -200,7 +185,7 @@ case "$cmd" in
       check_versions ci >/dev/null
       ;;
    notes)
-      changelog_notes "${2:-}"
+      changelog_notes "${2:-}" "${3:-}"
       ;;
    export)
       require_repo

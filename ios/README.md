@@ -9,7 +9,7 @@ Settled for this app (these override the placeholders in DESIGN.md):
 | Bundle id | `dev.burbujalab.p5rcheatsheet` in `Config/App.xcconfig` |
 | Display name | P5R Cheatsheet |
 | Team | `4328KQMX2B`, automatic signing, in `Config/App.xcconfig` |
-| Version | marketing `1.0.0` in `Config/Version.xcconfig` until the shared `1.2.0`. Uploads take their build number from an `ios-build/YYYYMMDDNN` tag, not from `project.yml` |
+| Version | marketing `1.2.0` in `Config/Version.xcconfig`. Uploads take their build number from an `ios-build/YYYYMMDDNN` tag, not from `project.yml` |
 | Encryption | `ITSAppUsesNonExemptEncryption` is false |
 | Devices | iPhone and iPad, iOS 18.0+ |
 
@@ -45,7 +45,7 @@ GitHub Actions (`.github/workflows/ci.yml`) calls `ios.yml` when `ios/` changes.
 
 | Job | Where | Required to merge |
 | --- | --- | --- |
-| `versions` | Linux | Yes, once slice 5 requires `CI / required` |
+| `versions` | Linux | Yes. The ruleset context is the check named `required` |
 | `guidekit` | Linux, `swift:6.2` | Yes |
 | `swift-format` | Linux, same image, `ios/.swift-format` | Yes |
 | `ios-build` | Hosted `xcode-27` | Yes |
@@ -65,13 +65,13 @@ Screen and shared-view signatures are fixed in DESIGN.md section 7. Two details 
 
 Miguel approves the `testflight` environment, then `.github/workflows/deploy-testflight.yml` archives on the DiveMac runner and uploads. The runner is the user LaunchAgent labeled `divemac-release` on this repo, not a private repo. Its jobs run only for `workflow_dispatch`, a push to `main`, or a `v*` tag, and each job checks `github.repository` and the event. They do not run for `pull_request` or `pull_request_target`. Fork pull requests need approval before any workflow runs.
 
-`workflow_dispatch` with destination `export` archives and writes an IPA. It does not upload. Destination `upload` refuses a branch, a tag that is not on `main`, and a marketing version that is not the tag name. The first version it will upload is `1.2.0`, once `package.json` and `Config/Version.xcconfig` both say that. Until then CI allows the pair package `1.1.2` and iOS `1.0.0`.
+`workflow_dispatch` with destination `export` archives and writes an IPA. It does not upload. Destination `upload` refuses a branch, a tag that is not on `main`, and a marketing version that is not the tag name. The marketing version in `Config/Version.xcconfig` has to be at least `1.2.0`. `package.json` is not a version source.
 
 The build number is `YYYYMMDDNN`. `ios/scripts/reserve-build.sh` takes the larger of today's UTC date plus `01`, and one more than the highest `ios-build/` tag. The tag `ios-for/vX.Y.Z` stores that number so a rerun reuses it. `ios-build/2026123101` is the build already on TestFlight. If Apple says the number was used, the script stops. It does not pick another number.
 
 The upload job checks out the tag with no git credentials. Signing uses the Xcode account and the login keychain. There is no App Store Connect API key. Homebrew's `rsync` breaks the export, so `ios/scripts/testflight.sh` runs that command with `PATH=/usr/bin:/bin:/usr/sbin:/sbin`. Do not set the identity to `Apple Distribution`, and do not set `manageAppVersionAndBuildNumber` or `testFlightInternalTestingOnly`. "Upload succeeded" only means Apple received the file. The handoff file names app `6854756786`, group `interno`, and the `CHANGELOG.md` section for What to Test (4,000 characters or fewer).
 
-About links to `https://mcmike0399.github.io/p5r-cheatsheet/privacy.html`. Slice 3 publishes that page.
+About links to `https://mcmike0399.github.io/p5r-cheatsheet/privacy.html`. That page is not built from this repo. The host stays until it is torn down on purpose.
 
 If the runner cannot sign, a T3 thread on DiveMac runs the same script. From the repo root, after `bun run ios:data --check`:
 
@@ -80,6 +80,6 @@ BUILD_NUMBER=YYYYMMDDNN ios/scripts/testflight.sh export
 BUILD_NUMBER=YYYYMMDDNN ios/scripts/testflight.sh upload
 ```
 
-Slice 5's `release.yml`, when it calls this workflow, has to grant `contents: write` so the build-number tag can be pushed. The `testflight` environment allows deployments from `main`.
+`release.yml` grants `contents: write` when it calls this workflow, so the build-number tag can be pushed. The call runs from a `main` workflow, and the `testflight` environment allows deployments from `main`. A dispatch started on a tag ref needs the tag pattern `v*` on that environment before the reserve job can run.
 
 `project.yml` still has `CURRENT_PROJECT_VERSION` `2026123101` for a local build. An upload overrides it. Do not upload that committed number again.

@@ -1,17 +1,14 @@
 #!/usr/bin/env bun
 /**
- * Bump the version in package.json.
+ * Bump the iOS marketing version and open a changelog section.
  *
- *   bun run bump          → patch   (what `bun run publish` does automatically)
- *   bun run bump:minor    → minor
- *   bun run bump:major    → major
+ *   bun run release:prepare          → patch
+ *   bun run release:prepare minor
+ *   bun run release:prepare major
  *
- * The version in the root package.json is the source of truth for both apps.
- * `web/build.ts` bakes it into the bundle and writes the same value to
- * `web/dist/version.json`. Running clients compare both the version and the
- * build id, so a same-version redeploy does show the prompt. A production
- * deploy still ships a new version, because the visible number is what support
- * asks for. This script also writes `ios/Config/Version.xcconfig`.
+ * ios/Config/Version.xcconfig is the version. This script does not read or
+ * write package.json. The new CHANGELOG section is a placeholder. The release
+ * workflow refuses to tag until that placeholder is replaced.
  */
 import path from "path";
 
@@ -24,30 +21,41 @@ if (!KINDS.includes(kind)) {
    process.exit(1);
 }
 
-const pkgPath = path.join(process.cwd(), "package.json");
-const raw = await Bun.file(pkgPath).text();
-const pkg = JSON.parse(raw) as { version?: string };
-
-const match = /^(\d+)\.(\d+)\.(\d+)$/.exec(pkg.version ?? "");
-if (!match) {
-   console.error(`package.json version "${pkg.version}" is not a plain x.y.z — refusing to guess.`);
-   process.exit(1);
-}
-
-const [major, minor, patch] = match.slice(1).map(Number);
-const next =
-   kind === "major" ? `${major + 1}.0.0` : kind === "minor" ? `${major}.${minor + 1}.0` : `${major}.${minor}.${patch + 1}`;
-
-// Rewrite in place rather than re-serialising the whole object: keeps key order,
-// indentation and the trailing newline exactly as they were.
-await Bun.write(pkgPath, raw.replace(/("version"\s*:\s*)"[^"]+"/, `$1"${next}"`));
-
 const iosVersionPath = path.join(process.cwd(), "ios/Config/Version.xcconfig");
 const iosRaw = await Bun.file(iosVersionPath).text();
-if (!/^MARKETING_VERSION = \d+\.\d+\.\d+\s*$/m.test(iosRaw)) {
+const current = /^MARKETING_VERSION = (\d+\.\d+\.\d+)\s*$/m.exec(iosRaw);
+if (!current) {
    console.error("ios/Config/Version.xcconfig has no plain MARKETING_VERSION — refusing to guess.");
    process.exit(1);
 }
+
+const [major, minor, patch] = current[1].split(".").map(Number);
+const next =
+   kind === "major" ? `${major + 1}.0.0` : kind === "minor" ? `${major}.${minor + 1}.0` : `${major}.${minor}.${patch + 1}`;
+
 await Bun.write(iosVersionPath, iosRaw.replace(/^(MARKETING_VERSION = ).+$/m, `$1${next}`));
 
-console.log(`📦 ${pkg.version} → ${next} (${kind})`);
+const changelogPath = path.join(process.cwd(), "CHANGELOG.md");
+const heading = `## ${next}`;
+let changelog = "";
+if (await Bun.file(changelogPath).exists()) {
+   changelog = await Bun.file(changelogPath).text();
+}
+if (new RegExp(`^## \\[?${next.replaceAll(".", "\\.")}\\]?[ \\t]*$`, "m").test(changelog)) {
+   console.log(`CHANGELOG.md already has a section for ${next}`);
+} else {
+   const block = `${heading}\n\nWrite what testers should try.\n\n`;
+   if (changelog.startsWith("# ")) {
+      const endOfTitle = changelog.indexOf("\n");
+      const head = changelog.slice(0, endOfTitle + 1);
+      const rest = changelog.slice(endOfTitle + 1).replace(/^\n/, "");
+      changelog = `${head}\n${block}${rest}`;
+   } else if (changelog.length === 0) {
+      changelog = `# Changelog\n\n${block}`;
+   } else {
+      changelog = `${block}${changelog}`;
+   }
+   await Bun.write(changelogPath, changelog);
+}
+
+console.log(`${current[1]} → ${next} (${kind})`);
