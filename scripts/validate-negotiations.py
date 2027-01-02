@@ -72,7 +72,7 @@ def main():
     parser.add_argument(
         "--data",
         type=Path,
-        default=Path(__file__).resolve().parents[1] / "src/data/negotiation.json",
+        default=Path(__file__).resolve().parents[1] / "data" / "negotiation.json",
     )
     args = parser.parse_args()
     raw = args.source.read_bytes() if args.source else urllib.request.urlopen(SOURCE_URL, timeout=30).read()

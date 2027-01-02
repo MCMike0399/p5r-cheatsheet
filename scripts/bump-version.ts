@@ -6,10 +6,12 @@
  *   bun run bump:minor    → minor
  *   bun run bump:major    → major
  *
- * The version is the whole basis of the in-app update prompt: `build.ts` bakes it
- * into the bundle and writes the same value to `dist/version.json`, and running
- * clients poll that file. If a deploy does not change the version, nobody is told
- * to refresh — so the bump has to happen on the way out, not by hand afterwards.
+ * The version in the root package.json is the source of truth for both apps.
+ * `web/build.ts` bakes it into the bundle and writes the same value to
+ * `web/dist/version.json`. Running clients compare both the version and the
+ * build id, so a same-version redeploy does show the prompt. A production
+ * deploy still ships a new version, because the visible number is what support
+ * asks for. This script also writes `ios/Config/Version.xcconfig`.
  */
 import path from "path";
 
@@ -39,5 +41,13 @@ const next =
 // Rewrite in place rather than re-serialising the whole object: keeps key order,
 // indentation and the trailing newline exactly as they were.
 await Bun.write(pkgPath, raw.replace(/("version"\s*:\s*)"[^"]+"/, `$1"${next}"`));
+
+const iosVersionPath = path.join(process.cwd(), "ios/Config/Version.xcconfig");
+const iosRaw = await Bun.file(iosVersionPath).text();
+if (!/^MARKETING_VERSION = \d+\.\d+\.\d+\s*$/m.test(iosRaw)) {
+   console.error("ios/Config/Version.xcconfig has no plain MARKETING_VERSION — refusing to guess.");
+   process.exit(1);
+}
+await Bun.write(iosVersionPath, iosRaw.replace(/^(MARKETING_VERSION = ).+$/m, `$1${next}`));
 
 console.log(`📦 ${pkg.version} → ${next} (${kind})`);

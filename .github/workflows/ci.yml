@@ -1,0 +1,128 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# One run per PR or branch. A new push cancels the run it replaces.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      data: ${{ steps.filter.outputs.data }}
+      ios: ${{ steps.filter.outputs.ios }}
+      web: ${{ steps.filter.outputs.web }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+
+      - id: filter
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="${{ github.event.pull_request.base.sha }}"
+          else
+            base="${{ github.event.before }}"
+          fi
+          data=false
+          ios=false
+          web=false
+          if [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ]; then
+            data=true
+            ios=true
+            web=true
+          else
+            while IFS= read -r file; do
+              case "$file" in
+                data/*|guide/*|scripts/export-ios-data.ts|scripts/validate-data.ts|scripts/validate-negotiations.py|package.json|bun.lock|.github/workflows/data.yml|.github/workflows/ci.yml)
+                  data=true
+                  ;;
+              esac
+              case "$file" in
+                ios/*|.github/workflows/ios.yml|.github/workflows/ci.yml)
+                  ios=true
+                  ;;
+              esac
+              case "$file" in
+                web/*|scripts/deploy-aws.sh|scripts/bump-version.ts|package.json|bun.lock|.github/workflows/web.yml|.github/workflows/ci.yml)
+                  web=true
+                  ;;
+              esac
+            done < <(git diff --name-only "$base" HEAD)
+          fi
+          echo "data=$data" >> "$GITHUB_OUTPUT"
+          echo "ios=$ios" >> "$GITHUB_OUTPUT"
+          echo "web=$web" >> "$GITHUB_OUTPUT"
+          echo "data=$data ios=$ios web=$web"
+
+  data:
+    needs: changes
+    if: needs.changes.outputs.data == 'true'
+    uses: ./.github/workflows/data.yml
+
+  ios:
+    needs: changes
+    if: needs.changes.outputs.ios == 'true'
+    uses: ./.github/workflows/ios.yml
+
+  web:
+    needs: changes
+    if: needs.changes.outputs.web == 'true'
+    uses: ./.github/workflows/web.yml
+
+  # Slice 5's ruleset should require the check named "CI / required".
+  required:
+    name: required
+    needs: [changes, data, ios, web]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pass only when every needed job passed or was skipped on purpose
+        env:
+          CHANGES: ${{ needs.changes.result }}
+          DATA_NEEDED: ${{ needs.changes.outputs.data }}
+          IOS_NEEDED: ${{ needs.changes.outputs.ios }}
+          WEB_NEEDED: ${{ needs.changes.outputs.web }}
+          DATA: ${{ needs.data.result }}
+          IOS: ${{ needs.ios.result }}
+          WEB: ${{ needs.web.result }}
+        run: |
+          set -euo pipefail
+          fail=0
+          if [ "$CHANGES" != "success" ]; then
+            echo "changes job: $CHANGES"
+            fail=1
+          fi
+          check() {
+            name="$1"
+            needed="$2"
+            result="$3"
+            if [ "$needed" = "true" ]; then
+              if [ "$result" != "success" ]; then
+                echo "$name was required and finished $result"
+                fail=1
+              else
+                echo "$name passed"
+              fi
+            else
+              if [ "$result" != "skipped" ]; then
+                echo "$name should have been skipped, finished $result"
+                fail=1
+              else
+                echo "$name skipped on purpose"
+              fi
+            fi
+          }
+          check data "$DATA_NEEDED" "$DATA"
+          check ios "$IOS_NEEDED" "$IOS"
+          check web "$WEB_NEEDED" "$WEB"
+          exit "$fail"

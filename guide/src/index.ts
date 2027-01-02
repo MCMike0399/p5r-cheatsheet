@@ -1,0 +1,11 @@
+export { loadData } from "./loader";
+export { crosswordData } from "./facts/crosswords";
+export { dartsData } from "./facts/darts";
+export { twinOutingsData } from "./facts/twinOutings";
+export { jazzClubDrinks, jazzClubFutaba, jazzClubSkills } from "./facts/jazzClub";
+export { fusionEngine, createFusionEngine } from "./fusion";
+export { sortRecipes } from "./fusion/sortRecipes";
+export { parseChoice, parseResponse, pointsFor, bestIndices, bestDiffers } from "./choice";
+export type { ParsedChoice } from "./choice";
+export { asParsed, bestOutingChoices, KIND_ORDER, dateOrder, byDate, cast } from "./outing";
+export type * from "./types";

@@ -8,7 +8,7 @@ three Confidants show up at once and one answer advances several bonds.
 What existed was `src/data/hangouts.ts`: ~70 one-line entries, best-answer-only, no
 dates, no requirements, no gifts, no prompt text, no provenance, folded into the rank
 list as fake ranks named `Hangout: X`. It is now replaced by
-[`src/data/outings.json`](../../src/data/outings.json).
+[`src/data/outings.json`](../../data/outings.json).
 
 ## What is in there now
 
@@ -36,7 +36,7 @@ which depends on the date rather than on who you bring.
 
 ## Sources and how they were combined
 
-Full provenance in [`src/data/outings.sources.md`](../../src/data/outings.sources.md).
+Full provenance in [`src/data/outings.sources.md`](../../data/outings.sources.md).
 Four sources, cross-checked against each other:
 
 1. **Megami Tensei Wiki, `Confidant/<name>` → "Other"** — the only source that
