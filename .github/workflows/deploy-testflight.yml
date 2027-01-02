@@ -1,0 +1,134 @@
+name: TestFlight
+
+# The DiveMac runner is registered on this public repo. Jobs below use it only
+# for workflow_dispatch, a push to main, or a v* tag. Never pull_request.
+# Fork pull requests still need a maintainer's approval before any workflow runs.
+on:
+  workflow_dispatch:
+    inputs:
+      destination:
+        description: export writes a signed IPA and does not upload. upload sends it to TestFlight.
+        type: choice
+        required: true
+        default: export
+        options:
+          - export
+          - upload
+      tag:
+        description: Release tag vX.Y.Z. Required for upload. The tag's commit must be on main.
+        type: string
+        required: false
+  workflow_call:
+    inputs:
+      destination:
+        description: export or upload
+        type: string
+        default: upload
+      tag:
+        description: Release tag vX.Y.Z whose commit is on main
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    name: Check the release
+    runs-on: ubuntu-latest
+    outputs:
+      destination: ${{ steps.decide.outputs.destination }}
+      tag: ${{ steps.decide.outputs.tag }}
+      sha: ${{ steps.decide.outputs.sha }}
+      version: ${{ steps.decide.outputs.version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+          persist-credentials: false
+
+      - name: Fetch main
+        run: git fetch origin main
+
+      - id: decide
+        env:
+          EVENT: ${{ github.event_name }}
+          REF: ${{ github.ref }}
+          REPO: ${{ github.repository }}
+          INPUT_DEST: ${{ inputs.destination }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: ios/scripts/release-guard.sh decide
+
+  export:
+    name: Archive and export
+    needs: guard
+    if: >-
+      github.repository == 'MCMike0399/p5r-cheatsheet' &&
+      needs.guard.outputs.destination == 'export' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))))
+    runs-on: divemac-release
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.guard.outputs.sha }}
+          persist-credentials: false
+          clean: true
+
+      - name: Archive Release and export without uploading
+        run: ios/scripts/testflight.sh export
+
+  reserve:
+    name: Reserve the build number
+    needs: guard
+    if: >-
+      github.repository == 'MCMike0399/p5r-cheatsheet' &&
+      needs.guard.outputs.destination == 'upload' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))))
+    environment: testflight
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      build: ${{ steps.reserve.outputs.build }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - id: reserve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ios/scripts/reserve-build.sh claim "${{ needs.guard.outputs.tag }}" "${{ needs.guard.outputs.sha }}"
+
+  upload:
+    name: Archive and upload
+    needs: [guard, reserve]
+    if: >-
+      github.repository == 'MCMike0399/p5r-cheatsheet' &&
+      needs.guard.outputs.destination == 'upload' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))))
+    runs-on: divemac-release
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.guard.outputs.sha }}
+          persist-credentials: false
+          clean: true
+
+      - name: Archive Release and upload to TestFlight
+        env:
+          BUILD_NUMBER: ${{ needs.reserve.outputs.build }}
+        run: ios/scripts/testflight.sh upload
+
+      - name: Save the handoff
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: testflight-handoff
+          path: ios/build/handoff.json
+          if-no-files-found: error

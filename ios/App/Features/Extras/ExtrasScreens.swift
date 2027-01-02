@@ -163,6 +163,15 @@ struct AboutScreen: View {
                .fixedSize(horizontal: false, vertical: true)
                .frame(maxWidth: .infinity, alignment: .leading)
 
+            SectionHeading(title: "Privacy")
+            Link(destination: URL(string: "https://mcmike0399.github.io/p5r-cheatsheet/privacy.html")!) {
+               Text("Privacy policy")
+                  .font(.body.weight(.semibold))
+                  .foregroundStyle(Palette.accentText)
+                  .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+            }
+            .buttonStyle(.plain)
+
             SectionHeading(title: "Sources")
             Text("Facts are compiled from the sources below.")
                .font(.subheadline)
