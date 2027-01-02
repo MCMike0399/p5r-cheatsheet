@@ -3,8 +3,10 @@ import index from "./index.html";
 
 // In production these are copied into dist/ by build.ts; the dev server needs to
 // serve them from public/ so the manifest and icons resolve while developing.
+// Paths stay relative to this file so the server does not depend on the cwd.
+const publicRoot = `${import.meta.dir}/../public`;
 const publicFile = (relPath: string, contentType?: string) => {
-  const file = Bun.file(`public/${relPath}`);
+  const file = Bun.file(`${publicRoot}/${relPath}`);
   return contentType ? new Response(file, { headers: { "Content-Type": contentType } }) : new Response(file);
 };
 
@@ -16,28 +18,6 @@ const server = serve({
 
     // Serve index.html for all unmatched routes.
     "/*": index,
-
-    "/api/hello": {
-      async GET(req) {
-        return Response.json({
-          message: "Hello, world!",
-          method: "GET",
-        });
-      },
-      async PUT(req) {
-        return Response.json({
-          message: "Hello, world!",
-          method: "PUT",
-        });
-      },
-    },
-
-    "/api/hello/:name": async (req) => {
-      const name = req.params.name;
-      return Response.json({
-        message: `Hello, ${name}!`,
-      });
-    },
   },
 
   development: process.env.NODE_ENV !== "production",

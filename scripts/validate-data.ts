@@ -1,10 +1,5 @@
 /** Read-only structural checks for the complete stored guide; web-source comparisons live in docs/audits/. */
-import { loadData } from "../src/data/loader";
-import { parseChoice } from "../src/utils/choice";
-import { crosswordData } from "../src/data/crosswords";
-import { dartsData } from "../src/data/darts";
-import { twinOutingsData } from "../src/data/twinOutings";
-import { jazzClubDrinks, jazzClubSkills } from "../src/data/jazzClub";
+import { crosswordData, dartsData, jazzClubDrinks, jazzClubSkills, loadData, parseChoice, twinOutingsData } from "@p5r/guide";
 const { confidants, outings, negotiations } = loadData();
 const names = new Set(confidants.map((c) => c.name));
 const errors: string[] = [];

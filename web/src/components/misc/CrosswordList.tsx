@@ -1,6 +1,5 @@
 import { useState } from "react";
-import type { CrosswordItem } from "../../types";
-import { crosswordData } from "../../data/crosswords";
+import { crosswordData, type CrosswordItem } from "@p5r/guide";
 import { HighlightText } from "../../utils/highlight";
 import { Panel } from "../ui/Panel";
 

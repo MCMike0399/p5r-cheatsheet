@@ -1,4 +1,4 @@
-import type { Confidant } from "../../types";
+import type { Confidant } from "@p5r/guide";
 import { getBgColor, getInitials } from "../../utils/confidant";
 
 interface ConfidantCardProps {

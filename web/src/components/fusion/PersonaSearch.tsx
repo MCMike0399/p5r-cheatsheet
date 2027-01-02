@@ -9,7 +9,7 @@ import { useCallback, useMemo, useState } from "react";
 import { useData } from "../../context/DataContext";
 import { useSearch } from "../../hooks/useSearch";
 import { Panel } from "../ui/Panel";
-import type { Arcana, Persona } from "../../types/fusion";
+import type { Arcana, Persona } from "@p5r/guide";
 
 interface PersonaSearchProps {
    onSelect: (name: string) => void;

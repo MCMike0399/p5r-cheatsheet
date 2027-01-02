@@ -1,4 +1,4 @@
-import type { ConfidantResponse } from "../types";
+import type { ConfidantResponse } from "./types";
 
 export interface ParsedChoice {
    /** Choice text with the point value and any branch tag stripped off. */
@@ -33,15 +33,6 @@ export const parseChoice = (value: string, wo?: number | null): ParsedChoice => 
 
 export const parseResponse = (response: ConfidantResponse): ParsedChoice[] =>
    response.values.map((value, index) => parseChoice(value, response.wo?.[index]));
-
-/** Tailwind text colour for a point value — shared by rank and outing views. */
-export const pointColor = (points: number | null): string => {
-   if (points === null) return "text-p5-muted";
-   if (points >= 3) return "text-green-400";
-   if (points === 2) return "text-yellow-400";
-   if (points === 1) return "text-yellow-600";
-   return "text-p5-muted";
-};
 
 /** Points to display for the given arcana-match mode, falling back when unknown. */
 export const pointsFor = (choice: ParsedChoice, arcanaMatch: boolean): number | null =>

@@ -1,4 +1,4 @@
-import type { DartsAnswer } from "../../types";
+import type { DartsAnswer } from "@p5r/guide";
 import { HighlightText } from "../../utils/highlight";
 import { Panel } from "../ui/Panel";
 

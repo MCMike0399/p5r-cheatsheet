@@ -1,6 +1,6 @@
 /**
- * Build-time identity. `build.ts` replaces these via `define`; the dev server
- * (`bun --hot src/index.tsx`) does not, hence the `typeof` guards — reading an
+ * Build-time identity. `web/build.ts` replaces these via `define`; the dev server
+ * does not, hence the `typeof` guards — reading an
  * undeclared identifier directly would throw a ReferenceError.
  */
 declare const __APP_VERSION__: string;

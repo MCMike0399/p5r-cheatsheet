@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import type { Negotiation, NegotiationAnswer } from "../../types";
+import type { Negotiation, NegotiationAnswer } from "@p5r/guide";
 import { NegotiationFilters } from "./NegotiationFilters";
 import { NegotiationView } from "./NegotiationView";
 

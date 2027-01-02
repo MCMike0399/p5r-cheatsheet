@@ -1,4 +1,4 @@
-import type { TwinOuting } from "../../types";
+import type { TwinOuting } from "@p5r/guide";
 import { HighlightText } from "../../utils/highlight";
 import { Panel } from "../ui/Panel";
 

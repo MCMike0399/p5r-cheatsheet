@@ -1,4 +1,4 @@
-import type { Negotiation, NegotiationAnswer, Personality } from "../../types";
+import type { Negotiation, NegotiationAnswer, Personality } from "@p5r/guide";
 import { stripEmoji } from "../../utils/negotiation";
 import { HighlightText } from "../../utils/highlight";
 

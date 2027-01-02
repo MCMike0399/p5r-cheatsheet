@@ -1,48 +1,20 @@
 name: iOS
 
 on:
-  pull_request:
-    paths:
-      - "ios/**"
-      - "scripts/export-ios-data.ts"
-      - "src/data/**"
-      - "src/utils/**"
-      - "src/fusion/**"
-      - "package.json"
-      - ".github/workflows/ios.yml"
-  push:
-    branches: [main]
-    paths:
-      - "ios/**"
-      - "scripts/export-ios-data.ts"
-      - "src/data/**"
-      - "src/utils/**"
-      - "src/fusion/**"
-      - "package.json"
-      - ".github/workflows/ios.yml"
+  workflow_call:
 
-# One run per PR or branch. A new push cancels the run it replaces.
-concurrency:
-  group: ios-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+permissions:
+  contents: read
 
 jobs:
-  data:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: oven-sh/setup-bun@v2
-
-      - name: Check the exported iOS data
-        run: |
-          bun install --frozen-lockfile
-          bun run ios:data --check
-
-  mac:
+  # Build and GuideKit unit tests. The UI job is added in the iOS CI slice.
+  # macos-26 is the image this check already passes on. The xcode-27 image is
+  # a later decision, kept off this job until its queue time is known.
+  ios-build:
+    name: iOS build and unit tests
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Select Xcode
         run: |
@@ -77,61 +49,3 @@ jobs:
             -destination "platform=iOS Simulator,name=${device}" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO
-
-  # Hosted simulators often time out launching an app through Xcode's debugger.
-  # This job boots the simulator itself, retries once, and must not fail the workflow.
-  launch:
-    needs: mac
-    runs-on: macos-26
-    continue-on-error: true
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Select Xcode
-        run: |
-          if [ -d /Applications/Xcode_26.6.app ]; then
-            sudo xcode-select -s /Applications/Xcode_26.6.app
-          fi
-          xcodebuild -version
-          major=$(xcodebuild -version | awk 'NR==1 { split($2, v, "."); print v[1] }')
-          if [ "$major" -lt 26 ]; then
-            echo "Xcode 26 or later is required"
-            exit 1
-          fi
-
-      - name: Install XcodeGen
-        run: HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
-
-      - name: Boot simulator and run the launch test
-        working-directory: ios
-        run: |
-          xcodegen generate
-          devices=$(xcrun simctl list devices available)
-          line=$(printf '%s\n' "$devices" | grep -E 'iPhone' | head -1 || true)
-          device=$(printf '%s\n' "$line" | sed -E 's/^[[:space:]]+//; s/ \([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}\).*$//')
-          udid=$(printf '%s\n' "$line" | sed -nE 's/.*\(([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})\).*/\1/p')
-          if [ -z "$device" ] || [ -z "$udid" ]; then
-            echo "No available iPhone simulator"
-            printf '%s\n' "$devices"
-            exit 1
-          fi
-          echo "Launch test on $device ($udid)"
-          boot_sim() {
-            xcrun simctl boot "$udid" || true
-            xcrun simctl bootstatus "$udid" -b
-          }
-          run_launch() {
-            xcodebuild test \
-              -project P5RGuide.xcodeproj \
-              -scheme P5RGuideUI \
-              -destination "platform=iOS Simulator,id=${udid}" \
-              CODE_SIGNING_ALLOWED=NO \
-              CODE_SIGNING_REQUIRED=NO
-          }
-          boot_sim
-          if ! run_launch; then
-            echo "Launch test failed. Shutting the simulator down and retrying once."
-            xcrun simctl shutdown "$udid" || true
-            boot_sim
-            run_launch
-          fi

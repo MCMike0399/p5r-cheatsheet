@@ -1,5 +1,5 @@
 import { ArrowLeft, CalendarHeart, Star } from "lucide-react";
-import type { Confidant } from "../../types";
+import { byDate, type Confidant } from "@p5r/guide";
 import { ConfidantRank } from "./ConfidantRank";
 import { Panel } from "../ui/Panel";
 import { ArcanaToggle } from "../ui/ArcanaToggle";
@@ -7,7 +7,6 @@ import { SectionHeading } from "../ui/SectionHeading";
 import { OutingCard } from "../outings/OutingCard";
 import { usePersistedState } from "../../hooks/usePersistedState";
 import { useData } from "../../context/DataContext";
-import { byDate } from "../../utils/outing";
 
 interface ConfidantViewProps {
    confidant: Confidant;

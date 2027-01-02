@@ -1,7 +1,7 @@
 /**
- * Export src/data to the JSON bundled by the iOS app.
+ * Export data/ to the JSON bundled by the iOS app.
  *
- * Facts stay in src/data. This script only normalises shape, and it exits 1
+ * Facts stay in data/. This script only normalises shape, and it exits 1
  * naming the record when something is unexpected. Output is deterministic:
  * fixed key order, no timestamps.
  *
@@ -16,16 +16,27 @@ import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-import { loadData } from "../src/data/loader";
-import { crosswordData } from "../src/data/crosswords";
-import { dartsData } from "../src/data/darts";
-import { jazzClubDrinks, jazzClubFutaba, jazzClubSkills } from "../src/data/jazzClub";
-import { twinOutingsData } from "../src/data/twinOutings";
-import { fusionEngine } from "../src/fusion";
-import { sortRecipes } from "../src/fusion/sortRecipes";
-import { bestDiffers, bestIndices, parseResponse, type ParsedChoice } from "../src/utils/choice";
-import { asParsed, byDate } from "../src/utils/outing";
-import type { NegotiationAnswer, Outing, OutingChoice, Personality } from "../src/types";
+import {
+   asParsed,
+   bestDiffers,
+   bestIndices,
+   byDate,
+   crosswordData,
+   dartsData,
+   fusionEngine,
+   jazzClubDrinks,
+   jazzClubFutaba,
+   jazzClubSkills,
+   loadData,
+   parseResponse,
+   sortRecipes,
+   twinOutingsData,
+   type NegotiationAnswer,
+   type Outing,
+   type OutingChoice,
+   type ParsedChoice,
+   type Personality,
+} from "@p5r/guide";
 
 const SCHEMA_VERSION = 1;
 

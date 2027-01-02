@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { ConfidantRank as ConfidantRankType } from "../../types";
+import type { ConfidantRank as ConfidantRankType } from "@p5r/guide";
 import { ConfidantResponse } from "./ConfidantResponse";
 import { HighlightText } from "../../utils/highlight";
 

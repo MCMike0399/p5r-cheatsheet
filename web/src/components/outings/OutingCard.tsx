@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { Calendar, Gift, MapPin, Star, TriangleAlert, Users } from "lucide-react";
-import type { Outing } from "../../types";
+import { asParsed, bestOutingChoices, pointsFor, type Outing } from "@p5r/guide";
 import { HighlightText } from "../../utils/highlight";
-import { pointColor, pointsFor } from "../../utils/choice";
-import { asParsed, bestOutingChoices, KIND_META } from "../../utils/outing";
+import { pointColor } from "../../utils/pointColor";
+import { KIND_META } from "../../utils/outingKind";
 import { Panel } from "../ui/Panel";
 
 interface OutingCardProps {

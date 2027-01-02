@@ -1,10 +1,35 @@
 import { useState, useEffect, createContext, useContext, type ReactNode } from "react";
-import type { Confidant, Negotiation, CrosswordItem, DataContextType, Outing } from "../types";
-import { loadData } from "../data/loader";
-import { crosswordData } from "../data/crosswords";
-import { dartsData } from "../data/darts";
-import { twinOutingsData } from "../data/twinOutings";
-import { fusionEngine } from "../fusion";
+import {
+   crosswordData,
+   dartsData,
+   fusionEngine,
+   loadData,
+   twinOutingsData,
+   type Confidant,
+   type CrosswordItem,
+   type DartsAnswer,
+   type FusionEngine,
+   type Negotiation,
+   type Outing,
+   type TwinOuting,
+} from "@p5r/guide";
+
+/** React state for the PWA. It stays here because it describes the web client, not the facts. */
+export interface DataContextType {
+   confidants: Confidant[];
+   negotiations: Negotiation[];
+   outings: Outing[];
+   crosswords: CrosswordItem[];
+   darts: DartsAnswer[];
+   twinOutings: TwinOuting[];
+   filteredConfidants: (searchText: string) => Confidant[];
+   filteredNegotiations: (searchText: string) => Negotiation[];
+   filteredCrosswords: (searchText: string) => CrosswordItem[];
+   filteredOutings: (searchText: string) => Outing[];
+   outingsFor: (confidantName: string) => Outing[];
+   isLoading: boolean;
+   fusion: FusionEngine;
+}
 
 const DataContext = createContext<DataContextType | null>(null);
 

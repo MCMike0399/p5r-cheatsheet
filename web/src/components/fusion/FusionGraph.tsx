@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
 import { useData } from "../../context/DataContext";
-import { sortRecipes } from "../../fusion/sortRecipes";
+import { sortRecipes, type Obtainability, type Recipe } from "@p5r/guide";
 import { Panel } from "../ui/Panel";
-import type { Obtainability, Recipe } from "../../types/fusion";
 
 interface FusionGraphProps {
    rootName: string | null;
@@ -133,7 +132,7 @@ export const FusionGraph = ({ rootName }: FusionGraphProps) => {
 
 interface RecipeCardProps {
    recipe: Recipe;
-   fusion: ReturnType<typeof import("../../fusion").createFusionEngine>;
+   fusion: ReturnType<typeof import("@p5r/guide").createFusionEngine>;
    onIngredientClick: (name: string) => void;
 }
 

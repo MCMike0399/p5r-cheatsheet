@@ -1,6 +1,6 @@
 # P5R Cheatsheet for iOS
 
-Native SwiftUI app. Facts are still edited under `src/data`. The design, including what each slice owns, is [DESIGN.md](DESIGN.md).
+Native SwiftUI app, the main product of this repo. Facts are edited in `data/` and exported into GuideKit. The v1 screen design is [DESIGN.md](DESIGN.md). Delivery is [docs/ARCHITECTURE-IOS-FIRST.md](../docs/ARCHITECTURE-IOS-FIRST.md).
 
 Settled for this app (these override the placeholders in DESIGN.md):
 
@@ -9,7 +9,7 @@ Settled for this app (these override the placeholders in DESIGN.md):
 | Bundle id | `dev.burbujalab.p5rcheatsheet` in `Config/App.xcconfig` |
 | Display name | P5R Cheatsheet |
 | Team | `4328KQMX2B`, automatic signing, in `Config/App.xcconfig` |
-| Version | marketing `1.0.0`, build `2026123101` (`YYYYMMDDNN`) |
+| Version | marketing `1.0.0` in `Config/Version.xcconfig`, build `2026123101` in `project.yml` (`YYYYMMDDNN`) |
 | Encryption | `ITSAppUsesNonExemptEncryption` is false |
 | Devices | iPhone and iPad, iOS 18.0+ |
 
@@ -41,7 +41,7 @@ That scheme builds the app and runs the GuideKit unit tests. The five-tab launch
 
 GuideKit has no UI. From the repo root, `swift test --package-path ios/GuideKit` runs its tests. On Linux the same command works inside the Swift 6 toolchain.
 
-GitHub Actions (`.github/workflows/ios.yml`) runs two required jobs on pull requests and on pushes to `main`: `mac` (`xcodegen`, a simulator build, and the GuideKit tests) and `data` (Linux, `bun run ios:data --check`). The workflow also runs when `src/data`, `src/utils`, `src/fusion`, or `package.json` changes. A separate `launch` job boots a simulator, runs `P5RGuideUI` once and retries once, and is allowed to fail. A new push cancels the run it replaces.
+GitHub Actions (`.github/workflows/ci.yml`) calls `data`, `ios`, and `web` when those areas change. The iOS job generates the project, builds the app, and runs the GuideKit unit tests on a hosted `macos-26` runner. The UI scheme `P5RGuideUI` is not in that job. A new push cancels the run it replaces.
 
 ## Seams for the feature slices
 
@@ -50,17 +50,23 @@ Screen and shared-view signatures are fixed in DESIGN.md section 7. Two details 
 - The matching-arcana toggle is `@AppStorage("p5r.arcanaMatch")`, default `true`. `ArcanaToggle` reads and writes it. Pass the value into `ChoiceList(prompt:arcanaMatch:query:)`.
 - ⌘K selects Home and increments the environment value `searchRequestID`. Home focuses its search field when that value changes.
 
-## Archive
+## Release
 
-From `ios/`, after `bun run ios:data --check` at the repo root:
+A release is approved by Miguel, tagged, and uploaded from DiveMac's GUI session. The private `ios-release` repo holds the runner so pull-request code never sits next to the signing keys. The marketing version is `Config/Version.xcconfig`. The build number stays `CURRENT_PROJECT_VERSION` in `project.yml` until the TestFlight slice reserves it with an `ios-build/YYYYMMDDNN` tag instead of committing it.
+
+Nothing in this repo uploads a build. The manual fallback, from the repo root after `bun run ios:data --check`, then from `ios/`:
 
 ```bash
 xcodegen generate
 xcodebuild archive -project P5RGuide.xcodeproj -scheme P5RGuide \
    -destination 'generic/platform=iOS' -archivePath build/P5RGuide.xcarchive \
    -allowProvisioningUpdates
-xcodebuild -exportArchive -archivePath build/P5RGuide.xcarchive \
-   -exportOptionsPlist Config/ExportOptions.plist -exportPath build/export -allowProvisioningUpdates
+PATH=/usr/bin:/bin:/usr/sbin:/sbin xcodebuild -exportArchive \
+   -archivePath build/P5RGuide.xcarchive \
+   -exportOptionsPlist Config/ExportOptions.plist -exportPath build/export \
+   -allowProvisioningUpdates
 ```
 
-The build number is `YYYYMMDDNN` (`2026123101` is the first). Bump the last two digits before another upload on the same day, and commit that number. App Store Connect rejects a reused build number.
+Homebrew's `rsync` breaks the export, so the export command keeps that `PATH`. Signing stays automatic: do not set the identity to `Apple Distribution`. Do not set `manageAppVersionAndBuildNumber` or `testFlightInternalTestingOnly` in the export options. The export fails over SSH with `errSecInternalComponent`; it needs the GUI login session. "Upload succeeded" only means Apple received the file.
+
+`2026123101` is the build already on TestFlight. Until build numbers move to tags, bump the last two digits in `project.yml` before another upload on the same day. App Store Connect rejects a reused build number.

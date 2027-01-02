@@ -125,7 +125,8 @@ console.log("\n🚀 Starting build process...\n");
 
 // Parse CLI arguments with our magical parser
 const cliConfig = parseArgs();
-const outdir = cliConfig.outdir || path.join(process.cwd(), "dist");
+const webRoot = import.meta.dir;
+const outdir = cliConfig.outdir || path.join(webRoot, "dist");
 
 if (existsSync(outdir)) {
   console.log(`🗑️ Cleaning previous build at ${outdir}`);
@@ -138,13 +139,13 @@ const start = performance.now();
 // One value, baked into the bundle *and* written to dist/version.json. The running
 // app polls that file and compares it to its own baked-in copy, which is how a
 // phone that already has the PWA installed finds out a new build exists.
-const pkg = (await Bun.file(path.join(process.cwd(), "package.json")).json()) as { version: string };
+const pkg = (await Bun.file(path.join(webRoot, "..", "package.json")).json()) as { version: string };
 const appVersion = pkg.version;
 const buildId = Date.now().toString(36);
 
 // Scan for all HTML files in the project
-const entrypoints = [...new Bun.Glob("**.html").scanSync("src")]
-  .map(a => path.resolve("src", a))
+const entrypoints = [...new Bun.Glob("**.html").scanSync(path.join(webRoot, "src"))]
+  .map(a => path.resolve(webRoot, "src", a))
   .filter(dir => !dir.includes("node_modules"));
 console.log(`📄 Found ${entrypoints.length} HTML ${entrypoints.length === 1 ? "file" : "files"} to process\n`);
 
@@ -170,7 +171,7 @@ const result = await build({
 // So they live in public/ and are copied verbatim, then wired into the emitted
 // HTML here. Doing it post-build (rather than in src/index.html) keeps them out
 // of the bundler's resolution graph, where the paths would not resolve.
-const publicDir = path.join(process.cwd(), "public");
+const publicDir = path.join(webRoot, "public");
 
 if (existsSync(publicDir)) {
   const staticFiles = [...new Bun.Glob("**/*").scanSync(publicDir)];

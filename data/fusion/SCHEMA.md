@@ -1,9 +1,9 @@
 # Fusion data — frozen schema & sourcing guide
 
 These four JSON files are the **shared substrate** for the fusion feature. The
-engine (`src/fusion/engine.ts`) and the fusion UI both depend on them. Each file
+engine (`guide/src/fusion/engine.ts`) and the fusion UI both depend on them. Each file
 is **owned by exactly one data packet** (see the steering doc). Fill them to
-match the TypeScript types in `src/types/fusion.ts` — those types are the
+match the TypeScript types in `guide/src/types/fusion.ts` — those types are the
 contract; this doc is the human-readable companion with examples and sources.
 
 > **Game:** Persona 5 **Royal** (not vanilla P5). Royal adds the Councillor and
@@ -30,7 +30,7 @@ across all files (e.g. `"Jack Frost"`, `"Ame-no-Uzume"`, `"King Frost"`).
 ```
 
 Field rules:
-- `arcana` MUST be one of the 24 in `Arcana` (see `src/types/fusion.ts`).
+- `arcana` MUST be one of the 24 in `Arcana` (see `guide/src/types/fusion.ts`).
 - `level` = base/registration level (integer).
 - `special: true` → made only by an exact recipe (goes in `specialRecipes.json`).
 - `treasure: true` → treasure demon; never a normal fusion result.

@@ -1,5 +1,7 @@
 # P5R Guide for iOS: design
 
+This file records the v1 design. [docs/ARCHITECTURE-IOS-FIRST.md](../docs/ARCHITECTURE-IOS-FIRST.md) replaces its paths and CI sections. Where they disagree, follow that document.
+
 Status: proposed, 2026-12-31. Nothing under `ios/` is implemented yet.
 Based on the web app at commit `36e8b69` (v1.1.2).
 

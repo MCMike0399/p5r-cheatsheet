@@ -1,5 +1,3 @@
-import type { FusionEngine } from "./fusion";
-
 export * from "./fusion";
 
 export interface ConfidantResponse {
@@ -136,20 +134,4 @@ export interface TwinOuting {
    availableDate: string;
    requirements: string;
    rewards: string[];
-}
-
-export interface DataContextType {
-   confidants: Confidant[];
-   negotiations: Negotiation[];
-   outings: Outing[];
-   crosswords: CrosswordItem[];
-   darts: DartsAnswer[];
-   twinOutings: TwinOuting[];
-   filteredConfidants: (searchText: string) => Confidant[];
-   filteredNegotiations: (searchText: string) => Negotiation[];
-   filteredCrosswords: (searchText: string) => CrosswordItem[];
-   filteredOutings: (searchText: string) => Outing[];
-   outingsFor: (confidantName: string) => Outing[];
-   isLoading: boolean;
-   fusion: FusionEngine;
 }

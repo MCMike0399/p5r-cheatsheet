@@ -1,6 +1,6 @@
 /**
  * Fusion engine — implements the FROZEN `FusionEngine` contract from
- * `src/types/fusion.ts`.
+ * `guide/src/types/fusion.ts`.
  *
  * SUBSTRATE STATE (Expert): the pure data accessors (allPersonas, arcanaList,
  * getPersona, searchPersonas, wardenRequests) are implemented so the UI works
@@ -23,11 +23,11 @@ import type {
 } from "../types/fusion";
 import { ARCANA_ORDER } from "../types/fusion";
 
-import personasJson from "../data/fusion/personas.json";
-import fusionChartJson from "../data/fusion/fusionChart.json";
-import specialRecipesJson from "../data/fusion/specialRecipes.json";
-import treasureRulesJson from "../data/fusion/treasureRules.json";
-import wardenRequestsJson from "../data/fusion/wardenRequests.json";
+import personasJson from "../../../data/fusion/personas.json";
+import fusionChartJson from "../../../data/fusion/fusionChart.json";
+import specialRecipesJson from "../../../data/fusion/specialRecipes.json";
+import treasureRulesJson from "../../../data/fusion/treasureRules.json";
+import wardenRequestsJson from "../../../data/fusion/wardenRequests.json";
 
 const personas = personasJson as Persona[];
 const fusionChart = fusionChartJson as FusionChart;
@@ -66,7 +66,7 @@ for (const recipe of specialRecipes) {
 }
 
 /** Treasure-demon fusion rule set (chinhodado's `rareCombosRoyal` model).
- *  P-DATA-TREASURE owns `src/data/fusion/treasureRules.json`; the engine only
+ *  P-DATA-TREASURE owns `data/fusion/treasureRules.json`; the engine only
  *  consumes it. The richer per-arcana shape is required because the real P5R
  *  rank shift depends on both the treasure demon and the normal persona's arcana. */
 export interface TreasureRules {

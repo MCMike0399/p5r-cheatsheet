@@ -1,7 +1,7 @@
 import { ChevronDown, ChevronUp, Star, TriangleAlert } from "lucide-react";
-import type { ConfidantResponse as ConfidantResponseType } from "../../types";
+import { bestDiffers, bestIndices, parseResponse, pointsFor, type ConfidantResponse as ConfidantResponseType } from "@p5r/guide";
 import { HighlightText } from "../../utils/highlight";
-import { bestDiffers, bestIndices, parseResponse, pointColor, pointsFor } from "../../utils/choice";
+import { pointColor } from "../../utils/pointColor";
 
 interface ConfidantResponseProps {
    response: ConfidantResponseType;

@@ -1,7 +1,7 @@
 # Treasure-demon fusion rules — sources and algorithm
 
 This file documents the P5R treasure-demon ("rare persona") fusion rules consumed by
-`src/fusion/engine.ts`.
+`guide/src/fusion/engine.ts`.
 
 ## Sources
 

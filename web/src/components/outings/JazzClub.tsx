@@ -1,5 +1,5 @@
 import { Music } from "lucide-react";
-import { jazzClubDrinks, jazzClubFutaba, jazzClubSkills } from "../../data/jazzClub";
+import { jazzClubDrinks, jazzClubFutaba, jazzClubSkills } from "@p5r/guide";
 import { Panel } from "../ui/Panel";
 
 /**

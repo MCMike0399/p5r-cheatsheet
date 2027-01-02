@@ -18,7 +18,7 @@ import { OutingsScreen } from "./components/outings/OutingsScreen";
 import { OutingCard } from "./components/outings/OutingCard";
 import { SectionHeading } from "./components/ui/SectionHeading";
 import { usePersistedState } from "./hooks/usePersistedState";
-import { byDate } from "./utils/outing";
+import { byDate } from "@p5r/guide";
 
 const SEARCH_MIN = 2;
 

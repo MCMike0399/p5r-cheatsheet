@@ -1,29 +1,29 @@
-import type { Confidant, Negotiation, Outing, RawConfidantRank } from "../types";
+import type { Confidant, Negotiation, Outing, RawConfidantRank } from "./types";
 
 type RawNegotiation = Omit<Negotiation, "id">;
 
-import AnnTakamaki from "./confidants/Ann_Takamaki.json";
-import ChihayaMifune from "./confidants/Chihaya_Mifune.json";
-import FutabaSakura from "./confidants/Futaba_Sakura.json";
-import GoroAkechi from "./confidants/Goro_Akechi.json";
-import HaruOkumura from "./confidants/Haru_Okumura.json";
-import HifumiTogo from "./confidants/Hifumi_Togo.json";
-import IchikoOhya from "./confidants/Ichiko_Ohya.json";
-import KasumiYoshizawa from "./confidants/Kasumi_Yoshizawa.json";
-import MakotoNiijima from "./confidants/Makoto_Niijima.json";
-import MunehisaIwai from "./confidants/Munehisa_Iwai.json";
-import RyujiSakamoto from "./confidants/Ryuji_Sakamoto.json";
-import SadayoKawakami from "./confidants/Sadayo_Kawakami.json";
-import ShinyaOda from "./confidants/Shinya_Oda.json";
-import SojiroSakura from "./confidants/Sojiro_Sakura.json";
-import TaeTakemi from "./confidants/Tae_Takemi.json";
-import TakutoMaruki from "./confidants/Takuto_Maruki.json";
-import ToranosukeYoshida from "./confidants/Toranosuke_Yoshida.json";
-import YusukeKitagawa from "./confidants/Yusuke_Kitagawa.json";
-import YuukiMishima from "./confidants/Yuuki_Mishima.json";
-import Morgana from "./confidants/Morgana.json";
-import NegotiationData from "./negotiation.json";
-import OutingData from "./outings.json";
+import AnnTakamaki from "../../data/confidants/Ann_Takamaki.json";
+import ChihayaMifune from "../../data/confidants/Chihaya_Mifune.json";
+import FutabaSakura from "../../data/confidants/Futaba_Sakura.json";
+import GoroAkechi from "../../data/confidants/Goro_Akechi.json";
+import HaruOkumura from "../../data/confidants/Haru_Okumura.json";
+import HifumiTogo from "../../data/confidants/Hifumi_Togo.json";
+import IchikoOhya from "../../data/confidants/Ichiko_Ohya.json";
+import KasumiYoshizawa from "../../data/confidants/Kasumi_Yoshizawa.json";
+import MakotoNiijima from "../../data/confidants/Makoto_Niijima.json";
+import MunehisaIwai from "../../data/confidants/Munehisa_Iwai.json";
+import RyujiSakamoto from "../../data/confidants/Ryuji_Sakamoto.json";
+import SadayoKawakami from "../../data/confidants/Sadayo_Kawakami.json";
+import ShinyaOda from "../../data/confidants/Shinya_Oda.json";
+import SojiroSakura from "../../data/confidants/Sojiro_Sakura.json";
+import TaeTakemi from "../../data/confidants/Tae_Takemi.json";
+import TakutoMaruki from "../../data/confidants/Takuto_Maruki.json";
+import ToranosukeYoshida from "../../data/confidants/Toranosuke_Yoshida.json";
+import YusukeKitagawa from "../../data/confidants/Yusuke_Kitagawa.json";
+import YuukiMishima from "../../data/confidants/Yuuki_Mishima.json";
+import Morgana from "../../data/confidants/Morgana.json";
+import NegotiationData from "../../data/negotiation.json";
+import OutingData from "../../data/outings.json";
 
 const confidantFiles = [
    { name: "Ann Takamaki", shortName: "Ann", arcana: "Lovers", data: AnnTakamaki as RawConfidantRank[] },

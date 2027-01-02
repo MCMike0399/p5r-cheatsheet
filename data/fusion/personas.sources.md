@@ -28,7 +28,7 @@ Councillor and Faith arcana, and DLC entries.
   story/locked top personas, e.g. Satanael) we added `max: true` in addition to
   the source's `special: true`.
 - The `Hanged` arcana string in the source was normalized to `Hanged Man` to
-  match the frozen `Arcana` union in `src/types/fusion.ts`.
+  match the frozen `Arcana` union in `guide/src/types/fusion.ts`.
 - All false/undefined flags were omitted, as required by the schema.
 
 ## Count

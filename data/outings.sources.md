@@ -48,7 +48,7 @@ than the boosted number. Nine Royal invitations put two or three Confidants in o
 picking the right line there advances both bonds at once — that is the single
 highest-value thing in this dataset and the reason it is modelled explicitly.
 
-See [the October validation](../../docs/audits/2026-10-outings-misc-validation.md)
+See [the October validation](../docs/audits/2026-10-outings-misc-validation.md)
 for corrections, source disagreements, and remaining unknown values.
 
 ## Jazz Club

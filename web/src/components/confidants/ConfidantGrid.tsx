@@ -1,4 +1,4 @@
-import type { Confidant } from "../../types";
+import type { Confidant } from "@p5r/guide";
 import { ConfidantCard } from "./ConfidantCard";
 
 interface ConfidantGridProps {
