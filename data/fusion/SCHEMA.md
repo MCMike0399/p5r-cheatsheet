@@ -5,6 +5,7 @@ engine (`guide/src/fusion/engine.ts`) and the fusion UI both depend on them. Eac
 is **owned by exactly one data packet** (see the steering doc). Fill them to
 match the TypeScript types in `guide/src/types/fusion.ts` — those types are the
 contract; this doc is the human-readable companion with examples and sources.
+`data/schema/` is the machine-checked copy. `scripts/validate-schema.ts` rejects a file that breaks its schema.
 
 > **Game:** Persona 5 **Royal** (not vanilla P5). Royal adds the Councillor and
 > Faith arcana and several personas/recipes; use Royal data only.
