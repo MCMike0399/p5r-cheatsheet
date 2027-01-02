@@ -1,0 +1,2 @@
+// iOS marketing version. scripts/bump-version.ts is what changes it after 1.2.0.
+MARKETING_VERSION = 1.2.0

@@ -1,7 +1,7 @@
 /**
- * Export src/data to the JSON bundled by the iOS app.
+ * Export data/ to the JSON bundled by the iOS app.
  *
- * Facts stay in src/data. This script only normalises shape, and it exits 1
+ * Facts stay in data/. This script only normalises shape, and it exits 1
  * naming the record when something is unexpected. Output is deterministic:
  * fixed key order, no timestamps.
  *
@@ -16,16 +16,27 @@ import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-import { loadData } from "../src/data/loader";
-import { crosswordData } from "../src/data/crosswords";
-import { dartsData } from "../src/data/darts";
-import { jazzClubDrinks, jazzClubFutaba, jazzClubSkills } from "../src/data/jazzClub";
-import { twinOutingsData } from "../src/data/twinOutings";
-import { fusionEngine } from "../src/fusion";
-import { sortRecipes } from "../src/fusion/sortRecipes";
-import { bestDiffers, bestIndices, parseResponse, type ParsedChoice } from "../src/utils/choice";
-import { asParsed, byDate } from "../src/utils/outing";
-import type { NegotiationAnswer, Outing, OutingChoice, Personality } from "../src/types";
+import {
+   asParsed,
+   bestDiffers,
+   bestIndices,
+   byDate,
+   crosswordData,
+   dartsData,
+   fusionEngine,
+   jazzClubDrinks,
+   jazzClubFutaba,
+   jazzClubSkills,
+   loadData,
+   parseResponse,
+   sortRecipes,
+   twinOutingsData,
+   type NegotiationAnswer,
+   type Outing,
+   type OutingChoice,
+   type ParsedChoice,
+   type Personality,
+} from "@p5r/guide";
 
 const SCHEMA_VERSION = 1;
 
@@ -70,9 +81,15 @@ const OUTCOMES: Record<string, "good" | "ok" | "bad" | "unknown"> = {
    "-": "unknown",
 };
 
+export class ExportRejection extends Error {
+   constructor(message: string) {
+      super(message);
+      this.name = "ExportRejection";
+   }
+}
+
 function fail(message: string): never {
-   console.error(message);
-   process.exit(1);
+   throw new ExportRejection(message);
 }
 
 function slug(name: string): string {
@@ -104,12 +121,12 @@ function omitEmpty(value: unknown): unknown {
    return value;
 }
 
-function assertArcana(value: string | undefined, where: string): string {
+export function assertArcana(value: string | undefined, where: string): string {
    if (!value || !ARCANA.includes(value as (typeof ARCANA)[number])) fail(`${where}: unknown arcana "${value ?? ""}"`);
    return value;
 }
 
-function assertDate(value: string, where: string): string {
+export function assertDate(value: string, where: string): string {
    const match = /^(\d{1,2})\/(\d{1,2})$/.exec(value);
    if (!match) fail(`${where}: expected M/D, got "${value}"`);
    const month = Number(match[1]);
@@ -395,26 +412,37 @@ function exportAnswer(answer: NegotiationAnswer, where: string): Record<string, 
    };
 }
 
-function writeFiles(check: boolean): void {
+export function renderExport(): { files: [string, string][]; counts: Record<string, number> } {
    const { guide, expected, fusion, counts } = exportGuide();
-   const guideText = `${JSON.stringify(guide, null, 3)}\n`;
-   const expectedText = `${JSON.stringify(expected, null, 3)}\n`;
-   const files: [string, string][] = [
-      [GUIDE_PATH, guideText],
-      [FUSION_PATH, fusion],
-      [EXPECTED_PATH, expectedText],
-   ];
+   return {
+      counts,
+      files: [
+         [GUIDE_PATH, `${JSON.stringify(guide, null, 3)}\n`],
+         [FUSION_PATH, fusion],
+         [EXPECTED_PATH, `${JSON.stringify(expected, null, 3)}\n`],
+      ],
+   };
+}
 
-   if (check) {
-      const stale = files.filter(([path, text]) => {
+export function stalePaths(files: [string, string][]): string[] {
+   return files
+      .filter(([path, text]) => {
          try {
             return readFileSync(path, "utf8") !== text;
          } catch {
             return true;
          }
-      });
+      })
+      .map(([path]) => path);
+}
+
+function writeFiles(check: boolean): void {
+   const { files, counts } = renderExport();
+
+   if (check) {
+      const stale = stalePaths(files);
       if (stale.length > 0) {
-         for (const [path] of stale) console.error(`${path} is stale. Run bun run ios:data`);
+         for (const path of stale) console.error(`${path} is stale. Run bun run ios:data`);
          process.exit(1);
       }
       console.log("ios data is current");
@@ -428,5 +456,14 @@ function writeFiles(check: boolean): void {
    console.log(JSON.stringify(counts));
 }
 
-const check = process.argv.includes("--check");
-writeFiles(check);
+if (import.meta.main) {
+   try {
+      writeFiles(process.argv.includes("--check"));
+   } catch (error) {
+      if (error instanceof ExportRejection) {
+         console.error(error.message);
+         process.exit(1);
+      }
+      throw error;
+   }
+}

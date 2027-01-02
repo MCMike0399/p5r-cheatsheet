@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct ConfidantsScreen: View {
    @Environment(\.guideLibrary) private var library

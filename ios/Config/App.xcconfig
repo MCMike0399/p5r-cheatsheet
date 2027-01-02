@@ -2,4 +2,5 @@
 APP_BUNDLE_ID = dev.burbujalab.p5rcheatsheet
 CODE_SIGN_STYLE = Automatic
 DEVELOPMENT_TEAM = 4328KQMX2B
+#include "Version.xcconfig"
 #include? "Local.xcconfig"

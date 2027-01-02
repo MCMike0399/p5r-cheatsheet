@@ -1,0 +1,212 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "outings.schema.json",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "confidant",
+      "arcana",
+      "kind",
+      "title",
+      "prompts",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "confidant": {
+        "type": "string",
+        "minLength": 1
+      },
+      "arcana": {
+        "enum": [
+          "Fool",
+          "Magician",
+          "Priestess",
+          "Empress",
+          "Emperor",
+          "Hierophant",
+          "Lovers",
+          "Chariot",
+          "Justice",
+          "Hermit",
+          "Fortune",
+          "Strength",
+          "Hanged Man",
+          "Death",
+          "Temperance",
+          "Devil",
+          "Tower",
+          "Star",
+          "Moon",
+          "Sun",
+          "Judgement",
+          "Councillor",
+          "Faith",
+          "World"
+        ]
+      },
+      "kind": {
+        "enum": [
+          "invitation",
+          "outing",
+          "study",
+          "movie",
+          "leblanc",
+          "trip"
+        ]
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "location": {
+        "type": "string",
+        "minLength": 1
+      },
+      "date": {
+        "type": "string",
+        "pattern": "^(?:[1-9]|1[0-2])/(?:[1-9]|[12]\\d|3[01])$"
+      },
+      "invitedOn": {
+        "type": "string",
+        "pattern": "^(?:[1-9]|1[0-2])/(?:[1-9]|[12]\\d|3[01])$"
+      },
+      "time": {
+        "type": "string",
+        "minLength": 1
+      },
+      "with": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "requires": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "rewards": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "gift": {
+        "type": "string",
+        "minLength": 1
+      },
+      "note": {
+        "type": "string",
+        "minLength": 1
+      },
+      "prompts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "choices"
+          ],
+          "properties": {
+            "speaker": {
+              "type": "string",
+              "minLength": 1
+            },
+            "prompt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "choices": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "text",
+                  "w",
+                  "wo"
+                ],
+                "properties": {
+                  "index": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "w": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 3
+                  },
+                  "wo": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 3
+                  },
+                  "also": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3
+                    }
+                  },
+                  "alsoWo": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3
+                    }
+                  },
+                  "note": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "partial": {
+        "type": "boolean"
+      },
+      "unverified": {
+        "type": "boolean"
+      },
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

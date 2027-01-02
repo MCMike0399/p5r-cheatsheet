@@ -3,6 +3,7 @@
 
 Run: python3 scripts/validate-negotiations.py
 Offline: python3 scripts/validate-negotiations.py --source /path/to/p5-royal.json
+Self-test: python3 scripts/validate-negotiations.py --self-test
 The source checksum is checked in either mode. No repository files are written.
 """
 
@@ -66,25 +67,11 @@ UNRESOLVED_REACTIONS = {
 SHADOW_SPELLING_CORRECTIONS = {"Dyonisus": "Dionysus", "Jack-o-Lantern": "Jack-o'-Lantern"}
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", type=Path, help="Use cached pinned source JSON")
-    parser.add_argument(
-        "--data",
-        type=Path,
-        default=Path(__file__).resolve().parents[1] / "src/data/negotiation.json",
-    )
-    args = parser.parse_args()
-    raw = args.source.read_bytes() if args.source else urllib.request.urlopen(SOURCE_URL, timeout=30).read()
-    digest = hashlib.sha256(raw).hexdigest()
-    if digest != SOURCE_SHA256:
-        raise ValueError(f"Source checksum changed: {digest}; review provenance before changing the pin")
-    source = json.loads(raw)
-    local = json.loads(args.data.read_text())
+def differences(source, local, catalog=True):
     errors = []
     source_by_question = {q["chats"][1]: q for q in source}
     counts = collections.Counter(q["question"] for q in local)
-    if len(source) != 264 or len(source_by_question) != 264:
+    if catalog and (len(source) != 264 or len(source_by_question) != 264):
         errors.append("Expected 264 distinct source encounters")
     if any(count != 1 for count in counts.values()):
         errors.append("Duplicate local question text")
@@ -139,11 +126,9 @@ def main():
     missing = set(source_by_question) - matched
     if missing:
         errors.append(f"Missing {len(missing)} Royal encounters: {sorted(missing)}")
-    if unresolved != UNRESOLVED_PROMPTS:
+    if catalog and unresolved != UNRESOLVED_PROMPTS:
         errors.append("Retained unresolved prompt set changed; document each resolution before updating it")
-    print(json.dumps({
-        "source_revision": REVISION,
-        "source_sha256": digest,
+    stats = {
         "stored_rows": len(local),
         "royal_encounters_checked": len(matched),
         "royal_outcome_cells_checked": checked_cells,
@@ -151,7 +136,69 @@ def main():
         "unconfirmed_cells": flagged,
         "blank_cells": blanks,
         "errors": errors,
-    }, indent=2))
+    }
+    return errors, stats
+
+
+def self_test():
+    source = [
+        {
+            "chats": ["fixture", "Hello?"],
+            "uid": "fixture",
+            "choices": ["Yes", "No", "Maybe"],
+            "reactions_table": [
+                ["good", "good", "good", "good"],
+                ["bad", "bad", "bad", "bad"],
+                ["ok", "ok", "ok", "ok"],
+            ],
+        }
+    ]
+    good = {
+        "question": "Hello?",
+        "shadows": [],
+        "answers": [
+            {"answer": "Yes", "timid": "GOOD🎶", "irritable": "GOOD🎶", "upbeat": "GOOD🎶", "gloomy": "GOOD🎶"},
+            {"answer": "No", "timid": "BAD💢", "irritable": "BAD💢", "upbeat": "BAD💢", "gloomy": "BAD💢"},
+            {"answer": "Maybe", "timid": "OK💦", "irritable": "OK💦", "upbeat": "OK💦", "gloomy": "OK💦"},
+        ],
+    }
+    broken = json.loads(json.dumps(good))
+    broken["answers"][0]["timid"] = "BAD💢"
+    clean_errors, _stats = differences(source, [good], catalog=False)
+    broken_errors, _stats = differences(source, [broken], catalog=False)
+    if clean_errors:
+        print("self-test: matching record was rejected")
+        print(json.dumps(clean_errors, indent=2))
+        return 1
+    outcome = [error for error in broken_errors if error.startswith("Outcome differs:")]
+    if not outcome:
+        print("self-test: flipped outcome was accepted")
+        print(json.dumps(broken_errors, indent=2))
+        return 1
+    print(json.dumps({"self_test": "flipped outcome rejected", "error": outcome[0]}, indent=2))
+    return 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--self-test", action="store_true", help="Reject a flipped outcome without reading the pinned source")
+    parser.add_argument("--source", type=Path, help="Use cached pinned source JSON")
+    parser.add_argument(
+        "--data",
+        type=Path,
+        default=Path(__file__).resolve().parents[1] / "data" / "negotiation.json",
+    )
+    args = parser.parse_args()
+    if args.self_test:
+        return self_test()
+    raw = args.source.read_bytes() if args.source else urllib.request.urlopen(SOURCE_URL, timeout=30).read()
+    digest = hashlib.sha256(raw).hexdigest()
+    if digest != SOURCE_SHA256:
+        raise ValueError(f"Source checksum changed: {digest}; review provenance before changing the pin")
+    source = json.loads(raw)
+    local = json.loads(args.data.read_text())
+    errors, stats = differences(source, local)
+    print(json.dumps({"source_revision": REVISION, "source_sha256": digest, **stats}, indent=2))
     return 1 if errors else 0
 
 

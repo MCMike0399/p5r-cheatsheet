@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 private enum OutingPage: String, CaseIterable, Hashable, Identifiable {
    case calendar
@@ -159,7 +159,9 @@ struct OutingsScreen: View {
                            .padding(.horizontal, 16)
                      }
                   } header: {
-                     sectionHeader(group.confidant.name, count: group.outings.count, identifier: "outings.confidant.\(group.confidant.id.rawValue)")
+                     sectionHeader(
+                        group.confidant.name, count: group.outings.count,
+                        identifier: "outings.confidant.\(group.confidant.id.rawValue)")
                   }
                }
             }

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Ann Takamaki",
+    "shortName": "Ann",
+    "arcana": "Lovers",
+    "file": "Ann_Takamaki.json"
+  },
+  {
+    "name": "Chihaya Mifune",
+    "shortName": "Chihaya",
+    "arcana": "Fortune",
+    "file": "Chihaya_Mifune.json"
+  },
+  {
+    "name": "Futaba Sakura",
+    "shortName": "Futaba",
+    "arcana": "Hermit",
+    "file": "Futaba_Sakura.json"
+  },
+  {
+    "name": "Goro Akechi",
+    "shortName": "Akechi",
+    "arcana": "Justice",
+    "file": "Goro_Akechi.json"
+  },
+  {
+    "name": "Haru Okumura",
+    "shortName": "Haru",
+    "arcana": "Empress",
+    "file": "Haru_Okumura.json"
+  },
+  {
+    "name": "Hifumi Togo",
+    "shortName": "Hifumi",
+    "arcana": "Star",
+    "file": "Hifumi_Togo.json"
+  },
+  {
+    "name": "Ichiko Ohya",
+    "shortName": "Ohya",
+    "arcana": "Devil",
+    "file": "Ichiko_Ohya.json"
+  },
+  {
+    "name": "Kasumi Yoshizawa",
+    "shortName": "Kasumi",
+    "arcana": "Faith",
+    "file": "Kasumi_Yoshizawa.json"
+  },
+  {
+    "name": "Makoto Niijima",
+    "shortName": "Makoto",
+    "arcana": "Priestess",
+    "file": "Makoto_Niijima.json"
+  },
+  {
+    "name": "Morgana",
+    "shortName": "Morgana",
+    "arcana": "Magician",
+    "file": "Morgana.json"
+  },
+  {
+    "name": "Munehisa Iwai",
+    "shortName": "Iwai",
+    "arcana": "Hanged Man",
+    "file": "Munehisa_Iwai.json"
+  },
+  {
+    "name": "Ryuji Sakamoto",
+    "shortName": "Ryuji",
+    "arcana": "Chariot",
+    "file": "Ryuji_Sakamoto.json"
+  },
+  {
+    "name": "Sadayo Kawakami",
+    "shortName": "Kawakami",
+    "arcana": "Temperance",
+    "file": "Sadayo_Kawakami.json"
+  },
+  {
+    "name": "Shinya Oda",
+    "shortName": "Shinya",
+    "arcana": "Tower",
+    "file": "Shinya_Oda.json"
+  },
+  {
+    "name": "Sojiro Sakura",
+    "shortName": "Sojiro",
+    "arcana": "Hierophant",
+    "file": "Sojiro_Sakura.json"
+  },
+  {
+    "name": "Tae Takemi",
+    "shortName": "Takemi",
+    "arcana": "Death",
+    "file": "Tae_Takemi.json"
+  },
+  {
+    "name": "Takuto Maruki",
+    "shortName": "Maruki",
+    "arcana": "Councillor",
+    "file": "Takuto_Maruki.json"
+  },
+  {
+    "name": "Toranosuke Yoshida",
+    "shortName": "Yoshida",
+    "arcana": "Sun",
+    "file": "Toranosuke_Yoshida.json"
+  },
+  {
+    "name": "Yusuke Kitagawa",
+    "shortName": "Yusuke",
+    "arcana": "Emperor",
+    "file": "Yusuke_Kitagawa.json"
+  },
+  {
+    "name": "Yuuki Mishima",
+    "shortName": "Mishima",
+    "arcana": "Moon",
+    "file": "Yuuki_Mishima.json"
+  }
+]

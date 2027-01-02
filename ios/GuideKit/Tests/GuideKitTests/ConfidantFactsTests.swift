@@ -1,4 +1,5 @@
 import XCTest
+
 @testable import GuideKit
 
 final class ConfidantFactsTests: XCTestCase {
@@ -69,9 +70,11 @@ final class ConfidantFactsTests: XCTestCase {
       let park = try XCTUnwrap(titles.firstIndex(of: "Inokashira Park"))
       XCTAssertLessThan(hawaii, octoberStudy)
       XCTAssertLessThan(octoberStudy, park)
-      XCTAssertEqual(Array(titles.suffix(5)), [
-         "Inokashira Park", "Wilton Buffet", "Harajuku", "Planetarium", "Ueno",
-      ])
+      XCTAssertEqual(
+         Array(titles.suffix(5)),
+         [
+            "Inokashira Park", "Wilton Buffet", "Harajuku", "Planetarium", "Ueno",
+         ])
 
       let firstUndated = try XCTUnwrap(ordered.firstIndex { $0.date == nil })
       XCTAssertTrue(ordered[..<firstUndated].allSatisfy { $0.date != nil })

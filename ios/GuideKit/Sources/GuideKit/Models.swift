@@ -239,12 +239,13 @@ public struct Negotiation: Decodable, Identifiable, Hashable, Sendable {
 
       /// The only way to read an outcome, so a caller always receives its certainty with it.
       public subscript(personality: Personality) -> (outcome: Outcome, isUnconfirmed: Bool) {
-         let outcome = switch personality {
-         case .gloomy: gloomy
-         case .irritable: irritable
-         case .timid: timid
-         case .upbeat: upbeat
-         }
+         let outcome =
+            switch personality {
+            case .gloomy: gloomy
+            case .irritable: irritable
+            case .timid: timid
+            case .upbeat: upbeat
+            }
          return (outcome, unconfirmed?.contains(personality) ?? false)
       }
    }

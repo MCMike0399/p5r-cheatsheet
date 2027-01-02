@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "treasureRules.schema.json",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "treasure",
+      "shifts"
+    ],
+    "properties": {
+      "treasure": {
+        "type": "string",
+        "minLength": 1
+      },
+      "shifts": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "Fool",
+          "Magician",
+          "Priestess",
+          "Empress",
+          "Emperor",
+          "Hierophant",
+          "Lovers",
+          "Chariot",
+          "Justice",
+          "Hermit",
+          "Fortune",
+          "Strength",
+          "Hanged Man",
+          "Death",
+          "Temperance",
+          "Devil",
+          "Tower",
+          "Star",
+          "Moon",
+          "Sun",
+          "Judgement",
+          "Councillor",
+          "Faith",
+          "World"
+        ],
+        "properties": {
+          "Fool": {
+            "type": "integer"
+          },
+          "Magician": {
+            "type": "integer"
+          },
+          "Priestess": {
+            "type": "integer"
+          },
+          "Empress": {
+            "type": "integer"
+          },
+          "Emperor": {
+            "type": "integer"
+          },
+          "Hierophant": {
+            "type": "integer"
+          },
+          "Lovers": {
+            "type": "integer"
+          },
+          "Chariot": {
+            "type": "integer"
+          },
+          "Justice": {
+            "type": "integer"
+          },
+          "Hermit": {
+            "type": "integer"
+          },
+          "Fortune": {
+            "type": "integer"
+          },
+          "Strength": {
+            "type": "integer"
+          },
+          "Hanged Man": {
+            "type": "integer"
+          },
+          "Death": {
+            "type": "integer"
+          },
+          "Temperance": {
+            "type": "integer"
+          },
+          "Devil": {
+            "type": "integer"
+          },
+          "Tower": {
+            "type": "integer"
+          },
+          "Star": {
+            "type": "integer"
+          },
+          "Moon": {
+            "type": "integer"
+          },
+          "Sun": {
+            "type": "integer"
+          },
+          "Judgement": {
+            "type": "integer"
+          },
+          "Councillor": {
+            "type": "integer"
+          },
+          "Faith": {
+            "type": "integer"
+          },
+          "World": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  }
+}

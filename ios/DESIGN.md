@@ -1,6 +1,8 @@
 # P5R Guide for iOS: design
 
-Status: proposed, 2026-12-31. Nothing under `ios/` is implemented yet.
+This file records the v1 screen design. The app is implemented under `ios/`. The web app this design was compared with was removed from the repository on 2027-01-01. Delivery is the iOS release flow in the root README. `docs/ARCHITECTURE-IOS-FIRST.md` is historical where it still describes the PWA.
+
+Status: the screens below shipped. The "nothing implemented" line is out of date.
 Based on the web app at commit `36e8b69` (v1.1.2).
 
 A fully native SwiftUI version of the Persona 5 Royal cheatsheet, shipped through TestFlight. It works with no

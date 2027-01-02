@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 extension Outing.Kind {
    var label: String {
@@ -47,9 +47,10 @@ struct FlowLayout: Layout {
    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
       let maxWidth = proposal.width ?? .greatestFiniteMagnitude
       let rows = rows(maxWidth: maxWidth, subviews: subviews)
-      let height = rows.reduce(CGFloat(0)) { total, row in
-         total + (row.map(\.height).max() ?? 0)
-      } + spacing * CGFloat(max(0, rows.count - 1))
+      let height =
+         rows.reduce(CGFloat(0)) { total, row in
+            total + (row.map(\.height).max() ?? 0)
+         } + spacing * CGFloat(max(0, rows.count - 1))
       return CGSize(width: proposal.width ?? (rows.flatMap { $0 }.map(\.width).max() ?? 0), height: height)
    }
 
@@ -136,27 +137,25 @@ struct InvitationTip: View {
    var body: some View {
       Panel {
          VStack(alignment: .leading, spacing: 8) {
-            (
-               Text("Reply to an invitation ")
-                  .foregroundStyle(Palette.textMuted)
+            (Text("Reply to an invitation ")
+               .foregroundStyle(Palette.textMuted)
                + Text("immediately")
-                  .fontWeight(.semibold)
-                  .foregroundStyle(Palette.text)
-               + Text(" and that event's points are multiplied by 1.2. Entering the Metaverse on the invite day usually cancels the text, and the women stop inviting you once a platonic bond reaches Rank 9.")
-                  .foregroundStyle(Palette.textMuted)
-            )
-            .font(.subheadline)
-            .fixedSize(horizontal: false, vertical: true)
+               .fontWeight(.semibold)
+               .foregroundStyle(Palette.text)
+               + Text(
+                  " and that event's points are multiplied by 1.2. Entering the Metaverse on the invite day usually cancels the text, and the women stop inviting you once a platonic bond reaches Rank 9."
+               )
+               .foregroundStyle(Palette.textMuted))
+               .font(.subheadline)
+               .fixedSize(horizontal: false, vertical: true)
 
-            (
-               Text("Best answers only")
-                  .fontWeight(.semibold)
-                  .foregroundStyle(Palette.text)
+            (Text("Best answers only")
+               .fontWeight(.semibold)
+               .foregroundStyle(Palette.text)
                + Text(" means the sources record just the scoring lines — every option not listed is worth 0.")
-                  .foregroundStyle(Palette.textMuted)
-            )
-            .font(.footnote)
-            .fixedSize(horizontal: false, vertical: true)
+               .foregroundStyle(Palette.textMuted))
+               .font(.footnote)
+               .fixedSize(horizontal: false, vertical: true)
          }
       }
    }

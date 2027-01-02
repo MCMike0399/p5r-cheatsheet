@@ -1,0 +1,170 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "jazzClub.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "drinks",
+    "skills",
+    "futaba"
+  ],
+  "properties": {
+    "drinks": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "effect"
+          ],
+          "properties": {
+            "day": {
+              "const": "Monday"
+            },
+            "effect": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "effect"
+          ],
+          "properties": {
+            "day": {
+              "const": "Tuesday"
+            },
+            "effect": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "effect"
+          ],
+          "properties": {
+            "day": {
+              "const": "Wednesday"
+            },
+            "effect": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "effect"
+          ],
+          "properties": {
+            "day": {
+              "const": "Thursday"
+            },
+            "effect": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "effect"
+          ],
+          "properties": {
+            "day": {
+              "const": "Friday"
+            },
+            "effect": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "effect"
+          ],
+          "properties": {
+            "day": {
+              "const": "Saturday"
+            },
+            "effect": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "effect"
+          ],
+          "properties": {
+            "day": {
+              "const": "Sunday"
+            },
+            "effect": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ],
+      "additionalItems": false
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "skill"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^(?:[1-9]|1[0-2])/(?:[1-9]|[12]\\d|3[01])$"
+          },
+          "skill": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "futaba": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

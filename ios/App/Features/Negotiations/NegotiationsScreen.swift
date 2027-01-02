@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct NegotiationsScreen: View {
    @Environment(\.guideLibrary) private var library
@@ -296,5 +296,3 @@ private struct FilterMenuLabel: View {
       .background(Palette.panel, in: CutCorner(cut: 8))
    }
 }
-
-

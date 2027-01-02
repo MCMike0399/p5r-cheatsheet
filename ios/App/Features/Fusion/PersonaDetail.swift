@@ -1,5 +1,5 @@
-import SwiftUI
 import GuideKit
+import SwiftUI
 
 struct PersonaDetail: View {
    let id: Persona.ID

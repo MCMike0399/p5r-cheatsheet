@@ -1,4 +1,5 @@
 import XCTest
+
 @testable import GuideKit
 
 final class OutingListsTests: XCTestCase {
@@ -49,9 +50,11 @@ final class OutingListsTests: XCTestCase {
    func testByConfidantFollowsGuideOrderAndOmitsFour() throws {
       let groups = OutingLists.byConfidant(guide.outings, confidants: guide.confidants)
       XCTAssertEqual(groups.count, 16)
-      XCTAssertEqual(groups.map(\.confidant.id), guide.confidants.map(\.id).filter { id in
-         guide.outings.contains { $0.confidant == id }
-      })
+      XCTAssertEqual(
+         groups.map(\.confidant.id),
+         guide.confidants.map(\.id).filter { id in
+            guide.outings.contains { $0.confidant == id }
+         })
       let missing = Set(guide.confidants.map(\.name)).subtracting(groups.map(\.confidant.name))
       XCTAssertEqual(missing, Set(["Morgana", "Sojiro Sakura", "Takuto Maruki", "Toranosuke Yoshida"]))
 
@@ -67,12 +70,13 @@ final class OutingListsTests: XCTestCase {
    func testByConfidantDropsAnUnknownHostAndSortsWithinTheGroup() throws {
       let ann = confidant("ann-takamaki", name: "Ann")
       let ryuji = confidant("ryuji-sakamoto", name: "Ryuji")
-      let groups = OutingLists.byConfidant([
-         try outing("ann-free", confidant: ann.id.rawValue),
-         try outing("ann-jan", confidant: ann.id.rawValue, date: "1/15"),
-         try outing("ryuji-may", confidant: ryuji.id.rawValue, date: "5/10"),
-         try outing("stray", confidant: "not-a-confidant", date: "4/1"),
-      ], confidants: [ryuji, ann])
+      let groups = OutingLists.byConfidant(
+         [
+            try outing("ann-free", confidant: ann.id.rawValue),
+            try outing("ann-jan", confidant: ann.id.rawValue, date: "1/15"),
+            try outing("ryuji-may", confidant: ryuji.id.rawValue, date: "5/10"),
+            try outing("stray", confidant: "not-a-confidant", date: "4/1"),
+         ], confidants: [ryuji, ann])
       XCTAssertEqual(groups.map(\.confidant.name), ["Ryuji", "Ann"])
       XCTAssertEqual(groups[1].outings.map(\.id), ["ann-jan", "ann-free"])
    }
